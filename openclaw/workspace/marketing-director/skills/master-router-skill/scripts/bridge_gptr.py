@@ -4,6 +4,7 @@ import asyncio
 import os
 import json
 import urllib.request
+import glob
 from dotenv import load_dotenv
 
 
@@ -30,6 +31,66 @@ os.environ["EMBEDDING"] = "google_genai:models/gemini-embedding-2-preview"
 os.environ["RETRIEVER"] = "duckduckgo"
 
 # 4. Removed Debug statements to ensure stdout is clean.
+GENERIC_FALLBACK = "Chưa đủ dữ liệu để trả lời chính xác. Vui lòng thử lại sau."
+
+def _log_gptr(message: str):
+    try:
+        with open("/tmp/tele_gptr.log", "a", encoding="utf-8") as f:
+            f.write(str(message).strip() + "\n")
+    except Exception:
+        pass
+
+def _extract_cached_markdown(payload: dict) -> str:
+    if not isinstance(payload, dict):
+        return ""
+    parsed = payload.get("parsed")
+    if isinstance(parsed, dict):
+        md = parsed.get("markdown")
+        if isinstance(md, str) and md.strip():
+            return md.strip()
+    md = payload.get("markdown")
+    if isinstance(md, str) and md.strip():
+        return md.strip()
+    return ""
+
+def _fallback_from_local_cache(query: str) -> str:
+    """Best-effort fallback from local GPTR cache files when live research fails."""
+    try:
+        base = "/home/ncthang/CongThang/AI-Marketing/openclaw/workspace/marketing-director/skills/marketing-director-gptr-bridge/scripts"
+        files = sorted(glob.glob(os.path.join(base, "q*.json")))
+        if not files:
+            return ""
+
+        q = (query or "").lower()
+        tokens = [t for t in q.replace("-", " ").split() if len(t) >= 4]
+        best_score = -1
+        best_markdown = ""
+
+        for fp in files:
+            try:
+                data = json.load(open(fp, "r", encoding="utf-8"))
+            except Exception:
+                continue
+            context_text = ""
+            if isinstance(data, dict):
+                context_text = f"{data.get('query', '')}"
+                parsed = data.get("parsed")
+                if isinstance(parsed, dict):
+                    context_text += " " + str(parsed.get("query", ""))
+            context_lower = context_text.lower()
+            score = sum(1 for t in tokens if t in context_lower)
+            md = _extract_cached_markdown(data)
+            if md and score > best_score:
+                best_score = score
+                best_markdown = md
+
+        # Require some relevance overlap to avoid random cached answer.
+        if best_score >= 2 and best_markdown:
+            return _clean_answer(best_markdown)
+    except Exception as e:
+        _log_gptr(f"[CACHE FALLBACK ERROR] {e}")
+    return ""
+
 def summarize_report(report: str, query: str, task_type: str) -> str:
     """Use Gemini API to rewrite the English GPTR report into concise Vietnamese formatted text."""
     import urllib.request, json, os
@@ -82,7 +143,8 @@ def _clean_answer(text: str) -> str:
 def _direct_fallback_answer(query: str, task_type: str) -> str:
     api_key = os.environ.get("GOOGLE_API_KEY") or os.environ.get("GEMINI_API_KEY")
     if not api_key:
-        return "Chưa đủ dữ liệu để trả lời chính xác. Vui lòng thử lại sau."
+        local = _fallback_from_local_cache(query)
+        return local if local else GENERIC_FALLBACK
     if task_type == "ranking":
         instruction = (
             "Trả lời bằng tiếng Việt, ngắn gọn, có danh sách Top rõ ràng.\n"
@@ -104,9 +166,13 @@ def _direct_fallback_answer(query: str, task_type: str) -> str:
         with urllib.request.urlopen(req, timeout=25) as r:
             data = json.loads(r.read())
             txt = data["candidates"][0]["content"]["parts"][0]["text"].strip()
-            return _clean_answer(txt)
-    except Exception:
-        return "Chưa đủ dữ liệu để trả lời chính xác. Vui lòng thử lại sau."
+            cleaned = _clean_answer(txt)
+            if cleaned:
+                return cleaned
+    except Exception as e:
+        _log_gptr(f"[DIRECT FALLBACK ERROR] query={query} err={e}")
+    local = _fallback_from_local_cache(query)
+    return local if local else GENERIC_FALLBACK
 
 async def _run_gptr_once(search_query: str, report_type: str) -> str:
     from gpt_researcher import GPTResearcher
@@ -133,7 +199,7 @@ async def run_research(query: str, task_type: str):
         with open(os.devnull, 'w') as devnull:
             sys.stdout = devnull
             try:
-                timeout_sec = 70 if task_type == "ranking" else 80
+                timeout_sec = 70 if task_type == "ranking" else 55
                 report = await asyncio.wait_for(_run_gptr_once(search_query, report_type), timeout=timeout_sec)
             finally:
                 sys.stdout = original_stdout
@@ -145,8 +211,10 @@ async def run_research(query: str, task_type: str):
             print(_direct_fallback_answer(query, task_type))
 
     except asyncio.TimeoutError:
+        _log_gptr(f"[GPTR TIMEOUT] task={task_type} query={query}")
         print(_direct_fallback_answer(query, task_type))
     except Exception as e:
+        _log_gptr(f"[GPTR EXCEPTION] task={task_type} query={query} err={e}")
         print(_direct_fallback_answer(query, task_type))
 
 
