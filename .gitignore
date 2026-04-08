@@ -105,3 +105,12 @@ OpenClaw-bot-review/
 # Optional local helper file
 .codex
 AI-Marketing-repomix-arch.md
+
+# Local docs/uploads
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+Văn bản đã dán (1).txt
