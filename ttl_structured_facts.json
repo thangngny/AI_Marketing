@@ -1,0 +1,523 @@
+{
+  "project": "Noble Palace Tay Thang Long WorldHotels Residences",
+  "purpose": "Bot-readable knowledge bundle for Q&A grounding",
+  "strict_usage_rule": [
+    "Ưu tiên factsheet và chính sách bán hàng cho fact cứng.",
+    "Dùng file livestream cho chiến lược nội dung/marketing, không dùng thay fact pháp lý.",
+    "Dùng các link web làm public reference hoặc corporate/context; không dùng thay source chính khi có xung đột.",
+    "Với câu hỏi không có trong bundle, bot phải trả lời là chưa đủ dữ liệu thay vì tự bịa."
+  ],
+  "official_facts": {
+    "project_overview": {
+      "commercial_name": "Noble Palace Tay Thang Long Worldhotels Residences",
+      "legal_name": "Dự án đầu tư xây dựng Khu đô thị Nhịp sống mới - Sunshine Grand Capital",
+      "location": "Thuộc Khu đô thị mới Tây Nam, xã Ô Diên, TP Hà Nội",
+      "positioning": [
+        "THÀNH PHỐ CỦA VĂN HOÁ, ÁNH SÁNG VÀ NGHỆ THUẬT",
+        "ĐÔ THỊ THÔNG MINH TIÊN PHONG SỬ DỤNG TỐI ĐA CÔNG NGHỆ AI"
+      ],
+      "tagline": "Tinh hoa tạo tác tinh hoa",
+      "slogan": "Where Art Meets High-End Living (Nơi nghệ thuật chạm đến tầm cao)",
+      "master_plan_area": "77 ha",
+      "project_area": "42,04 ha (420.353 m2)",
+      "low_rise_land_area": "17,69 ha",
+      "green_area": "19.572 m2",
+      "product_types": [
+        "Nhà liền kề",
+        "Shophouse"
+      ],
+      "unit_count_total": 2448,
+      "investment_estimate": "khoảng 13.629 tỷ",
+      "legal_total_investment": "12.225 tỷ đồng",
+      "shophouse_5_floor_units": 952,
+      "shophouse_4_floor_units": 1496,
+      "lots_along_hqv_connector": 284,
+      "riverfront_lots": 93,
+      "shophouse_4f_gfa_range": "144,6 - 371,1 m2/căn",
+      "shophouse_4f_land_range": "50 - 117,3 m2/căn",
+      "shophouse_5f_gfa_range": "211 - 561,4 m2/căn",
+      "shophouse_5f_land_range": "50 - 168 m2/căn",
+      "population_estimate": "khoảng 9.057 người",
+      "historical_names": [
+        {
+          "date": "30/08/2022",
+          "name": "SS Legend Capital"
+        },
+        {
+          "date": "06/10/2023",
+          "name": "SS Grand Capital"
+        },
+        {
+          "date": "20/06/2024",
+          "name": "Noble Capital Thang Long"
+        },
+        {
+          "date": "07/2024",
+          "name": "Noble Palace Thang Long"
+        }
+      ]
+    },
+    "location_infrastructure": {
+      "summary": "Vị trí dự án & mối liên hệ vùng:\n\n- Dự án sở hữu trục xuyên tâm là đường nối trực tiếp với đường Hoàng Quốc Việt kéo dài (mặt cắt rộng 40m), đóng vai trò kết nối trực tiếp dự án với các tuyến giao thông huyết mạch: Đường vành đai 4, đường vành đai 3.5 giao cắt với đại lộ Tây Thăng Long, Quốc lộ 32 và đại lộ Thăng Long.\n- Đường Tây Thăng Long: 10 phút đến Ciputra\n- Đường HQV kéo dài: 15 phút đến Hồ Tây\n\n- Liền kề công viên chuyên đề 90 ha & Công viên đa chức năng hơn 100 ha\n- 02 công viên tiếp giáp dự án (nằm trong phạm vi 77 ha): 8,3 và 2,6 ha",
+      "hqv_connector": {
+        "length": "1,28 km",
+        "width": "40 m"
+      },
+      "travel_claims": [
+        "Đường Tây Thăng Long: 10 phút đến Ciputra",
+        "Đường HQV kéo dài: 15 phút đến Hồ Tây"
+      ],
+      "park_claims": [
+        "Liền kề công viên chuyên đề 90 ha",
+        "Liền kề công viên đa chức năng hơn 100 ha",
+        "02 công viên tiếp giáp dự án: 8,3 ha và 2,6 ha"
+      ]
+    },
+    "land_use": {
+      "main_items": [
+        "Bệnh viện quốc tế",
+        "03 trường mầm non (phân khu B, C, D)",
+        "Khu nhà ở thấp tầng liền kề 04 khu A, B, C, D",
+        "Bãi đỗ xe",
+        "Cây xanh",
+        "Đường giao thông, hạ tầng kỹ thuật"
+      ],
+      "lowrise_land_area": "176.900 m2",
+      "subzones": {
+        "A": {
+          "name": "LEGACY",
+          "area": "113.162 m2",
+          "shophouse_land": "45.933 m2",
+          "build_area": "39.604 m2",
+          "gfa": "179.345 m2"
+        },
+        "B": {
+          "name": "CENTURY",
+          "area": "139.942 m2",
+          "shophouse_land": "64.917 m2",
+          "build_area": "56.235 m2",
+          "gfa": "244.994 m2"
+        },
+        "C": {
+          "name": "HARMONY",
+          "area": "100.872 m2",
+          "shophouse_land": "35.516 m2",
+          "build_area": "30.882 m2",
+          "gfa": "134.182 m2"
+        },
+        "D": {
+          "name": "VICTORY",
+          "area": "66.451 m2",
+          "shophouse_land": "30.534 m2",
+          "build_area": "27.019 m2",
+          "gfa": "123.964 m2"
+        }
+      }
+    },
+    "amenities": {
+      "hospital": {
+        "plot_area": "22.136 m2",
+        "build_area": "8.854 m2",
+        "green_area": "8.174,2 m2",
+        "traffic_yard_area": "5.108 m2",
+        "total_gfa": "79.349,8 m2",
+        "basement_gfa": "17.368,8 m2",
+        "above_ground_gfa": "61.981 m2",
+        "site_coverage": "40%",
+        "floors": "7 tầng + 1 tum; 1 tầng hầm",
+        "beds": 220,
+        "notes": "Thông tin (theo TKCS phê duyệt 12/2024):\n\n- Diện tích đất: 22.136 m2\n- Diện tích xây dựng công trình: 8.854 m2\n- Diện tích sân vườn, cây xanh: 8.174,2 m2\n- Diện tích giao thông sân bãi: 5.108 m2\n\nTổng diện tích sàn xây dựng: 79.349,8 m2, trong đó:\n+ DT sàn tầng hầm: 17.368,8 m2\n+ DT sàn tầng nổi (bao gồm tum thang): 61.981 m2\n\nMật độ xây dựng: 40%\n\nTầng cao: 7 tầng + 1 tum; 1 tầng hầm\n\nQuy mô: 220 giường\n\nThiết kế (Theo PATK 7/2024):\n- Tầng 1: DTXD 8.613,8 m2, 3 lối vào\n\n  +  Khu hồi sức cấp cứu; Khu khám nhi; Khu khám nội, ngoại\n  +  Khu ăn nhẹ-fastfood\n  + Sân vườn, đường dạo, hồ cảnh quan\n\n- Tầng 2: DTXD 8.589 m2\n   Khu y học cổ truyền; Khu nhãn khoa; Khu nha khoa; Khu xét nghiệm và chẩn đoán hình ảnh; Khu phẫu thuật & chấn thương chỉnh hình\n\n- Tầng 3: DTXD 8.580 m2\n  Khu vật lý trị liệu và phục hồi chức năng; Khu khám chuyên khoa\n\n- Tầng 4: DTXD 8.580 m2\n  Khu phẫu thuật thẩm mỹ; Khu khám chuyên khoa\n\n- Tầng 5,6: DTXD 8.675 m2\n  Khu dưỡng lão; Chuyên khoa và điều trị nội trú\n\n- Tầng 7: DTXD 8.653 m2\n  Khu điều trị nội trú (có khu VIP riêng); Khu hành chính - quản trị\n\n- Tầng hầm: DTXD 17.369 m2\n  Để xe, kỹ thuật, kho vật tư, thiết bị, phụ trợ..."
+      },
+      "kindergarten_sales_office": {
+        "plot_area": "5.803 m2",
+        "build_area": "2.321 m2",
+        "site_coverage": "40%",
+        "floors": "2 tầng",
+        "total_gfa": "4.642 m2",
+        "notes": "Diện tích lô đất: 5.803 m2\nDiện tích xây dựng: 2.321 m2\nMật độ xây dựng: 40%\nTầng cao: 2 tầng\nTổng diện tích sàn: 4.642 m2"
+      },
+      "subzone_ideas": [
+        "PK LEGACY: Nơi di sản trường tồn với thời gian",
+        "PK CENTURY: Nơi khơi nguồn cảm hứng sáng tạo",
+        "PK HARMONY: Nơi thiên nhiên và con người hòa quyện",
+        "PK VICTORY: Tinh hoa tạo tác tinh hoa"
+      ]
+    },
+    "shophouse_stats": {
+      "all_project_stats_text": "04 phân khu:\n(Note: Dưới đây là số liệu Shophouse, không phải của cả phân khu, không bao gồm khu cây xanh, giao thông, trường học, bệnh viện...)\n\n1. Khu A - LEGACY (gồm 10 ô đất ~ 623 lô đất) - BAO GỒM 71 CĂN TRẢ NHÀ NƯỚC\n   + Diện tích đất Shophouse: 47.330 m2 (gồm DT đất các lô nhà + đường dạo giữa các block nhà)\n   + Diện tích đất các lô nhà: 45.933 m2\n   + Diện tích xây dựng: 38.780 m2  (TKCS)\n   + Tổng diện tích sàn XD: 166.781 m2 (TKCS)\n   + Tầng cao: 4-5 tầng\n\n   + Diện tích sàn Shophouse 4 tầng: 329 căn, diện tích sàn XD 164,6 m2 - 271,1m2/căn\n   + Diện tích sàn Shophouse 5 tầng: 294 căn, diện tích sàn XD 220 m2 - 561,4 m2/căn\n   + Diện tích lô đất: 50 - 168m2/lô\n\n* SỐ LIỆU SAU KHI TRỪ ĐI 71 CĂN TRẢ NHÀ NƯỚC: 552 lô đất (QLTK xác nhận 2.2025)\n   + Diện tích đất các lô nhà: 40.206,09 m2\n   + Diện tích xây dựng: 33.951 m2\n   + Tổng diện tích sàn XD: 145.403 m2\n\n   +  Shophouse 4 tầng: 305 căn, diện tích sàn XD 164,6 - 249,7 m2/căn\n   +  Shophouse 5 tầng: 247 căn, diện tích sàn XD 220 - 561,4 m2/căn\n\n2. Khu B - CENTURY (gồm 9 ô đất ~ 908 lô đất) - BAO GỒM 69 CĂN TRẢ NHÀ NƯỚC\n   + Diện tích đất Shophouse: 66.037 m2 (gồm DT đất các lô nhà + đường dạo giữa các block nhà)\n   + Diện tích đất các lô nhà: 64.917 m2\n   + Diện tích xây dựng: 55.111 m2  (TKCS)\n   + Tổng diện tích sàn xây dựng: 228.968 m2  (TKCS)\n   + Tầng cao: 4-5 tầng\n\n  +  Shophouse 4 tầng: 638 căn, diện tích sàn XD 160,2 m2 - 371,1 m2/căn\n  +  Shophouse 5 tầng: 270 căn, diện tích sàn XD 231,7 m2 - 546,5 m2/căn\n  +  Diện tích lô đất: 50 - 157,9 m2/lô\n\n* SỐ LIỆU SAU KHI TRỪ ĐI 69 CĂN TRẢ NHÀ NƯỚC: 839 lô đất (QLTK xác nhận 2.2025)\n   + Diện tích đất các lô nhà: 60.501 m2\n   + Diện tích xây dựng: 51.352 m2\n   + Tổng diện tích sàn XD: 213.913 m2\n\n  +  Shophouse 4 tầng: 575 căn, diện tích sàn XD 160,2 - 371,1 m2/căn\n  +  Shophouse 5 tầng: 264 căn, diện tích sàn XD 231,7 - 546,5 m2/căn\n\n3. Khu C - HARMONY (gồm 10 ô đất ~ 496 lô đất) - SS ĐẦU TƯ XÂY DỰNG TOÀN BỘ\n   + Diện tích đất Shophouse: 36.216 m2 (gồm DT đất các lô nhà + đường dạo giữa các block nhà)\n   + Diện tích đất các lô nhà: 35.516 m2\n   + Diện tích xây dựng: 30.272 m2 (TKCS)\n   + Tổng diện tích sàn XD: 125.154 m2  (TKCS)\n   + Tầng cao: 4-5 tầng\n\nShophouse 4 tầng: 348 lô, diện tích sàn XD 144,6 m2 - 325,2 m2/căn\nShophouse 5 tầng: 148 lô, diện tích sàn XD 211 m2 - 519,8 m2/căn\nDiện tích lô đất: 50 - 137,2 m2/lô\n\n4. Khu D - VICTORY (gồm 9 ô đất ~ 421 lô đất) - BAO GỒM 7 CĂN TRẢ NHÀ NƯỚC\n   + Diện tích đất Shophouse: 31.561 m2 (gồm DT đất các lô nhà + đường dạo giữa các block nhà)\n   + Diện tích đất các lô nhà: 30.534 m2\n   + Diện tích xây dựng: 26.354 m2  (TKCS)\n   + Tổng diện tích sàn XD: 114.596 m2 (TKCS)\n   + Tầng cao: 4-5 tầng\n\n   + Shophouse 4 tầng: 181 lô, diện tích sàn XD 183,9 m2 - 318 m2/căn\n   + Shophouse 5 tầng: 240 lô, diện tích sàn XD 231,7 m2 - 405,6 m2/căn\n   + Diện tích lô đất: 52,5 - 102 m2/lô\n\n* SỐ LIỆU SAU KHI TRỪ ĐI 7 CĂN TRẢ NHÀ NƯỚC: 414 lô đất (QLTK xác nhận 2.2025)\n   + Diện tích đất các lô nhà: 30.041 m2\n   + Diện tích xây dựng: 25.917 m2\n   + Tổng diện tích sàn XD: 112.938 m2\n\n   + Shophouse 4 tầng: 174 căn, diện tích sàn XD 183,9 - 318 m2/căn\n   + Shophouse 5 tầng: 240 căn, diện tích sàn XD 231,7 - 405,6 m2/căn",
+      "typical_4f": "Mẫu Shophouse kinh doanh 4 tầng (điển hình):\nKích thước lô đất: 12m x 5m\nDiện tích lô đất: 60 m2\nDiện tích xây dựng: 50m2\nMật độ xây dựng: 83%\n01 thang máy, 01 thang bộ\n- Tầng 1: Không gian kinh doanh, WC\n- Tầng 2: Phòng ngủ Master\n- Tầng 3: 02 phòng ngủ khép kín\n- Tầng 4: Phòng khách, bếp, ăn, WC",
+      "typical_5f": "Mẫu Shophouse kinh doanh 5 tầng (điển hình):\n    - Kích thước lô đất: 15m x 5m\n    - Diện tích lô đất: 75 m2\n    - Diện tích xây dựng: 68,7 m2\n    - Mật độ xây dựng: 91,6%\n    - 01 thang máy, 01 thang bộ\n    Bố trí công năng:\n    - Tầng 1: Không gian kinh doanh (Nhà hàng), WC, bếp, kho\n    - Tầng 2: Không gian kinh doanh (Nhà hàng), WC, khu vực soạn chia\n    - Tầng 3: Phòng ngủ Master\n    - Tầng 4: 02 phòng ngủ\n    - Tầng 5: Phòng khách, bếp, ăn, sân phơi",
+      "dimension_sheet_samples": [
+        {
+          "model": "N33, N34",
+          "floors": 4,
+          "lot_size": "5m x 15m",
+          "land_area": "75 m2",
+          "build_area": "67,5 m2",
+          "floor1_build_area": "67,5 m2"
+        },
+        {
+          "model": "N121",
+          "floors": 4,
+          "lot_size": "5m x 20m",
+          "land_area": "100 m2",
+          "build_area": "80 m2",
+          "floor1_build_area": "80 m2"
+        },
+        {
+          "model": "N25",
+          "floors": 4,
+          "lot_size": "5m x 11m",
+          "land_area": "55 m2",
+          "build_area": "48,6 m2",
+          "floor1_build_area": "48,8 m2"
+        },
+        {
+          "model": "S3",
+          "floors": 5,
+          "lot_size": "5m x 15m",
+          "land_area": "75 m2",
+          "build_area": "67,5 m2",
+          "floor1_build_area": "67,5 m2"
+        },
+        {
+          "model": "S1",
+          "floors": 5,
+          "lot_size": "5m x 20m",
+          "land_area": "100 m2",
+          "build_area": "79,7 m2",
+          "floor1_build_area": "79,7 m2"
+        }
+      ],
+      "dt75_distribution": {
+        "A": {
+          "hqv": 0,
+          "road_24m": 0,
+          "internal": 8,
+          "total": 8
+        },
+        "B": {
+          "hqv": 0,
+          "road_24m": 0,
+          "internal": 116,
+          "total": 116
+        },
+        "C": {
+          "hqv": 0,
+          "road_24m": 0,
+          "internal": 63,
+          "total": 63
+        },
+        "D": {
+          "hqv": 0,
+          "road_24m": 33,
+          "internal": 13,
+          "total": 46
+        }
+      }
+    },
+    "construction_progress": {
+      "legal_progress": "- Từ Q2/2017 - Q3/2023: Thực hiện công tác chuẩn bị đầu tư và giải phóng mặt bằng\n- Từ Q1/2024 - Q4/2029:  phân thành 2 giai đoạn:\n  * GĐ 1: Hoàn thành các thủ tục về đất đai, xây dựng và thực hiện đầu tư xây dựng 1 số diện tích đã hoàn thành GPMB\n    Tiến độ GĐ1:\n    + Từ Q1/2024 - Q4/2024: Hoàn thiện thủ tục đất đai, cấp phép thi công\n    + Từ Q4/2024 - Q4/2029: thực hiện xây dựng và bàn giao đưa vào khai thác, kinh doanh, sử dụng\n  * GĐ2: Hoàn thành GPMB, các thủ tục đất đai các công trình còn lại\n    + Từ Q1/2024 - Q2/2025: GPMB và hoàn thành thủ tục đất đai\n    + Từ Q3/2025 - Q4/2029: Xây dựng hạ tầng kỹ thuật, bàn giao các ô đất sạch cho thành phố, đưa vào sử dụng đồng bộ với GĐ1",
+      "groundbreaking": [
+        "Lễ động thổ dự án: 31/5/2024",
+        "Khởi công tuyến đường nối đường HQV kéo dài: 5/1/2025",
+        "Khởi công xây dựng bệnh viện: 21/03/2025"
+      ],
+      "handover_history": [
+        "21/07/2025 (dự kiến, theo bản số liệu SCG 8/2024)",
+        "14/8/2025 (dự kiến, cập nhật 1/2025)",
+        "23/12/2025 (cập nhật 8/4/2025)",
+        "Bàn giao Quý 3 năm 2026"
+      ],
+      "zones": [
+        "Zone 1 - PK Victory",
+        "Zone 2 - PK Legacy",
+        "Zone 3 - PK Harmony",
+        "Zone 4 - PK Wonder"
+      ]
+    },
+    "sales_policy": {
+      "document_name": "Chính sách bán hàng dự án Noble Palace Tay Thang Long tháng 12/2025",
+      "effective_from": "02/12/2025",
+      "scope": {
+        "applicable_customers": "Khách hàng mua sản phẩm bất động sản tại Dự án Noble Palace Tay Thang Long, thỏa mãn điều kiện chính sách",
+        "products": "Các sản phẩm thuộc dự án Noble Palace Tay Thang Long",
+        "handover_standard": "Xây thô, hoàn thiện mặt ngoài",
+        "condition": "Áp dụng với khách hàng ký phiếu/thỏa thuận/xác nhận đặt cọc trên Noble App trong thời gian hiệu lực chính sách"
+      },
+      "gifts": {
+        "debit_card": [
+          {
+            "condition": "Lớn hơn 90m2",
+            "value": "300.000.000 VND",
+            "bank": "KLB"
+          },
+          {
+            "condition": "Từ 75m2 đến 90m2",
+            "value": "200.000.000 VND",
+            "bank": "BIDV"
+          },
+          {
+            "condition": "Nhỏ hơn 75m2",
+            "value": "180.000.000 VND",
+            "bank": "MB"
+          }
+        ],
+        "fortune_gift": "Từ 75m2 trở lên tặng 01 cây vàng, giá trị tương đương 150.000.000 VND, trừ trực tiếp vào giá bán",
+        "settlement_gift": [
+          {
+            "subzone": "Victory",
+            "discount": "1%"
+          },
+          {
+            "subzone": "Legacy",
+            "discount": "1,5%"
+          }
+        ],
+        "five_star_service": "Miễn phí quản lý vận hành 24 tháng kể từ ngày nhận bàn giao chính thức",
+        "business_support": [
+          "Miễn phí mở gian hàng điện tử trên Noble App",
+          "Tiếp cận gói vay tín chấp lên tới 2 tỷ đồng theo quy định Kiên Long Bank"
+        ]
+      },
+      "payment_standard": {
+        "policy_discount": "Chiết khấu 2% trên tổng giá trị sản phẩm (không gồm VAT và KPBT) nếu thanh toán theo tiến độ chuẩn",
+        "schedule": [
+          {
+            "stage": "Đặt cọc",
+            "amount": "300.000.000 VND",
+            "timing": "Ngày ký và đóng đủ 300 triệu/sản phẩm"
+          },
+          {
+            "stage": "Đợt 1",
+            "amount": "15% giá trị HĐMB gồm VAT (bao gồm tiền đặt cọc)",
+            "timing": "Ký HĐMB trong 07 ngày kể từ ngày ký TTĐC"
+          },
+          {
+            "stage": "Đợt 2",
+            "amount": "10% giá trị HĐMB gồm VAT",
+            "timing": "Trong vòng 07 ngày kể từ đợt 1"
+          },
+          {
+            "stage": "Đợt 3",
+            "amount": "20% giá trị HĐMB gồm VAT",
+            "timing": "Trong vòng 30 ngày kể từ đợt 2"
+          },
+          {
+            "stage": "Đợt 4",
+            "amount": "25% giá trị HĐMB gồm VAT",
+            "timing": "Trong vòng 60 ngày kể từ đợt 3"
+          },
+          {
+            "stage": "Đợt 5",
+            "amount": "30% giá trị HĐMB gồm VAT + 100% KPBT",
+            "timing": "Theo thông báo bàn giao thô của CĐT (Khu A dự kiến QII/2026; Khu D dự kiến QIV/2025)"
+          },
+          {
+            "stage": "Đợt 6",
+            "amount": "5% giá trị HĐMB (không gồm VAT)",
+            "timing": "Khi có thông báo bàn giao GCN; khấu trừ từ giá trị thanh toán đợt 5"
+          }
+        ],
+        "early_standard_payment_discount": "Nếu thanh toán sớm hơn tiến độ chuẩn: chiết khấu 9%/năm trên số tiền và số ngày thanh toán sớm; ưu đãi trừ vào đợt cuối cùng"
+      },
+      "payment_early": {
+        "policy_discount": "Chiết khấu 10% trên tổng giá trị sản phẩm (không gồm VAT và KPBT)",
+        "schedule": [
+          {
+            "stage": "Đặt cọc",
+            "amount": "300.000.000 VND",
+            "timing": "Ngày ký và đóng đủ 300 triệu/sản phẩm"
+          },
+          {
+            "stage": "Đợt 1",
+            "amount": "15% giá trị HĐMB gồm VAT (bao gồm tiền đặt cọc)",
+            "timing": "Ký HĐMB trong 07 ngày kể từ ngày ký TTĐC"
+          },
+          {
+            "stage": "Đợt 2",
+            "amount": "15% giá trị HĐMB gồm VAT",
+            "timing": "Trong vòng 07 ngày kể từ đợt 1"
+          },
+          {
+            "stage": "Đợt 3",
+            "amount": "70% giá trị HĐMB gồm VAT",
+            "timing": "Trong vòng 30 ngày kể từ đợt 2"
+          },
+          {
+            "stage": "Đợt 4",
+            "amount": "100% KPBT",
+            "timing": "Theo thông báo bàn giao thô của CĐT (Khu A dự kiến QII/2026; Khu D dự kiến QIV/2025)"
+          },
+          {
+            "stage": "Đợt 5",
+            "amount": "5% giá trị HĐMB (không gồm VAT)",
+            "timing": "Khi có thông báo bàn giao GCN; khấu trừ từ giá trị thanh toán đợt 3"
+          }
+        ]
+      },
+      "bank_loan": {
+        "max_loan": "Tối đa 70% GT HĐMB (gồm VAT, không gồm KPBT)",
+        "interest_support": "0% trong 18 tháng kể từ lần giải ngân đầu tiên, nhưng không quá 12 tháng kể từ ngày bàn giao sản phẩm",
+        "principal_grace": "Ân hạn nợ gốc trong thời gian HTLS",
+        "schedule": [
+          {
+            "stage": "Đặt cọc",
+            "amount": "300.000.000 VND"
+          },
+          {
+            "stage": "Đợt 1",
+            "amount": "15% GT HĐMB gồm VAT (bao gồm tiền đặt cọc)",
+            "payer": "KH vốn tự có"
+          },
+          {
+            "stage": "Đợt 2",
+            "amount": "10% GT HĐMB gồm VAT",
+            "payer": "KH vốn tự có"
+          },
+          {
+            "stage": "Đợt 3",
+            "amount": "70% GT HĐMB gồm VAT",
+            "payer": "Ngân hàng giải ngân"
+          },
+          {
+            "stage": "Đợt 4",
+            "amount": "5% GT HĐMB gồm VAT + 100% KPBT",
+            "payer": "KH vốn tự có"
+          },
+          {
+            "stage": "Đợt 5",
+            "amount": "5% GT HĐMB (không gồm VAT)",
+            "payer": "Theo thông báo GCN"
+          }
+        ]
+      },
+      "general_rules": [
+        "Ngày ghi nhận đặt cọc là ngày khách hàng chuyển đủ số tiền đặt cọc",
+        "Nếu các đợt thanh toán trùng hoặc vượt thời điểm bàn giao thì thanh toán tại thời điểm nhận bàn giao",
+        "Nếu đến hạn rơi vào ngày nghỉ/lễ thì gia hạn sang ngày làm việc đầu tiên sau đó",
+        "Chỉ bàn giao nhà khi khách hàng đã thanh toán lũy kế đến 100% GT HĐMB gồm VAT và hoàn tất nghĩa vụ tài chính phát sinh",
+        "Khoản 5% GT HĐMB cuối cùng được tính lãi 9%/năm từ ngày CĐT nhận đủ tiền đến ngày nhận GCN, tùy điều khoản hợp đồng vay"
+      ],
+      "discount_order": [
+        "CK1: Quà tặng thẻ debit",
+        "CK2: Quà tặng tài lộc",
+        "CK3: Quà tặng an cư",
+        "CK4: CK theo phương án thanh toán",
+        "CK5: CK khác (nếu có, ví dụ thanh toán sớm hơn tiến độ chuẩn)"
+      ]
+    },
+    "livestream_marketing": {
+      "plan": {
+        "project": "Noble Palace Tay Thang Long",
+        "project_issue": "Dự án đang có sóng, tuy nhiên giỏ hàng ra của phân khu Victory và Legacy chủ yếu đi được hàng shophouse diện tích nhỏ, còn lại các S lớn từ 75m2 đổ lên và đặc biệt 100m2 đang tồn nhiều. Đặc biệt đối thủ cạnh tranh trực tiếp là Vin Wonder City cùng loại hình sản phẩm và cùng khu vực, tuy nhiên KD đánh giá CSBH hiện tại của dự án rất ưu đãi cho khách hàng",
+        "strategy": "Bắt sóng, đẩy mạnh chiến lược phân tích tiềm năng khu vực (hội tụ đủ 2 yếu tố: hạ tầng được triển khai mạnh và dư địa tăng giá còn lớn.) + tài sản hiện hữu bàn giao trong 2026 + CSBH bán hàng kết hợp Noble Capital => phù hợp với khẩu vị khách thích nhà đất và đầu tư dài hạn, khai thác ở và kinh doanh, tối ưu hiệu suất trên từng m²",
+        "live_1_goal": "Làm nóng thị trường, Tạo FOMO, Ghim tư duy “đang ở chân sóng”",
+        "live_1_content": "Hạ tầng khu Tây đang ở giai đoạn nào – và vì sao đây là lúc xuống tiền?\nA. Chia sẻ vấn đề thị trường - mời chủ sàn\n“Không ai tiếc vì không mua Mỹ Đình bây giờ.\nNgười ta chỉ tiếc vì đã không mua Mỹ Đình 10 năm trước.”\nSo sánh kịch bản của Mỹ Đình: cũng phía Tây Hà Nội, Mỹ Đình từng bị coi là \"xa trung tâm\", nhưng khi hạ tầng hoàn thiện, khu vực này đã trở thành một trong những điểm tăng giá mạnh nhất Hà Nội.\n=>>>> Và câu chuyện đó… đang lặp lại.\n\n- Tư duy đầu tư - quy luật thị trường\n1 chu kỳ hạ tầng có 4 bước:\nB1: Quy hoạch\nB2: Thi công\nB3: Bắt đầu có lưu lượng\nB4: Hoàn thành, Ổn định, Phát triển\n=> Nhấn mạnh: Mua ở bước 4 = mua đỉnh. Mua ở bước 2–3 = có biên lợi nhuận\n→ Khu Tây hiện tại: cuối bước 2 – bắt đầu bước 3\n- Khu Tây có những hạ tầng gì, mang nhiệm vụ gì và tiến độ đang ra sao =>Không chỉ 1 tuyến đường, mà là cả hệ thống hạ tầng đang cùng lúc hình thành\n- Đặc biệt Q4,2026 Đại lộ TTL thông tuyến, cũng là thời điểm palace TTL bàn giao tới khách hàng -  Sự đồng pha giữa tiến độ hạ tầng và thời điểm vận hành dự án được xem là “đòn bẩy kép”: vừa kích hoạt giá trị tài sản, vừa tạo điều kiện để khai thác kinh doanh ngay khi nhận bàn giao.\n\nB. Điểm lại các key tạo nên khác biệt của shophouse Palace TTL (ngầm so sánh vs Vin)\n\n1. Đường xuyên tâm dự án là Đường nối HQV kéo dài - Đường quy hoạch loại 1 của thành phố - tương lai trở thành trần duy hưng, lê văn lương mới, kế cận là QL32, Đại lộ TTL\n=> ăn trực tiếp lưu lượng di chuyển, đón dòng người qua mỗi ngày chứ không chỉ phục vụ mình cư dân nội khu => nhà phố thủ đô\n2.  Không có sự cạnh tranh với các Mall, mỗi thương chủ được trao quyền tự chủ thương hiệu, tự xây dựng mô hình kinh doanh, trở thành những \"\"nhà tạo phố\"\" - chủ thể định hình diện mạo và sức sống của toàn tuyến. Từ đây, khả năng hình thành những tuyến phố chuyên đề, những cụm ngành hàng đặc trưng sẽ cao hơn, gia tăng tính nhận diện và sức hút dài hạn cho toàn dự án.\n3. Công nghệ hỗ trợ kinh doanh tối đa + số hóa làng nghề địa phương\n4. Hệ sinh thái kéo dòng khách đến\n- bệnh viện\n- trường học\n- câu chuyện vận hành các hoạt động điểm đến\n5. Được vận hành bởi WOrldhotels Residences\n6. Dự án đã hiện hữu, sắp bàn giao\n7. CSBH: mức giá chỉ từ 60 triệu/m2 sàn xây dựng, đã gồm VAT và còn chưa tính đến hàng loạt chính sách bán hàng hấp dẫn khác, Vốn tự có chỉ cần từ 4,5 tỷ đồng( Khi mặt bằng chung cư sơ cấp khu Tây đã neo ở ngưỡng 70–90 triệu đồng/m²)",
+        "live_2_goal": "Định hướng tư duy đầu tư, tạo sự quan tâm loại hình shophouse diện tích vừa và lớn",
+        "live_2_content": "Xu hướng “điểm đến trải nghiệm” trong mô hình kinh doanh hiện đại và giới thiệu chuyên sâu về sản phẩm shophouse 75m2 và shopshoue 100m2\n\n- Xu hướng điểm đến trải nghiệm: Thị trường bán lẻ đang đổi chiều khi “trải nghiệm” trở thành yếu tố giữ chân khách hàng. Người tiêu dùng giờ không chỉ tìm nơi mua sắm, mà tìm một không gian để gặp gỡ, kết nối và tận hưởng phong cách sống. =>Sự thay đổi này kéo theo yêu cầu khắt khe hơn về mặt bằng kinh doanh. Diện tích vừa và lớn để tổ chức không gian đa lớp, mặt tiền rộng để tăng nhận diện, vị trí nằm trên trục giao thông chiến lược với lưu lượng ổn định - tất cả đang trở thành “bộ tiêu chí vàng” của các thương hiệu F&B, bán lẻ và dịch vụ cao cấp.\n- Giới thiệu chuyên sâu về đặc điểm khác biệt của 2 loại hình này:\n𝟏𝟎𝟎𝐦²  - Không gian của trải nghiệm và định vị\n+ Phù hợp F&B dine-in, wellness, studio, showroom tư vấn... – những mô hình cần chiều sâu không gian để kể câu chuyện thương hiệu.\n+ Mặt bằng rộng, tạo trải nghiệm trọn vẹn\n+ Sở hữu mặt tiền tại các trục đường chiến lược như đường nối đường Hoàng Quốc Việt kéo dài\n 𝟕𝟓𝐦² – Vận hành tinh gọn\n+ Phù hợp F&B take-away, retail tiện ích, dịch vụ tần suất cao.\n+ Không gian vừa đủ để tối ưu hiệu suất, vận hành linh hoạt và duy trì nhịp doanh thu ổn định mỗi ngày.\n- Phân tích thiết kế công năng sử dụng, tối ưu hiệu suất trên từng m2.\n- CSBH: Với mức tài chính tương đương một căn duplex 150m2 trong nội đô, khách hàng đã có thể sở hữu một căn nhà phố diện tích đất 100m2, nhưng có diện tích sử dụng lên tới hơn 500m2, mở ra biên độ khai thác không gian và giá trị thương mại vượt trội.\n- Quay số trúng quyền mua căn với giá ưu đãi",
+        "live_3_goal": "Tùy tình hình kinh doanh xem có mở livestream giới thiệu giỏ hàng, chuyên sâu về csbh và so sánh phân tích bài toán đầu tư, tối ưu hiệu suất vs shophouse/duplex nội đô",
+        "live_3_content": null,
+        "live_4_goal": null,
+        "live_4_content": null
+      },
+      "formats": {
+        "standard": {
+          "level": "Standard (chủ yếu cung cấp thông tin) - 40-50'",
+          "content_format": "1. Livestream giới thiệu sản phẩm:\n**Tỉ trọng nội dung:\n20% thông tin thị trường\n50% giới thiệu dự án\n20% tư vấn chính sách\n10% giao đãi tạo FOMO cho hoạt động phiên sau\n\nII. Livestream định hướng thị trường\n**Tỉ trọng nội dung:\n30% thông tin thị trường: phân tích vĩ mô, khu vực\n30% góc nhìn chuyên gia\n40% giới thiệu dự án & chính sách\n\nIII. Quay số trúng quyền đặt mua\n**Tỉ trọng nội dung:\n20% Case bán hàng đặc biệt tạo mood\n40% Giới thiệu dự án\n20% Tư vấn chính sách\n20% Quay số tung voucher",
+          "characters": "1 MC + 1 Sale\n\nCần KD định hướng lựa chọn để xây dựng hình ảnh các nhân vật sale thành các chuyên gia - phân chia theo:\n1. Dòng sản phẩm/ Phân khúc\n2. Khu vực: VD riêng Ciputra, riêng Hưng Yên, riêng Sài Gòn",
+          "outputs": "01 livestream\n01 - 02 highlight các đoạn key tư vấn, gảy thành vấn đề",
+          "production": "- Ghi hình trước & phát live sau với các phiên không có nội dung quay thưởng realtime\n- Dồn lịch ghi hình: 2 phiên/ ngày để tối ưu thời gian sản xuất + có sẵn nguồn nội dung phát gối nhau\n- Các nội dung tung voucher/ quay thưởng: quay trực tiếp tại hội trường tầng 5 để đảm bảo về kỹ thuật",
+          "context": "Trong 1 phiên live kết hợp 2 bối cảnh:\n- Phương án 1: bối cảnh hội trường tầng 5 (bàn talk, màn LED) + fake 1 điểm cầu tiến độ/ sa bàn\n- Phương án 2: set up dạng talkshow lifestyle (nhân vật ngồi ghế sofa tầng 3) + fake giao diện màn LED/ màn hình TV trên đầu nhân vật, để nhân vật giao đãi, bình luận, giải đáp thắc mắc cùng khán giả",
+          "technology": "1. Kling motion control ghép nhân vật Noble AI vào điểm cầu tiến độ/ sa bàn trên source quay sẵn có"
+        },
+        "pro": {
+          "level": "Pro (thuyết phục, thay đổi mindset, kích thích CTA) - 45-60'",
+          "characters": "1 MC + 1 Sale + 1 Chuyên gia\n\nMời thêm các chuyên gia về đầu tư, tài chính cá nhân, quy hoạch, kiến trúc... để có thêm góc nhìn trung lập, tăng chiều sâu nội dung",
+          "outputs": "01 livestream\n01 video infographic bóc tách từ góc nhìn chuyên gia\n01 video highlight case bán hàng/ highlight tổng",
+          "production": "Ghi hình real-time 100%",
+          "context": "Bối cảnh fix tại hội trường tầng 5 hoặc tầng 3\nKết hợp đa dạng tư liệu:\n+ Băng/ trám giới thiệu dự án\n+ Slide chính sách\n+ Video tiến độ\n+ Bản đồ quy hoạch",
+          "technology": "1. Kling motion control ghép nhân vật Noble AI vào điểm cầu tiến độ/ sa bàn trên source quay sẵn có\n2. Virtual tour - tư liệu giới thiệu dự án\n3. Kết nối đa điểm cầu: thêm nhà mẫu\n4. Booking khớp căn (công nghệ trên NobleX App)"
+        },
+        "hero": {
+          "level": "Hero (thuyết phục, thay đổi mindset) - 80-90'"
+        }
+      }
+    }
+  },
+  "source_map": {
+    "official_uploaded_files": [
+      {
+        "name": "FACTSHEET_NOBLE PALACE TAY THANG LONG WORLDHOTELS RESIDENCES.xlsx",
+        "role": "factsheet workbook / current official project source"
+      },
+      {
+        "name": "02.12.2025 CSBH SỐ 574 - CSBH NOBLE PALACE TAY THANG LONG - HĐMB..pdf",
+        "role": "sales policy / payment & incentive source"
+      },
+      {
+        "name": "Định hướng nội dung livestream (1).xlsx",
+        "role": "marketing livestream strategy and format source"
+      }
+    ],
+    "web_reference_public_pr": [
+      {
+        "url": "https://cafef.vn/du-an-hang-hieu-cua-sunshine-group-don-cu-hich-tu-cau-thuong-cat-hong-ha-188260403151917557.chn",
+        "role": "PR/public reference"
+      },
+      {
+        "url": "https://baodautu.vn/du-an-hang-hieu-cua-sunshine-group-don-cu-hich-tu-cau-thuong-cat-hong-ha-d559087.html",
+        "role": "PR/public reference"
+      },
+      {
+        "url": "https://tienphong.vn/du-an-hang-hieu-cua-sunshine-group-don-cu-hich-tu-cau-thuong-cat-hong-ha-post1832510.tpo",
+        "role": "PR/public reference"
+      },
+      {
+        "url": "https://24hmoney.vn/posts/cu-hich-cau-thuong-cat--hong-ha-du-an-nao-trong-vung-huong-loi-lon-nhat-c55a2767024.html",
+        "role": "PR/public reference / secondary aggregation"
+      },
+      {
+        "url": "https://markettimes.vn/du-an-hang-hieu-cua-sunshine-group-don-cu-hich-tu-cau-thuong-cat-hong-ha-112795.html",
+        "role": "PR/public reference"
+      }
+    ],
+    "web_reference_corporate_context": [
+      {
+        "url": "https://ode.vn/hang-loat-du-an-ty-do-ve-tay-sunshine-group/",
+        "role": "corporate/context reference"
+      },
+      {
+        "url": "https://thanhnien.vn/sunshine-groupgiai-ma-khat-vong-lon-trong-ky-nguyen-moi-tu-cuoc-tai-cau-truc-dot-pha-185251012120502195.htm",
+        "role": "corporate/context reference"
+      },
+      {
+        "url": "https://sunshinegroup.vn/ha-noi-huong-toi-ky-nguyen-sieu-do-thi-bat-dong-san-thu-do-truoc-van-hoi-moi/",
+        "role": "corporate/context reference"
+      },
+      {
+        "url": "https://sunshinegroup.vn/sunshine-group-va-khat-vong-phung-su-quoc-gia-nhin-tu-no-luc-kien-tao-gia-tri-thuc-va-lam-chu-cong-nghe-loi/",
+        "role": "corporate/context reference"
+      },
+      {
+        "url": "https://reatimes.vn/sunshine-group-tu-tai-cau-truc-den-dot-pha-tang-truong-mo-hinh-gia-tri-thuc-trong-chu-ky-moi-202251023013821223.htm",
+        "role": "corporate/context reference"
+      }
+    ],
+    "pending_external_sources": [
+      {
+        "url": "https://docs.google.com/spreadsheets/d/10xDhKfGE-ApemVfTGnycmendHTjH3v5Hz42b9_DW75o/edit?usp=drivesdk",
+        "reason": "Google Sheet link was shared but not exported/uploaded, so contents were not ingested directly"
+      },
+      {
+        "url": "https://vietnamnet.vn/du-an-hang-hieu-cua-sunshine-group-don-cu-hich-tu-cau-thuong-cat-hong-ha-2502871.html",
+        "reason": "duplicate PR/public article; kept out of final core pack to reduce redundancy"
+      },
+      {
+        "url": "https://m.cafef.vn/hon-51000-can-chung-cu-sap-do-bo-thanh-pho-giau-nhat-viet-nam-sunshine-group-masterise-ap-dao-thi-truong-188260403105207508.chn",
+        "reason": "mobile Cafef article was not fetched successfully in this pass"
+      }
+    ]
+  },
+  "qa_dataset_size": 45
+}

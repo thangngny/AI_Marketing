@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>AI Marketing Assistant</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        :root {
+            --brand: #0070f3;
+            --brand-dark: #0056c7;
+            --bg: #f0f2f5;
+            --chat-bg: #ffffff;
+            --log-bg: #111827;
+            --bubble-user: #0070f3;
+            --bubble-bot: #f1f5f9;
+            --text-bot: #1e293b;
+            --border: #e2e8f0;
+            --header-h: 56px;
+            --input-h: 68px;
+            --font: -apple-system, 'Segoe UI', system-ui, sans-serif;
+        }
+
+        body {
+            font-family: var(--font);
+            background: var(--bg);
+            height: 100dvh;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        /* ── HEADER ─────────────────────────── */
+        .header {
+            height: var(--header-h);
+            background: var(--brand);
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 16px;
+            flex-shrink: 0;
+            box-shadow: 0 2px 8px rgba(0,112,243,.35);
+            z-index: 10;
+        }
+        .header-title { font-size: 17px; font-weight: 700; letter-spacing: .3px; }
+        .header-badge {
+            font-size: 11px;
+            background: rgba(255,255,255,.22);
+            border-radius: 20px;
+            padding: 3px 10px;
+            letter-spacing: .4px;
+        }
+        .toggle-log-btn {
+            background: rgba(255,255,255,.18);
+            border: none;
+            color: #fff;
+            border-radius: 8px;
+            padding: 6px 12px;
+            font-size: 12px;
+            cursor: pointer;
+            display: none; /* shown only on mobile via media query */
+        }
+
+        /* ── MAIN LAYOUT ────────────────────── */
+        .main {
+            flex: 1;
+            display: flex;
+            overflow: hidden;
+            gap: 12px;
+            padding: 12px;
+        }
+
+        /* ── CHAT PANEL ─────────────────────── */
+        .chat-panel {
+            flex: 2;
+            background: var(--chat-bg);
+            border-radius: 16px;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 2px 16px rgba(0,0,0,.08);
+            overflow: hidden;
+            min-width: 0;
+        }
+
+        .messages {
+            flex: 1;
+            padding: 16px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            scroll-behavior: smooth;
+        }
+
+        .message {
+            max-width: 82%;
+            padding: 11px 15px;
+            border-radius: 18px;
+            line-height: 1.55;
+            word-break: break-word;
+            white-space: pre-wrap;
+            font-size: 14.5px;
+            animation: popIn .18s ease;
+        }
+        @keyframes popIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+        .msg-user {
+            background: var(--bubble-user);
+            color: #fff;
+            align-self: flex-end;
+            border-bottom-right-radius: 4px;
+        }
+        .msg-bot {
+            background: var(--bubble-bot);
+            color: var(--text-bot);
+            align-self: flex-start;
+            border-bottom-left-radius: 4px;
+        }
+        .msg-bot a { color: var(--brand); text-decoration: underline; }
+
+        /* links inside bot messages */
+        .msg-bot a[href^="/api/files/download"] {
+            display: inline-block;
+            margin-top: 4px;
+            font-weight: 600;
+        }
+
+        /* ── INPUT AREA ─────────────────────── */
+        .input-area {
+            padding: 10px 12px;
+            border-top: 1px solid var(--border);
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            background: var(--chat-bg);
+            flex-shrink: 0;
+        }
+        .input-area input {
+            flex: 1;
+            padding: 11px 16px;
+            border: 1.5px solid var(--border);
+            border-radius: 24px;
+            font-size: 15px;
+            font-family: var(--font);
+            outline: none;
+            transition: border-color .2s;
+            min-width: 0;
+            background: #f8fafc;
+        }
+        .input-area input:focus { border-color: var(--brand); background: #fff; }
+        .send-btn {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            border: none;
+            background: var(--brand);
+            color: #fff;
+            font-size: 20px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            transition: background .2s, transform .1s;
+        }
+        .send-btn:hover  { background: var(--brand-dark); }
+        .send-btn:active { transform: scale(.92); }
+
+        /* ── LOG PANEL ──────────────────────── */
+        .log-panel {
+            flex: 1;
+            background: var(--log-bg);
+            border-radius: 16px;
+            box-shadow: 0 2px 16px rgba(0,0,0,.18);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            min-width: 0;
+        }
+        .log-header {
+            padding: 10px 14px;
+            color: #6ee7b7;
+            font-size: 11px;
+            font-family: monospace;
+            letter-spacing: .6px;
+            border-bottom: 1px solid #1f2937;
+            flex-shrink: 0;
+        }
+        .log-body {
+            flex: 1;
+            overflow-y: auto;
+            padding: 12px 14px;
+            font-family: monospace;
+            font-size: 11.5px;
+            color: #a3e635;
+        }
+        .log-entry { margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px dashed #1f2937; }
+        .intent-badge {
+            display: inline-block;
+            background: #fbbf24;
+            color: #111;
+            font-weight: 700;
+            font-size: 10px;
+            padding: 2px 8px;
+            border-radius: 4px;
+            margin-bottom: 4px;
+            letter-spacing: .4px;
+        }
+        .log-raw { color: #94a3b8; white-space: pre-wrap; margin-top: 4px; font-size: 10.5px; }
+
+        /* ── MOBILE: stack vertically ───────── */
+        @media (max-width: 700px) {
+            .main { flex-direction: column; gap: 0; padding: 0; }
+
+            .chat-panel {
+                border-radius: 0;
+                box-shadow: none;
+                flex: 1;
+            }
+
+            .log-panel {
+                border-radius: 0;
+                box-shadow: none;
+                height: 38vh;
+                flex: none;
+                display: none; /* hidden by default on mobile, toggled */
+            }
+            .log-panel.visible { display: flex; }
+
+            .toggle-log-btn { display: block; }
+
+            .message { max-width: 90%; font-size: 14px; }
+            .header-badge { display: none; }
+            .messages { padding: 12px; }
+        }
+
+        /* ── Download button ─────────────────── */
+        .dl-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin: 4px 4px 0 0;
+            padding: 8px 14px;
+            background: var(--brand);
+            color: #fff !important;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 600;
+            text-decoration: none !important;
+            transition: background .2s;
+        }
+        .dl-btn:hover { background: var(--brand-dark); }
+
+        /* ── Markdown elements ─────────────────── */
+        .md-table { border-collapse: collapse; width: 100%; margin: 6px 0; font-size: 13px; }
+        .md-table td { border: 1px solid #cbd5e1; padding: 5px 10px; }
+        .md-table tr:first-child td { font-weight: 700; background: #f1f5f9; }
+        .md-table tr.sep { display: none; }
+        
+        .msg-bot h1 { font-size: 18px; margin: 12px 0 6px 0; color: var(--brand-dark); }
+        .msg-bot h2 { font-size: 16px; margin: 10px 0 4px 0; border-bottom: 1px solid #cbd5e1; padding-bottom: 2px; }
+        .msg-bot h3 { font-size: 15px; margin: 8px 0 2px 0; }
+        .messages::-webkit-scrollbar,
+        .log-body::-webkit-scrollbar { width: 4px; }
+        .messages::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+        .log-body::-webkit-scrollbar-thumb { background: #374151; border-radius: 4px; }
+
+        /* ── Typing indicator ───────────────── */
+        .typing-dots span {
+            display: inline-block;
+            width: 7px; height: 7px;
+            background: #94a3b8;
+            border-radius: 50%;
+            margin: 0 2px;
+            animation: blink 1.2s infinite both;
+        }
+        .typing-dots span:nth-child(2) { animation-delay: .2s; }
+        .typing-dots span:nth-child(3) { animation-delay: .4s; }
+        @keyframes blink {
+            0%,80%,100% { opacity: .2; transform: scale(.8); }
+            40%         { opacity: 1;  transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <span class="header-title">🤖 AI Marketing</span>
+    <span class="header-badge">AI Marketing in Action</span>
+    <button class="toggle-log-btn" onclick="toggleLog()">📋 Log</button>
+</div>
+
+<div class="main">
+    <!-- CHAT -->
+    <div class="chat-panel">
+        <div class="messages" id="chat">
+            <div class="message msg-bot">Hệ thống sẵn sàng. Bạn có thể hỏi về dự án, tạo kế hoạch IMC, viết kịch bản hoặc tra cứu thông tin.</div>
+        </div>
+        <div class="input-area">
+            <input type="text" id="userInput"
+                   placeholder="Nhập câu hỏi…"
+                   autocomplete="off"
+                   onkeypress="if(event.key==='Enter')sendMessage()">
+            <button class="send-btn" onclick="sendMessage()" title="Gửi">&#10148;</button>
+        </div>
+    </div>
+
+    <!-- LOG -->
+    <div class="log-panel" id="logPanel">
+        <div class="log-header">▸ ROUTING DASHBOARD</div>
+        <div class="log-body" id="logs"></div>
+    </div>
+</div>
+
+<script>
+    const sessionId = 'session-' + Math.random().toString(36).substr(2, 9);
+
+    function toggleLog() {
+        document.getElementById('logPanel').classList.toggle('visible');
+    }
+
+    /* Render markdown: bold, headers, links, tables */
+    function renderMarkdown(text) {
+        let out = text
+            .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+            // headers
+            .replace(/^# (.*$)/gm, '<h1>$1</h1>')
+            .replace(/^## (.*$)/gm, '<h2>$1</h2>')
+            .replace(/^### (.*$)/gm, '<h3>$1</h3>')
+            // bold
+            .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+            // download links → styled download button
+            .replace(/\[([^\]]+)\]\((\/api\/files\/download\/([^)]+))\)/g,
+                '<a class="dl-btn" href="$2" download="$3">⬇ $1</a>')
+            // generic markdown links
+            .replace(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g,
+                '<a href="$2" target="_blank" rel="noopener">$1</a>')
+            // markdown table → html table
+            .replace(/^(\|.+\|)$/gm, (row) => {
+                if (/^[\|\s\-:]+$/.test(row)) return '<tr class="sep"></tr>';
+                const cells = row.split('|').filter((_,i,a)=>i>0&&i<a.length-1);
+                return '<tr>' + cells.map(c=>`<td>${c.trim()}</td>`).join('') + '</tr>';
+            })
+            .replace(/(<tr.*<\/tr>[\s\S]*?)+/g, m => `<table class="md-table">${m}</table>`)
+            // line breaks
+            .replace(/\n/g, '<br>');
+        return out;
+    }
+
+    function appendMsg(html, sender, asHtml = false) {
+        const chat = document.getElementById('chat');
+        const div  = document.createElement('div');
+        div.className = `message msg-${sender}`;
+        if (asHtml) div.innerHTML = html;
+        else        div.textContent = html;
+        chat.appendChild(div);
+        chat.scrollTop = chat.scrollHeight;
+        return div;
+    }
+
+    function appendLog(intent, raw) {
+        const logs = document.getElementById('logs');
+        const div  = document.createElement('div');
+        div.className = 'log-entry';
+        div.innerHTML = `
+            <div class="intent-badge">ROUTE: ${intent || '?'}</div>
+            <div class="log-raw">${(raw || '').substring(0, 600)}</div>`;
+        logs.appendChild(div);
+        logs.scrollTop = logs.scrollHeight;
+    }
+
+    async function sendMessage() {
+        const input = document.getElementById('userInput');
+        const text  = input.value.trim();
+        if (!text) return;
+
+        appendMsg(text, 'user');
+        input.value = '';
+        input.disabled = true;
+
+        /* Typing dots */
+        const typing = appendMsg('<span class="typing-dots"><span></span><span></span><span></span></span>', 'bot', true);
+
+        try {
+            const res  = await fetch('/chat', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ message: text, sessionId })
+            });
+            const data = await res.json();
+            const fullText = data.response || data.error || 'No response';
+
+            typing.innerHTML = '';
+            typing.classList.remove('typing-dots');
+
+            // Always render as HTML (handles links, tables, bold)
+            typing.innerHTML = renderMarkdown(fullText);
+            document.getElementById('chat').scrollTop = 99999;
+
+            appendLog(data.intent, data.raw_output);
+        } catch (e) {
+            typing.textContent = 'Lỗi kết nối tới server.';
+        }
+
+        input.disabled = false;
+        input.focus();
+    }
+</script>
+
+</body>
+</html>

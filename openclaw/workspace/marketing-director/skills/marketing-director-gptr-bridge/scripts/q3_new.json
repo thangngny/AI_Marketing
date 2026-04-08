@@ -1,0 +1,230 @@
+{
+  "mode": "research",
+  "query": "Tổng hợp cho chị tình hình thị trường BĐS Ciputra - Hà Nội xem chủ đầu tư nào đang mạnh - yếu",
+  "research": {
+    "source": "live",
+    "task": "Tổng hợp cho chị tình hình thị trường BĐS Ciputra - Hà Nội xem chủ đầu tư nào đang mạnh - yếu",
+    "backend_task": "Câu hỏi chính: Tổng hợp cho chị tình hình thị trường BĐS Ciputra - Hà Nội xem chủ đầu tư nào đang mạnh - yếu\nRàng buộc chủ đề: chỉ tập trung bất động sản tại Việt Nam (đặc biệt Hà Nội nếu có).\nLoại bỏ kết quả không liên quan (thể thao, công nghệ phần cứng, mỹ phẩm, giải trí).\nƯu tiên nguồn chính thống, báo chí BĐS/kinh tế, thông cáo chính phủ; hạn chế listing quảng cáo và nội dung marketing quá broad.\nPhạm vi địa lý bắt buộc: Ciputra, Hà Nội.\nThực thể bắt buộc phải có trong kết quả: Ciputra Tay Ho, Ciputra.\nTên gọi khác của khu vực: Ciputra Hà Nội, KĐT Nam Thăng Long, Ciputra Tây Hồ — tìm kiếm theo cả các tên này.\nResearch plan (subquestions):\n- Bối cảnh thị trường tại Ciputra, Hà Nội trong giai đoạn gần đây.\n- Chủ thể/dự án nào có tín hiệu hiện diện mạnh hơn theo nguồn công khai.\n- Chủ thể nào hiện có ít tín hiệu công khai hơn và mức độ chắc chắn của kết luận.\n- Đánh giá bằng: độ phủ nguồn, mặt bằng giá, tiến độ/pháp lý, và mức truyền thông.\n- Vị thế riêng của Ciputra Tay Ho trong bối cảnh thị trường đang xét.\n- Vị thế riêng của Ciputra trong bối cảnh thị trường đang xét.",
+    "requirements": {
+      "main_topic": "Tổng hợp cho chị tình hình thị trường BĐS Ciputra - Hà Nội xem chủ đầu tư nào đang mạnh - yếu",
+      "query_intent": "market_position_assessment",
+      "geography": [
+        "Ciputra",
+        "Hà Nội"
+      ],
+      "time_range": null,
+      "time_months": [],
+      "time_year": null,
+      "time_quarter": null,
+      "included_entities": [
+        "Ciputra Tay Ho",
+        "Ciputra"
+      ],
+      "requested_lens": [],
+      "requested_deliverable": "market_summary",
+      "required_subanswers": [
+        "Kết luận nhanh",
+        "Nguồn mạnh nhất",
+        "Nhóm mạnh/nổi bật",
+        "Nhóm yếu/ít tín hiệu",
+        "Lý do đánh giá",
+        "Mức độ chắc chắn",
+        "Phần riêng cho thực thể bắt buộc"
+      ],
+      "complexity_score": 2
+    },
+    "research_plan": [
+      "Bối cảnh thị trường tại Ciputra, Hà Nội trong giai đoạn gần đây.",
+      "Chủ thể/dự án nào có tín hiệu hiện diện mạnh hơn theo nguồn công khai.",
+      "Chủ thể nào hiện có ít tín hiệu công khai hơn và mức độ chắc chắn của kết luận.",
+      "Đánh giá bằng: độ phủ nguồn, mặt bằng giá, tiến độ/pháp lý, và mức truyền thông.",
+      "Vị thế riêng của Ciputra Tay Ho trong bối cảnh thị trường đang xét.",
+      "Vị thế riêng của Ciputra trong bối cảnh thị trường đang xét."
+    ],
+    "research_id": "task_1775465612_4cf530d161",
+    "cache_hit": false,
+    "cache_ttl_sec": 300,
+    "research_mode": "standard_verified",
+    "ranking_mode": "none",
+    "allow_model_fill": false,
+    "channel_output": {
+      "telegram": "raw_url_text",
+      "zalo": "raw_url_text",
+      "allow_markdown_links": false
+    },
+    "report_summary": "",
+    "top_sources": [
+      "https://htpldn.moj.gov.vn/Pages/chi-tiet-tin.aspx?ItemID=1938",
+      "https://daibieunhandan.vn/ciputra-tay-ho-toa-do-khong-the-nhan-ban-va-ly-do-gia-bat-dong-san-noi-day-chi-co-mot-chieu-10412246.html",
+      "https://gemstock.vn/thu-ngan-sach-tu-nha-dat-cua-ha-noi-tang-ky-luc-chu-dau-tu-du-an-ciputra-nop-gan-13-600-ty-vingroup-hon-12-000-ty-dong/",
+      "https://bdstanlong.vn/khu-do-thi-ciputra-ha-noi-bv339/",
+      "https://www.studocu.vn/vn/document/dai-hoc-kinh-te-quoc-dan/real-estate-market/real-estate-market-mid-term-assignment/7001831",
+      "https://www.facebook.com/groups/reviewbatdongsanrk/posts/1451210115859798/",
+      "https://senvangdata.com.vn/khu-do-thi-ciputra-ha-noi-bieu-tuong-quoc-te-tay-ho.html",
+      "https://batdongsan.com.vn/nha-dat-ban-khu-do-thi-nam-thang-long-ciputra",
+      "https://m.cafef.vn/dat-do-bac-nhat-ha-noi-tai-sao-bds-tay-ho-tay-van-duoc-san-don-188251114213100071.chn",
+      "https://batdongsan.com.vn/ban-can-ho-chung-cu-khu-do-thi-nam-thang-long-ciputra"
+    ],
+    "normalized_evidence": [
+      {
+        "query": "Tổng hợp cho chị tình hình thị trường BĐS Ciputra - Hà Nội xem chủ đầu tư nào đang mạnh - yếu",
+        "source_url": "https://daibieunhandan.vn/ciputra-tay-ho-toa-do-khong-the-nhan-ban-va-ly-do-gia-bat-dong-san-noi-day-chi-co-mot-chieu-10412246.html",
+        "source_domain": "daibieunhandan.vn",
+        "source_title": "Ciputra - Tây Hồ: Tọa độ không thể nhân bản và lý do giá bất động sản nơi đây chỉ có một chiều",
+        "published_at": "4/4/2026 11:39:01 AM",
+        "snippet": "khu đô thị nằm đúng điểm hội tụ của sự dịch chuyển đó sẽ trở thành tài sản không thể thay thế",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 1.255
+      },
+      {
+        "query": "Tổng hợp cho chị tình hình thị trường BĐS Ciputra - Hà Nội xem chủ đầu tư nào đang mạnh - yếu",
+        "source_url": "https://gemstock.vn/thu-ngan-sach-tu-nha-dat-cua-ha-noi-tang-ky-luc-chu-dau-tu-du-an-ciputra-nop-gan-13-600-ty-vingroup-hon-12-000-ty-dong/",
+        "source_domain": "gemstock.vn",
+        "source_title": "Thu ngân sách từ nhà, đất của Hà Nội tăng kỷ lục: Chủ đầu tư dự án Ciputra nộp gần 13.600 tỷ, Vingroup hơn 12.000 tỷ đồng… – GEM FINANCE INVESTMENT JOINT STOCK COMPANY",
+        "published_at": null,
+        "snippet": "UBND TP Hà Nội vừa có báo cáo thực hiện dự toán thu, chi ngân sách 6 tháng đầu năm và nhiệm vụ, giải pháp 6 tháng cuối năm 2025.",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 0.75
+      },
+      {
+        "query": "Tổng hợp cho chị tình hình thị trường BĐS Ciputra - Hà Nội xem chủ đầu tư nào đang mạnh - yếu",
+        "source_url": "https://bdstanlong.vn/khu-do-thi-ciputra-ha-noi-bv339/",
+        "source_domain": "bdstanlong.vn",
+        "source_title": "Khu đô thị Ciputra Hà Nội. Cập nhật thông tin mới nhất",
+        "published_at": null,
+        "snippet": "Khu đô thị Ciputra nổi bật trên thị trường bất động sản phía Bắc Việt Nam với quy mô rộng lớn, thiết kế đẳng cấp và quy tụ đông đảo giới tinh hoa trong và ngoài nước.",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 0.75
+      },
+      {
+        "query": "Tổng hợp cho chị tình hình thị trường BĐS Ciputra - Hà Nội xem chủ đầu tư nào đang mạnh - yếu",
+        "source_url": "https://web.facebook.com/groups/reviewbatdongsanrk/posts/1451210115859798/?_rdc=1&_rdr",
+        "source_domain": "web.facebook.com",
+        "source_title": "REVIEW BẤT ĐỘNG SẢN VIỆT NAM ✅ | # **LƯỢC SỬ BĐS VIỆT NAM (PHẦN 2) ** | Facebook",
+        "published_at": null,
+        "snippet": "# **LƯỢC SỬ BĐS VIỆT NAM (PHẦN 2) ** > Nguồn: Đông DC > Phần 2 tiếp theo trong 5 bài viết của mình : 3 bài về 3 làn sóng BĐS theo các mốc 1996, 2006,...",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 0.3125
+      }
+    ],
+    "dropped_evidence": [
+      {
+        "query": "Tổng hợp cho chị tình hình thị trường BĐS Ciputra - Hà Nội xem chủ đầu tư nào đang mạnh - yếu",
+        "source_url": "https://www.studocu.vn/vn/document/dai-hoc-kinh-te-quoc-dan/real-estate-market/real-estate-market-mid-term-assignment/7001831",
+        "source_domain": "studocu.vn",
+        "source_title": "",
+        "published_at": null,
+        "snippet": "",
+        "claim_type": "article",
+        "verification_status": "unverified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Could not verify source metadata: HTTP Error 403: Forbidden",
+        "drop_reason": "missing_required_source_fields"
+      },
+      {
+        "query": "Tổng hợp cho chị tình hình thị trường BĐS Ciputra - Hà Nội xem chủ đầu tư nào đang mạnh - yếu",
+        "source_url": "https://htpldn.moj.gov.vn/Pages/chi-tiet-tin.aspx?ItemID=1938",
+        "source_domain": "htpldn.moj.gov.vn",
+        "source_title": "Trang thông tin Hỗ trợ pháp lý cho doanh nghiệp",
+        "published_at": null,
+        "snippet": "<i> </i>",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "drop_reason": "off_topic_for_query"
+      }
+    ],
+    "answer": "### Tin 1 — Kết luận nhanh\n- **Nổi bật hơn**: Ciputra — tín hiệu công khai dày hơn trong phạm vi khảo sát.\n- Chưa đủ dữ liệu để xếp nhóm yếu rõ ràng; phần còn lại chỉ ít hiện diện công khai hơn.\n- Khu vực khảo sát: **Ciputra, Hà Nội** | Giai đoạn: **giai đoạn gần đây**.\n\n### Tin 2 — Bức tranh thị trường\n- Địa bàn: **Ciputra, Hà Nội** | Thời điểm: **giai đoạn gần đây**.\n- Trọng tâm địa bàn nổi bật: khu Tây Hồ Tây/Ciputra.\n- Tín hiệu chính xoay quanh nguồn cung mới và mặt bằng giá.\n- Chủ thể được nhắc lặp lại nhiều: Ciputra.\n\n### Chủ thể / dự án nổi bật\n- **Ciputra**: 1 lần trên 1 nguồn, 1 nguồn tin cậy cao (đúng địa bàn).\n\n### Thực thể bắt buộc trong câu hỏi\n- Ciputra Tay Ho: hiện diện 1 lần trên 1 nguồn; nguồn tin cậy cao 1.\n- Ciputra: hiện diện 1 lần trên 1 nguồn; nguồn tin cậy cao 1.\n\n### Mức độ chắc chắn\n**THẤP** — Nguồn còn mỏng nên kết luận chỉ mang tính định hướng.\n_(Nguồn tin cậy cao: 1/1 | Nguồn mới: 1/1)_\n\n### Fact / Assessment / Data gap\n- **Fact:** tín hiệu công khai nổi bật nhất hiện ghi nhận ở: Ciputra.\n- **Assessment:** tín hiệu chủ thể đang phân hóa nhưng chưa đủ dày để kết luận tuyệt đối.\n- **Data gap:** chưa thấy gap lớn trong phạm vi nguồn đã chọn.\n\n#### Nguồn tham chiếu mạnh nhất\n1. Ciputra - Tây Hồ: Tọa độ không thể nhân bản và lý do giá bất động sản nơi đây ch — `daibieunhandan.vn` (tin cậy tốt)\n   https://daibieunhandan.vn/ciputra-tay-ho-toa-do-khong-the-nhan-ban-va-ly-do-gia-bat-dong-san-noi-day-chi-co-mot-chieu-10412246.html",
+    "answer_items": [
+      {
+        "query": "Tổng hợp cho chị tình hình thị trường BĐS Ciputra - Hà Nội xem chủ đầu tư nào đang mạnh - yếu",
+        "source_url": "https://daibieunhandan.vn/ciputra-tay-ho-toa-do-khong-the-nhan-ban-va-ly-do-gia-bat-dong-san-noi-day-chi-co-mot-chieu-10412246.html",
+        "source_domain": "daibieunhandan.vn",
+        "source_title": "Ciputra - Tây Hồ: Tọa độ không thể nhân bản và lý do giá bất động sản nơi đây chỉ có một chiều",
+        "published_at": "4/4/2026 11:39:01 AM",
+        "snippet": "khu đô thị nằm đúng điểm hội tụ của sự dịch chuyển đó sẽ trở thành tài sản không thể thay thế",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 1.255,
+        "_conclusion_score": 3.393
+      }
+    ],
+    "answer_meta": {
+      "strict_mode": false,
+      "ranking_mode": "none",
+      "requested_count": 10,
+      "verified_count": 1,
+      "_raw_source_count": 10,
+      "intent": "market_position_assessment",
+      "confidence": "thấp",
+      "answer_type": "full",
+      "requirements": {
+        "main_topic": "Tổng hợp cho chị tình hình thị trường BĐS Ciputra - Hà Nội xem chủ đầu tư nào đang mạnh - yếu",
+        "query_intent": "market_position_assessment",
+        "geography": [
+          "Ciputra",
+          "Hà Nội"
+        ],
+        "time_range": null,
+        "time_months": [],
+        "time_year": null,
+        "time_quarter": null,
+        "included_entities": [
+          "Ciputra Tay Ho",
+          "Ciputra"
+        ],
+        "requested_lens": [],
+        "requested_deliverable": "market_summary",
+        "required_subanswers": [
+          "Kết luận nhanh",
+          "Nguồn mạnh nhất",
+          "Nhóm mạnh/nổi bật",
+          "Nhóm yếu/ít tín hiệu",
+          "Lý do đánh giá",
+          "Mức độ chắc chắn",
+          "Phần riêng cho thực thể bắt buộc"
+        ],
+        "complexity_score": 2
+      },
+      "research_plan": [
+        "Bối cảnh thị trường tại Ciputra, Hà Nội trong giai đoạn gần đây.",
+        "Chủ thể/dự án nào có tín hiệu hiện diện mạnh hơn theo nguồn công khai.",
+        "Chủ thể nào hiện có ít tín hiệu công khai hơn và mức độ chắc chắn của kết luận.",
+        "Đánh giá bằng: độ phủ nguồn, mặt bằng giá, tiến độ/pháp lý, và mức truyền thông.",
+        "Vị thế riêng của Ciputra Tay Ho trong bối cảnh thị trường đang xét.",
+        "Vị thế riêng của Ciputra trong bối cảnh thị trường đang xét."
+      ],
+      "qa_missing": []
+    }
+  },
+  "markdown": "## Research context (live)\n\n### Tin 1 — Kết luận nhanh\n- **Nổi bật hơn**: Ciputra — tín hiệu công khai dày hơn trong phạm vi khảo sát.\n- Chưa đủ dữ liệu để xếp nhóm yếu rõ ràng; phần còn lại chỉ ít hiện diện công khai hơn.\n- Khu vực khảo sát: **Ciputra, Hà Nội** | Giai đoạn: **giai đoạn gần đây**.\n\n### Tin 2 — Bức tranh thị trường\n- Địa bàn: **Ciputra, Hà Nội** | Thời điểm: **giai đoạn gần đây**.\n- Trọng tâm địa bàn nổi bật: khu Tây Hồ Tây/Ciputra.\n- Tín hiệu chính xoay quanh nguồn cung mới và mặt bằng giá.\n- Chủ thể được nhắc lặp lại nhiều: Ciputra.\n\n### Chủ thể / dự án nổi bật\n- **Ciputra**: 1 lần trên 1 nguồn, 1 nguồn tin cậy cao (đúng địa bàn).\n\n### Thực thể bắt buộc trong câu hỏi\n- Ciputra Tay Ho: hiện diện 1 lần trên 1 nguồn; nguồn tin cậy cao 1.\n- Ciputra: hiện diện 1 lần trên 1 nguồn; nguồn tin cậy cao 1.\n\n### Mức độ chắc chắn\n**THẤP** — Nguồn còn mỏng nên kết luận chỉ mang tính định hướng.\n_(Nguồn tin cậy cao: 1/1 | Nguồn mới: 1/1)_\n\n### Fact / Assessment / Data gap\n- **Fact:** tín hiệu công khai nổi bật nhất hiện ghi nhận ở: Ciputra.\n- **Assessment:** tín hiệu chủ thể đang phân hóa nhưng chưa đủ dày để kết luận tuyệt đối.\n- **Data gap:** chưa thấy gap lớn trong phạm vi nguồn đã chọn.\n\n#### Nguồn tham chiếu mạnh nhất\n1. Ciputra - Tây Hồ: Tọa độ không thể nhân bản và lý do giá bất động sản nơi đây ch — `daibieunhandan.vn` (tin cậy tốt)\n   https://daibieunhandan.vn/ciputra-tay-ho-toa-do-khong-the-nhan-ban-va-ly-do-gia-bat-dong-san-noi-day-chi-co-mot-chieu-10412246.html"
+}

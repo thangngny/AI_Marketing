@@ -1,0 +1,107 @@
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# =========================
+# Node / Frontend
+# =========================
+node_modules/
+.next/
+.nuxt/
+.svelte-kit/
+coverage/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Runtime / Temp / Logs
+# =========================
+*.log
+logs/
+log/
+tmp/
+temp/
+.cache/
+outputs/
+backups/
+
+# =========================
+# Binary / Archives / Large artifacts
+# =========================
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.db
+*.sqlite
+*.sqlite3
+*.bin
+*.so
+*.dylib
+*.dll
+
+# =========================
+# Secrets / Env
+# =========================
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# =========================
+# Project-specific heavy folders
+# =========================
+anything-llm/
+external_repos/
+gpt-researcher/
+OpenClaw-bot-review/
+
+# =========================
+# Keep core app and system logic tracked
+# =========================
+!openclaw/
+!scripts/
+!web-demo/
+!run.sh
+!ttl_*.md
+!ttl_*.json
+!ttl_*.jsonl
+!README.md
+!LICENSE
+!.gitignore
+
+# Optional local helper file
+.codex
+AI-Marketing-repomix-arch.md

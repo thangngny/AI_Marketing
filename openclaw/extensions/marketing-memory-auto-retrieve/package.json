@@ -1,0 +1,14 @@
+{
+  "name": "@openclaw/marketing-memory-auto-retrieve",
+  "version": "0.0.1",
+  "description": "Thin pre-agent auto-retrieve hook for marketing memory bridge",
+  "type": "module",
+  "devDependencies": {
+    "openclaw": "workspace:*"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

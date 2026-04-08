@@ -1,0 +1,234 @@
+{
+  "mode": "research",
+  "query": "Phân tích đối thủ trực tiếp của Noble West Lake trong Q1/2026 và hàm ý truyền thông",
+  "research": {
+    "source": "live",
+    "task": "Phân tích đối thủ trực tiếp của Noble West Lake trong Q1/2026 và hàm ý truyền thông",
+    "backend_task": "Câu hỏi chính: Phân tích đối thủ trực tiếp của Noble West Lake trong Q1/2026 và hàm ý truyền thông\nRàng buộc chủ đề: chỉ tập trung bất động sản tại Việt Nam (đặc biệt Hà Nội nếu có).\nLoại bỏ kết quả không liên quan (thể thao, công nghệ phần cứng, mỹ phẩm, giải trí).\nƯu tiên nguồn chính thống, báo chí BĐS/kinh tế, thông cáo chính phủ; hạn chế listing quảng cáo và nội dung marketing quá broad.\nPhạm vi địa lý bắt buộc: West Lake.\nPhạm vi thời gian bắt buộc: Q1/2026.\nThực thể bắt buộc phải có trong kết quả: Noble West Lake, Ciputra Tay Ho, Noble.\nTên gọi khác của khu vực: Ciputra Hà Nội, KĐT Nam Thăng Long, Ciputra Tây Hồ — tìm kiếm theo cả các tên này.\nResearch plan (subquestions):\n- Bối cảnh thị trường tại West Lake trong Q1/2026.\n- So sánh tín hiệu đầu kỳ và cuối kỳ của Q1/2026.\n- Chủ thể/dự án nào có tín hiệu hiện diện mạnh hơn theo nguồn công khai.\n- Chủ thể nào hiện có ít tín hiệu công khai hơn và mức độ chắc chắn của kết luận.\n- Đánh giá bằng: độ phủ nguồn, mặt bằng giá, tiến độ/pháp lý, và mức truyền thông.\nYêu cầu tổng hợp: phải kết luận bên nổi bật hơn và bên ít tín hiệu hơn, kèm mức độ chắc chắn.",
+    "requirements": {
+      "main_topic": "Phân tích đối thủ trực tiếp của Noble West Lake trong Q1/2026 và hàm ý truyền thông",
+      "query_intent": "competitor_ranking",
+      "geography": [
+        "West Lake"
+      ],
+      "time_range": "Q1/2026",
+      "time_months": [],
+      "time_year": 2026,
+      "time_quarter": 1,
+      "included_entities": [
+        "Noble West Lake",
+        "Ciputra Tay Ho",
+        "Noble"
+      ],
+      "requested_lens": [
+        "strategy_implication"
+      ],
+      "requested_deliverable": "analysis",
+      "required_subanswers": [
+        "Kết luận nhanh",
+        "Nguồn mạnh nhất",
+        "Nhóm mạnh/nổi bật",
+        "Nhóm yếu/ít tín hiệu",
+        "Lý do đánh giá",
+        "Mức độ chắc chắn",
+        "Phân tích theo mốc thời gian",
+        "Phần riêng cho thực thể bắt buộc"
+      ],
+      "complexity_score": 5
+    },
+    "research_plan": [
+      "Bối cảnh thị trường tại West Lake trong Q1/2026.",
+      "So sánh tín hiệu đầu kỳ và cuối kỳ của Q1/2026.",
+      "Chủ thể/dự án nào có tín hiệu hiện diện mạnh hơn theo nguồn công khai.",
+      "Chủ thể nào hiện có ít tín hiệu công khai hơn và mức độ chắc chắn của kết luận.",
+      "Đánh giá bằng: độ phủ nguồn, mặt bằng giá, tiến độ/pháp lý, và mức truyền thông."
+    ],
+    "research_id": "task_1775464333_e8d7feb295",
+    "cache_hit": false,
+    "cache_ttl_sec": 300,
+    "research_mode": "standard_verified",
+    "ranking_mode": "none",
+    "allow_model_fill": false,
+    "channel_output": {
+      "telegram": "raw_url_text",
+      "zalo": "raw_url_text",
+      "allow_markdown_links": false
+    },
+    "report_summary": "",
+    "top_sources": [
+      "https://blog.homenext.vn/tin-tuc-thi-truong/bat-dong-san-thuan-an",
+      "https://noblewestlakeciputra.com.vn/",
+      "https://lezenis.com/noble-west-lake-ha-noi/",
+      "https://www.customs.gov.vn/",
+      "https://dotheatre.vn/",
+      "https://mof.gov.vn/",
+      "https://www.dsc.com.vn/kien-thuc/tieu-diem-thi-truong-la-gi",
+      "https://tech12h.com/bai-hoc/trac-nghiem-quoc-phong-va-ninh-12-ket-noi-bai-1-bao-ve-quoc-viet-nam-xa-hoi-chu-nghia-sau",
+      "https://bnews.vn/diem-tin-kinh-te-viet-nam-noi-bat-ngay-31-3-2026/415746.html",
+      "https://senvangdata.com.vn/diem-tin-bds-tuan-4-thang-3-2026-vi-mo-bien-dong-ha-tang-tang-toc-thi-truong-buoc-vao-chu-ky-tai-cau-truc.html"
+    ],
+    "normalized_evidence": [
+      {
+        "query": "Phân tích đối thủ trực tiếp của Noble West Lake trong Q1/2026 và hàm ý truyền thông",
+        "source_url": "https://noblewestlakeciputra.com.vn/",
+        "source_domain": "noblewestlakeciputra.com.vn",
+        "source_title": "Noble West Lake Ha Noi Ciputra | Chủ Đầu Tư Sunshine Group",
+        "published_at": "2026-02-14T15:00:41+07:00",
+        "snippet": "<a href=\"https://noblewestlakeciputra.com.vn/\"><strong>Noble West Lake Ha Noi</strong></a> là dự án căn hộ hàng hiệu độc bản chuẩn 6 sao được đầu tư bởi tập đoàn Sunshine Group tọa lạc tại khu đô thị Ciputra, phường Phú Thượng, quận Tây Hồ, Hà Nội. Dự án Noble West Lake Ha Noi Ciputra có quy mô 6 ha",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 1.3227
+      },
+      {
+        "query": "Phân tích đối thủ trực tiếp của Noble West Lake trong Q1/2026 và hàm ý truyền thông",
+        "source_url": "https://lezenis.com/noble-west-lake-ha-noi/",
+        "source_domain": "lezenis.com",
+        "source_title": "Noble West Lake Hà Nội Định Hình Lại Tiêu Chuẩn Căn Hộ Hạng Sang Tây Hồ",
+        "published_at": "2026-02-21T11:51:31+07:00",
+        "snippet": "Dự án Noble West Lake Hà Nội do Sunshine Group phát triển trên khu đất CT05–CT06 rộng gần 6ha tại cửa ngõ khu đô thị Ciputra. Với quy mô 10 tòa tháp cao 40 tầng, mật độ xây dựng được kiểm soát ở mức 35, dự án đảm bảo không gian thoáng đãng, đủ chỗ cho cảnh quan xanh và tiện ích đẳng cấp ngay trong l",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 0.8727
+      }
+    ],
+    "dropped_evidence": [
+      {
+        "query": "Phân tích đối thủ trực tiếp của Noble West Lake trong Q1/2026 và hàm ý truyền thông",
+        "source_url": "https://www.customs.gov.vn/",
+        "source_domain": "customs.gov.vn",
+        "source_title": "Tổng cục Hải Quan Việt Nam",
+        "published_at": null,
+        "snippet": "Cổng thông tin Tổng cục Hải Quan Việt Nam",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "drop_reason": "off_topic_for_query"
+      },
+      {
+        "query": "Phân tích đối thủ trực tiếp của Noble West Lake trong Q1/2026 và hàm ý truyền thông",
+        "source_url": "https://mof.gov.vn/",
+        "source_domain": "mof.gov.vn",
+        "source_title": "Cổng thông tin điện tử Bộ Tài Chính",
+        "published_at": null,
+        "snippet": "Cổng thông tin điện tử Bộ Tài Chính",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "drop_reason": "off_topic_for_query"
+      },
+      {
+        "query": "Phân tích đối thủ trực tiếp của Noble West Lake trong Q1/2026 và hàm ý truyền thông",
+        "source_url": "https://blog.homenext.vn/tin-tuc-thi-truong/bat-dong-san-thuan-an",
+        "source_domain": "blog.homenext.vn",
+        "source_title": "Thị trường bất động sản Thuận An - Bình Dương như thế nào?",
+        "published_at": null,
+        "snippet": "Nhu cầu nhà ở ngày càng tăng, đặc biệt ở khu vực thành phố Thuận An. Khách hàng thường chọn thị trường bất động sản Thuận An làm điểm đến để ở và đầu tư..",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "drop_reason": "off_topic_for_query"
+      },
+      {
+        "query": "Phân tích đối thủ trực tiếp của Noble West Lake trong Q1/2026 và hàm ý truyền thông",
+        "source_url": "https://dotheatre.vn/",
+        "source_domain": "dotheatre.vn",
+        "source_title": "Trang chủ - Đó theatre",
+        "published_at": null,
+        "snippet": "VEGA ENTERTAINMENT",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "drop_reason": "off_topic_for_query"
+      }
+    ],
+    "answer": "### Tin 1 — Kết luận nhanh\n- **Nổi bật hơn**: Ciputra, Sunshine Group — tín hiệu công khai dày hơn trong phạm vi khảo sát.\n- Chưa đủ dữ liệu để xếp nhóm yếu rõ ràng; phần còn lại chỉ ít hiện diện công khai hơn.\n- Khu vực khảo sát: **West Lake** | Giai đoạn: **Q1/2026**.\n\n### Tin 2 — Bức tranh thị trường\n- Địa bàn: **West Lake** | Thời điểm: **Q1/2026**.\n- Q1/2026: phân tích theo tín hiệu tổng hợp cả quý.\n- Trọng tâm địa bàn nổi bật: khu Tây Hồ Tây/Ciputra.\n- Chủ thể được nhắc lặp lại nhiều: Sunshine, Ciputra.\n- Số nguồn phù hợp còn mỏng, độ chắc chắn ở mức trung bình.\n\n### Chủ thể / dự án nổi bật\n- **Ciputra**: 1 lần trên 1 nguồn (đúng địa bàn).\n- **Sunshine Group**: 1 lần trên 1 nguồn (đúng địa bàn).\n\n### Thực thể bắt buộc trong câu hỏi\n- Noble West Lake: chưa đủ tín hiệu công khai để tách riêng vai trò trong phạm vi dữ liệu hiện có.\n- Ciputra Tay Ho: hiện diện 1 lần trên 1 nguồn; nguồn tin cậy cao 0.\n- Noble: chưa đủ tín hiệu công khai để tách riêng vai trò trong phạm vi dữ liệu hiện có.\n\n### Tin 3 — Hàm ý marketing / bán hàng\n- Trục thông điệp nên nhấn vào lợi thế địa bàn và bằng chứng tiến độ/pháp lý của Ciputra; tránh claim chung chung kiểu 'đẳng cấp' nếu không có nguồn xác minh kèm theo.\n- Bằng chứng tin cậy cao còn mỏng; đội sales nên chuẩn bị bộ tài liệu đối chứng (tiến độ, pháp lý, chính sách) để tránh tranh luận cảm tính khi tư vấn khách.\n- Nếu có yêu cầu thời gian, xây dựng nội dung theo nhịp giai đoạn: đầu kỳ/giữa kỳ/cuối kỳ để giúp lead cảm nhận được trend và độ bền.\n- Khi so đối thủ, chỉ so sánh các yếu tố công khai đã xác minh như mức độ phủ tin, giá, tiến độ và truyền thông; tránh đánh giá cảm tính.\n\n### Mức độ chắc chắn\n**THẤP** — Nguồn còn mỏng nên kết luận chỉ mang tính định hướng.\n_(Nguồn tin cậy cao: 0/1 | Nguồn mới: 1/1)_\n\n### Fact / Assessment / Data gap\n- **Fact:** tín hiệu công khai nổi bật nhất hiện ghi nhận ở: Ciputra, Sunshine Group.\n- **Assessment:** tín hiệu chủ thể đang phân hóa nhưng chưa đủ dày để kết luận tuyệt đối.\n- **Data gap:** nguồn tin cậy cao còn mỏng.\n\n#### Nguồn tham chiếu mạnh nhất\n1. Noble West Lake Ha Noi Ciputra | Chủ Đầu Tư Sunshine Group — `noblewestlakeciputra.com.vn` (có thể tham khảo)\n   https://noblewestlakeciputra.com.vn/",
+    "answer_items": [
+      {
+        "query": "Phân tích đối thủ trực tiếp của Noble West Lake trong Q1/2026 và hàm ý truyền thông",
+        "source_url": "https://noblewestlakeciputra.com.vn/",
+        "source_domain": "noblewestlakeciputra.com.vn",
+        "source_title": "Noble West Lake Ha Noi Ciputra | Chủ Đầu Tư Sunshine Group",
+        "published_at": "2026-02-14T15:00:41+07:00",
+        "snippet": "<a href=\"https://noblewestlakeciputra.com.vn/\"><strong>Noble West Lake Ha Noi</strong></a> là dự án căn hộ hàng hiệu độc bản chuẩn 6 sao được đầu tư bởi tập đoàn Sunshine Group tọa lạc tại khu đô thị Ciputra, phường Phú Thượng, quận Tây Hồ, Hà Nội. Dự án Noble West Lake Ha Noi Ciputra có quy mô 6 ha",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 1.3227,
+        "_conclusion_score": 3.3527000000000005
+      }
+    ],
+    "answer_meta": {
+      "strict_mode": false,
+      "ranking_mode": "none",
+      "requested_count": 10,
+      "verified_count": 1,
+      "_raw_source_count": 10,
+      "intent": "competitor_ranking",
+      "confidence": "thấp",
+      "answer_type": "full",
+      "requirements": {
+        "main_topic": "Phân tích đối thủ trực tiếp của Noble West Lake trong Q1/2026 và hàm ý truyền thông",
+        "query_intent": "competitor_ranking",
+        "geography": [
+          "West Lake"
+        ],
+        "time_range": "Q1/2026",
+        "time_months": [],
+        "time_year": 2026,
+        "time_quarter": 1,
+        "included_entities": [
+          "Noble West Lake",
+          "Ciputra Tay Ho",
+          "Noble"
+        ],
+        "requested_lens": [
+          "strategy_implication"
+        ],
+        "requested_deliverable": "analysis",
+        "required_subanswers": [
+          "Kết luận nhanh",
+          "Nguồn mạnh nhất",
+          "Nhóm mạnh/nổi bật",
+          "Nhóm yếu/ít tín hiệu",
+          "Lý do đánh giá",
+          "Mức độ chắc chắn",
+          "Phân tích theo mốc thời gian",
+          "Phần riêng cho thực thể bắt buộc"
+        ],
+        "complexity_score": 5
+      },
+      "research_plan": [
+        "Bối cảnh thị trường tại West Lake trong Q1/2026.",
+        "So sánh tín hiệu đầu kỳ và cuối kỳ của Q1/2026.",
+        "Chủ thể/dự án nào có tín hiệu hiện diện mạnh hơn theo nguồn công khai.",
+        "Chủ thể nào hiện có ít tín hiệu công khai hơn và mức độ chắc chắn của kết luận.",
+        "Đánh giá bằng: độ phủ nguồn, mặt bằng giá, tiến độ/pháp lý, và mức truyền thông."
+      ],
+      "qa_missing": []
+    }
+  },
+  "markdown": "## Research context (live)\n\n### Tin 1 — Kết luận nhanh\n- **Nổi bật hơn**: Ciputra, Sunshine Group — tín hiệu công khai dày hơn trong phạm vi khảo sát.\n- Chưa đủ dữ liệu để xếp nhóm yếu rõ ràng; phần còn lại chỉ ít hiện diện công khai hơn.\n- Khu vực khảo sát: **West Lake** | Giai đoạn: **Q1/2026**.\n\n### Tin 2 — Bức tranh thị trường\n- Địa bàn: **West Lake** | Thời điểm: **Q1/2026**.\n- Q1/2026: phân tích theo tín hiệu tổng hợp cả quý.\n- Trọng tâm địa bàn nổi bật: khu Tây Hồ Tây/Ciputra.\n- Chủ thể được nhắc lặp lại nhiều: Sunshine, Ciputra.\n- Số nguồn phù hợp còn mỏng, độ chắc chắn ở mức trung bình.\n\n### Chủ thể / dự án nổi bật\n- **Ciputra**: 1 lần trên 1 nguồn (đúng địa bàn).\n- **Sunshine Group**: 1 lần trên 1 nguồn (đúng địa bàn).\n\n### Thực thể bắt buộc trong câu hỏi\n- Noble West Lake: chưa đủ tín hiệu công khai để tách riêng vai trò trong phạm vi dữ liệu hiện có.\n- Ciputra Tay Ho: hiện diện 1 lần trên 1 nguồn; nguồn tin cậy cao 0.\n- Noble: chưa đủ tín hiệu công khai để tách riêng vai trò trong phạm vi dữ liệu hiện có.\n\n### Tin 3 — Hàm ý marketing / bán hàng\n- Trục thông điệp nên nhấn vào lợi thế địa bàn và bằng chứng tiến độ/pháp lý của Ciputra; tránh claim chung chung kiểu 'đẳng cấp' nếu không có nguồn xác minh kèm theo.\n- Bằng chứng tin cậy cao còn mỏng; đội sales nên chuẩn bị bộ tài liệu đối chứng (tiến độ, pháp lý, chính sách) để tránh tranh luận cảm tính khi tư vấn khách.\n- Nếu có yêu cầu thời gian, xây dựng nội dung theo nhịp giai đoạn: đầu kỳ/giữa kỳ/cuối kỳ để giúp lead cảm nhận được trend và độ bền.\n- Khi so đối thủ, chỉ so sánh các yếu tố công khai đã xác minh như mức độ phủ tin, giá, tiến độ và truyền thông; tránh đánh giá cảm tính.\n\n### Mức độ chắc chắn\n**THẤP** — Nguồn còn mỏng nên kết luận chỉ mang tính định hướng.\n_(Nguồn tin cậy cao: 0/1 | Nguồn mới: 1/1)_\n\n### Fact / Assessment / Data gap\n- **Fact:** tín hiệu công khai nổi bật nhất hiện ghi nhận ở: Ciputra, Sunshine Group.\n- **Assessment:** tín hiệu chủ thể đang phân hóa nhưng chưa đủ dày để kết luận tuyệt đối.\n- **Data gap:** nguồn tin cậy cao còn mỏng.\n\n#### Nguồn tham chiếu mạnh nhất\n1. Noble West Lake Ha Noi Ciputra | Chủ Đầu Tư Sunshine Group — `noblewestlakeciputra.com.vn` (có thể tham khảo)\n   https://noblewestlakeciputra.com.vn/"
+}

@@ -1,0 +1,288 @@
+{
+  "mode": "research",
+  "query": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Tây Thăng Long tháng 1-2-3/2026, trong đó bao gồm dự án Noble Palace Tay Thang Long của Sunshine Group",
+  "research": {
+    "source": "live",
+    "task": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Tây Thăng Long tháng 1-2-3/2026, trong đó bao gồm dự án Noble Palace Tay Thang Long của Sunshine Group",
+    "backend_task": "Câu hỏi chính: nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Tây Thăng Long tháng 1-2-3/2026, trong đó bao gồm dự án Noble Palace Tay Thang Long của Sunshine Group\nRàng buộc chủ đề: chỉ tập trung bất động sản tại Việt Nam (đặc biệt Hà Nội nếu có).\nLoại bỏ kết quả không liên quan (thể thao, công nghệ phần cứng, mỹ phẩm, giải trí).\nƯu tiên nguồn chính thống, báo chí BĐS/kinh tế, thông cáo chính phủ; hạn chế listing quảng cáo và nội dung marketing quá broad.\nPhạm vi địa lý bắt buộc: Tây Thăng Long.\nPhạm vi thời gian bắt buộc: tháng 1-2-3/2026.\nThực thể bắt buộc phải có trong kết quả: Noble Palace Tay Thang Long, Sunshine Group, Noble.\nGóc nhìn đầu ra: phân tích như chuyên gia Marketing BĐS, có hàm ý triển khai.\nResearch plan (subquestions):\n- Bối cảnh thị trường tại Tây Thăng Long trong tháng 1-2-3/2026.\n- Tín hiệu nổi bật của tháng 1/2026 (nguồn cung, giá, truyền thông).\n- Tín hiệu nổi bật của tháng 2/2026 (nguồn cung, giá, truyền thông).\n- Tín hiệu nổi bật của tháng 3/2026 (nguồn cung, giá, truyền thông).\n- Chủ thể/dự án nào có tín hiệu hiện diện mạnh hơn theo nguồn công khai.",
+    "requirements": {
+      "main_topic": "nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Tây Thăng Long tháng 1-2-3/2026, trong đó bao gồm dự án Noble Palace Tay Thang Long của Sunshine Group",
+      "query_intent": "market_position_assessment",
+      "geography": [
+        "Tây Thăng Long"
+      ],
+      "time_range": "tháng 1-2-3/2026",
+      "time_months": [
+        1,
+        2,
+        3
+      ],
+      "time_year": 2026,
+      "time_quarter": null,
+      "included_entities": [
+        "Noble Palace Tay Thang Long",
+        "Sunshine Group",
+        "Noble"
+      ],
+      "requested_lens": [
+        "expert_marketing_bds"
+      ],
+      "requested_deliverable": "market_summary",
+      "required_subanswers": [
+        "Kết luận nhanh",
+        "Nguồn mạnh nhất",
+        "Nhóm mạnh/nổi bật",
+        "Nhóm yếu/ít tín hiệu",
+        "Lý do đánh giá",
+        "Mức độ chắc chắn",
+        "Phân tích theo mốc thời gian",
+        "Phần riêng cho thực thể bắt buộc",
+        "Hàm ý marketing/bán hàng/truyền thông"
+      ],
+      "complexity_score": 5
+    },
+    "research_plan": [
+      "Bối cảnh thị trường tại Tây Thăng Long trong tháng 1-2-3/2026.",
+      "Tín hiệu nổi bật của tháng 1/2026 (nguồn cung, giá, truyền thông).",
+      "Tín hiệu nổi bật của tháng 2/2026 (nguồn cung, giá, truyền thông).",
+      "Tín hiệu nổi bật của tháng 3/2026 (nguồn cung, giá, truyền thông).",
+      "Chủ thể/dự án nào có tín hiệu hiện diện mạnh hơn theo nguồn công khai."
+    ],
+    "research_id": "task_1775465632_70dabe4a53",
+    "cache_hit": false,
+    "cache_ttl_sec": 300,
+    "research_mode": "standard_verified",
+    "ranking_mode": "none",
+    "allow_model_fill": false,
+    "channel_output": {
+      "telegram": "raw_url_text",
+      "zalo": "raw_url_text",
+      "allow_markdown_links": false
+    },
+    "report_summary": "",
+    "top_sources": [
+      "https://www.facebook.com/groups/tuyendungvieclamdigitalmarketing/posts/4045693158908427/",
+      "https://www.slideshare.net/slideshow/de-tai-hoat-dong-marketing-cong-ty-bat-dong-san/147072528",
+      "https://hanoionline.vn/duong-tay-thang-long-tao-cu-hich-bat-dong-san-phia-tay-390567.htm",
+      "https://senvangdata.com.vn/cac-quy-trinh-nghien-cuu-va-phan-tich-thi-truong-trong-xay-dung-concept-san-pham-bat-dong-san.html",
+      "https://viettimes.vn/thi-truong-dat-nen-o-da-nang-dang-bi-dot-quy-post53877.html",
+      "https://avenuegarden.com.vn/thi-truong-bds-truc-tay-thang-long-soi-dong-nhieu-nha-dau-tu-huong-trai-ngot",
+      "https://sunshinegroup.vn/mot-du-an-nha-pho-hang-hieu-cua-sunshine-group-dang-tang-toc-ve-dich-gia-chi-tu-70-trieu-m²-san/",
+      "https://noblepalacetaythanglong.com/tien-do-du-an-noble-palace-tay-thang-long-thang-3-2026/",
+      "https://www.youtube.com/watch?v=2IBzQU_jS8g",
+      "https://cafef.vn/can-ho-tang-nhiet-thi-truong-bds-da-nang-188260402073444314.chn"
+    ],
+    "normalized_evidence": [
+      {
+        "query": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Tây Thăng Long tháng 1-2-3/2026, trong đó bao gồm dự án Noble Palace Tay Thang Long của Sunshine Group",
+        "source_url": "https://avenuegarden.com.vn/thi-truong-bds-truc-tay-thang-long-soi-dong-nhieu-nha-dau-tu-huong-trai-ngot",
+        "source_domain": "avenuegarden.com.vn",
+        "source_title": "Thị trường BĐS trục Tây Thăng Long sôi động, nhiều nhà đầu tư hưởng trái ngọt",
+        "published_at": null,
+        "snippet": "<strong>Với hàng loạt lợi thế về vị trí, quy hoạch, môi trường sinh thái... thị trường địa ốc dọc trục Tây Thăng Long đang chứng kiến sự tăng trưởng mạnh mẽ và còn hứa hẹn tiếp tục bứt phá trong giai đoạn 2022 - 2025.</strong>",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 0.45
+      },
+      {
+        "query": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Tây Thăng Long tháng 1-2-3/2026, trong đó bao gồm dự án Noble Palace Tay Thang Long của Sunshine Group",
+        "source_url": "https://hanoionline.vn/duong-tay-thang-long-tao-cu-hich-bat-dong-san-phia-tay-390567.htm",
+        "source_domain": "hanoionline.vn",
+        "source_title": "Đường Tây Thăng Long tạo cú hích bất động sản phía Tây",
+        "published_at": null,
+        "snippet": "</svg> </button> <input class=search-input id=inputSearch placeholder=\"Tìm tin tức, video, podcast...\"></div><div class=logo><h1><a href=\"/\" class=wrap> <img class=thumb src=https://cloudwebhn.tek4tv.vn/image/logo.webp alt=\"Báo và Phát thanh Truyền hình Hà Nội\"> <span class=text> <strong class=mHead",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 0.3667
+      },
+      {
+        "query": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Tây Thăng Long tháng 1-2-3/2026, trong đó bao gồm dự án Noble Palace Tay Thang Long của Sunshine Group",
+        "source_url": "https://www.slideshare.net/slideshow/de-tai-hoat-dong-marketing-cong-ty-bat-dong-san/147072528",
+        "source_domain": "slideshare.net",
+        "source_title": "Đề tài- Hoạt động marketing bất động sản của công ty BĐS, 9 ĐIỂM",
+        "published_at": null,
+        "snippet": "Khóa luận tốt nghiệp của sinh viên Nguyễn Minh Châu tại Đại học Thăng Long nghiên cứu giải pháp nâng cao hiệu quả hoạt động marketing cho nhóm sản phẩm bất động sản của Công ty Cổ phần Lắp máy Điện nước và Xây dựng. Tài liệu phân tích thực trạng hoạt động marketing của công ty, đồng thời đề xuất các",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 0.325
+      },
+      {
+        "query": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Tây Thăng Long tháng 1-2-3/2026, trong đó bao gồm dự án Noble Palace Tay Thang Long của Sunshine Group",
+        "source_url": "https://senvangdata.com.vn/cac-quy-trinh-nghien-cuu-va-phan-tich-thi-truong-trong-xay-dung-concept-san-pham-bat-dong-san.html",
+        "source_domain": "senvangdata.com.vn",
+        "source_title": "Các quy trình nghiên cứu và phân tích thị trường trong xây dựng concept sản phẩm bất động sản - Sen Vàng Data - Cổng thông tin Bất động sản hàng đầu Việt Nam",
+        "published_at": "2025-03-01T17:04:26+00:00",
+        "snippet": "Trong lĩnh vực bất động sản, việc xây dựng concept sản phẩm không chỉ dừng lại ở ý tưởng mà cần được hỗ trợ bởi quy trình nghiên cứu và phân tích thị trường bài bản.",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 0.175
+      }
+    ],
+    "dropped_evidence": [
+      {
+        "query": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Tây Thăng Long tháng 1-2-3/2026, trong đó bao gồm dự án Noble Palace Tay Thang Long của Sunshine Group",
+        "source_url": "https://viettimes.vn/thi-truong-dat-nen-o-da-nang-dang-bi-dot-quy-post53877.html",
+        "source_domain": "viettimes.vn",
+        "source_title": "�\b\u0000\u0000\u0000\u0000\u0000\u0000���o י����\u0015\u0015\u0006�H7l����Me�ŖƖ�X�'3�\u000e�Z� 5��^h1q�\u0018� 0����\u001b �ܼ�����$��q\u0006AD\u0004\u0001.=�����/��眪����\\$Zf\u0016����Sgy��� �z�k �+O=|��~��������v�����o�j2> \u0019����Ox� ���? \u0019��[0��箱��~�g�z����\u0013cH���嗮_e������u�����x����t�^{an�e��߽l�^? ",
+        "published_at": null,
+        "snippet": "�\b\u0000\u0000\u0000\u0000\u0000\u0000���o י����\u0015\u0015\u0006�H7l����Me�ŖƖ�X�'3�\u000e�Z� 5��^h1q�\u0018� 0����\u001b �ܼ�����$��q\u0006AD\u0004\u0001.=�����/��眪����\\$Zf\u0016����Sgy��� �z�k �+O=|��~��������v�����o�j2> \u0019����Ox� ���? \u0019��[0��箱��~�g�z����\u0013cH���嗮_e������u�����x����t�^{an�e��߽l�^? �&o��\u001b���\u000f'\u0017r������\u001b���o��Qw�6u�W>���X���(^l� {t���.�N�X��l��b�{A�Xf�L�̏� ���[�",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + snippet but title was missing; using snippet as source title.",
+        "drop_reason": "off_topic_for_query"
+      },
+      {
+        "query": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Tây Thăng Long tháng 1-2-3/2026, trong đó bao gồm dự án Noble Palace Tay Thang Long của Sunshine Group",
+        "source_url": "https://web.facebook.com/groups/tuyendungvieclamdigitalmarketing/posts/4045693158908427/?_rdc=1&_rdr",
+        "source_domain": "web.facebook.com",
+        "source_title": "Tuyển dụng việc làm Digital Marketing - Content Marketing - SEO | Tôi đã vực dậy từ đáy cuộc đời sau 1 năm như thế nào | Facebook",
+        "published_at": null,
+        "snippet": "Tôi đã vực dậy từ đáy cuộc đời sau 1 năm như thế nào Năm 26 tuổi của tôi, kinh doanh thất bại, không còn gì trong tay ngoài khoản nợ 150tr và cái nghề...",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "drop_reason": "noise_or_wrong_domain"
+      }
+    ],
+    "answer": "### Tin 1 — Kết luận nhanh\n- **Nổi bật hơn**: Noble — tín hiệu công khai dày hơn trong phạm vi khảo sát.\n- Chưa đủ dữ liệu để xếp nhóm yếu rõ ràng; phần còn lại chỉ ít hiện diện công khai hơn.\n- Khu vực khảo sát: **Tây Thăng Long** | Giai đoạn: **tháng 1-2-3/2026**.\n\n### Tin 2 — Bức tranh thị trường\n- Địa bàn: **Tây Thăng Long** | Thời điểm: **tháng 1-2-3/2026**.\n- **Giai đoạn có tín hiệu rõ**: tháng 3/2026 (tổng 1 nguồn phù hợp).\n- **Giai đoạn tín hiệu mỏng**: tháng 1, 2/2026 — chưa đủ kết luận sâu theo từng tháng.\n- Tín hiệu chính xoay quanh nguồn cung mới và mặt bằng giá.\n- Nguồn đáng tin nhất trong lượt này: avenuegarden.com.vn, hanoionline.vn, slideshare.net.\n\n### Chủ thể / dự án nổi bật\n- **Noble**: 2 lần trên 2 nguồn.\n\n### Thực thể bắt buộc trong câu hỏi\n- Noble Palace Tay Thang Long: hiện diện 2 lần trên 2 nguồn; nguồn tin cậy cao 0.\n- Sunshine Group: chưa đủ tín hiệu công khai để tách riêng vai trò trong phạm vi dữ liệu hiện có.\n- Noble: hiện diện 2 lần trên 2 nguồn; nguồn tin cậy cao 0.\n\n### Tin 3 — Hàm ý marketing / bán hàng\n- Trục thông điệp nên nhấn vào lợi thế địa bàn và bằng chứng tiến độ/pháp lý của Noble; tránh claim chung chung kiểu 'đẳng cấp' nếu không có nguồn xác minh kèm theo.\n- Bằng chứng tin cậy cao còn mỏng; đội sales nên chuẩn bị bộ tài liệu đối chứng (tiến độ, pháp lý, chính sách) để tránh tranh luận cảm tính khi tư vấn khách.\n- Nếu có yêu cầu thời gian, xây dựng nội dung theo nhịp giai đoạn: đầu kỳ/giữa kỳ/cuối kỳ để giúp lead cảm nhận được trend và độ bền.\n\n### Mức độ chắc chắn\n**TRUNG BÌNH** — Đã có tín hiệu phân hóa nhưng độ phủ nguồn chưa thật dày.\n_(Nguồn tin cậy cao: 0/4 | Nguồn mới: 1/4)_\n\n### Fact / Assessment / Data gap\n- **Fact:** tín hiệu công khai nổi bật nhất hiện ghi nhận ở: Noble.\n- **Assessment:** tín hiệu chủ thể đang phân hóa nhưng chưa đủ dày để kết luận tuyệt đối.\n- **Data gap:** nguồn tin cậy cao còn mỏng; thiếu tín hiệu rõ cho tháng 1, 2, 3.\n\n#### Nguồn tham chiếu mạnh nhất\n1. Thị trường BĐS trục Tây Thăng Long sôi động, nhiều nhà đầu tư hưởng trái ngọt — `avenuegarden.com.vn` (có thể tham khảo)\n   https://avenuegarden.com.vn/thi-truong-bds-truc-tay-thang-long-soi-dong-nhieu-nha-dau-tu-huong-trai-ngot\n2. Đường Tây Thăng Long tạo cú hích bất động sản phía Tây — `hanoionline.vn` (có thể tham khảo)\n   https://hanoionline.vn/duong-tay-thang-long-tao-cu-hich-bat-dong-san-phia-tay-390567.htm\n3. Đề tài- Hoạt động marketing bất động sản của công ty BĐS, 9 ĐIỂM — `slideshare.net` (có thể tham khảo)\n   https://www.slideshare.net/slideshow/de-tai-hoat-dong-marketing-cong-ty-bat-dong-san/147072528\n4. Các quy trình nghiên cứu và phân tích thị trường trong xây dựng concept sản phẩm — `senvangdata.com.vn` (có thể tham khảo)\n   https://senvangdata.com.vn/cac-quy-trinh-nghien-cuu-va-phan-tich-thi-truong-trong-xay-dung-concept-san-pham-bat-dong-san.html",
+    "answer_items": [
+      {
+        "query": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Tây Thăng Long tháng 1-2-3/2026, trong đó bao gồm dự án Noble Palace Tay Thang Long của Sunshine Group",
+        "source_url": "https://avenuegarden.com.vn/thi-truong-bds-truc-tay-thang-long-soi-dong-nhieu-nha-dau-tu-huong-trai-ngot",
+        "source_domain": "avenuegarden.com.vn",
+        "source_title": "Thị trường BĐS trục Tây Thăng Long sôi động, nhiều nhà đầu tư hưởng trái ngọt",
+        "published_at": null,
+        "snippet": "<strong>Với hàng loạt lợi thế về vị trí, quy hoạch, môi trường sinh thái... thị trường địa ốc dọc trục Tây Thăng Long đang chứng kiến sự tăng trưởng mạnh mẽ và còn hứa hẹn tiếp tục bứt phá trong giai đoạn 2022 - 2025.</strong>",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 0.45
+      },
+      {
+        "query": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Tây Thăng Long tháng 1-2-3/2026, trong đó bao gồm dự án Noble Palace Tay Thang Long của Sunshine Group",
+        "source_url": "https://hanoionline.vn/duong-tay-thang-long-tao-cu-hich-bat-dong-san-phia-tay-390567.htm",
+        "source_domain": "hanoionline.vn",
+        "source_title": "Đường Tây Thăng Long tạo cú hích bất động sản phía Tây",
+        "published_at": null,
+        "snippet": "</svg> </button> <input class=search-input id=inputSearch placeholder=\"Tìm tin tức, video, podcast...\"></div><div class=logo><h1><a href=\"/\" class=wrap> <img class=thumb src=https://cloudwebhn.tek4tv.vn/image/logo.webp alt=\"Báo và Phát thanh Truyền hình Hà Nội\"> <span class=text> <strong class=mHead",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 0.3667
+      },
+      {
+        "query": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Tây Thăng Long tháng 1-2-3/2026, trong đó bao gồm dự án Noble Palace Tay Thang Long của Sunshine Group",
+        "source_url": "https://www.slideshare.net/slideshow/de-tai-hoat-dong-marketing-cong-ty-bat-dong-san/147072528",
+        "source_domain": "slideshare.net",
+        "source_title": "Đề tài- Hoạt động marketing bất động sản của công ty BĐS, 9 ĐIỂM",
+        "published_at": null,
+        "snippet": "Khóa luận tốt nghiệp của sinh viên Nguyễn Minh Châu tại Đại học Thăng Long nghiên cứu giải pháp nâng cao hiệu quả hoạt động marketing cho nhóm sản phẩm bất động sản của Công ty Cổ phần Lắp máy Điện nước và Xây dựng. Tài liệu phân tích thực trạng hoạt động marketing của công ty, đồng thời đề xuất các",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 0.325
+      },
+      {
+        "query": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Tây Thăng Long tháng 1-2-3/2026, trong đó bao gồm dự án Noble Palace Tay Thang Long của Sunshine Group",
+        "source_url": "https://senvangdata.com.vn/cac-quy-trinh-nghien-cuu-va-phan-tich-thi-truong-trong-xay-dung-concept-san-pham-bat-dong-san.html",
+        "source_domain": "senvangdata.com.vn",
+        "source_title": "Các quy trình nghiên cứu và phân tích thị trường trong xây dựng concept sản phẩm bất động sản - Sen Vàng Data - Cổng thông tin Bất động sản hàng đầu Việt Nam",
+        "published_at": "2025-03-01T17:04:26+00:00",
+        "snippet": "Trong lĩnh vực bất động sản, việc xây dựng concept sản phẩm không chỉ dừng lại ở ý tưởng mà cần được hỗ trợ bởi quy trình nghiên cứu và phân tích thị trường bài bản.",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 0.175
+      }
+    ],
+    "answer_meta": {
+      "strict_mode": false,
+      "ranking_mode": "none",
+      "requested_count": 10,
+      "verified_count": 4,
+      "_raw_source_count": 10,
+      "intent": "market_position_assessment",
+      "confidence": "trung bình",
+      "answer_type": "full",
+      "requirements": {
+        "main_topic": "nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Tây Thăng Long tháng 1-2-3/2026, trong đó bao gồm dự án Noble Palace Tay Thang Long của Sunshine Group",
+        "query_intent": "market_position_assessment",
+        "geography": [
+          "Tây Thăng Long"
+        ],
+        "time_range": "tháng 1-2-3/2026",
+        "time_months": [
+          1,
+          2,
+          3
+        ],
+        "time_year": 2026,
+        "time_quarter": null,
+        "included_entities": [
+          "Noble Palace Tay Thang Long",
+          "Sunshine Group",
+          "Noble"
+        ],
+        "requested_lens": [
+          "expert_marketing_bds"
+        ],
+        "requested_deliverable": "market_summary",
+        "required_subanswers": [
+          "Kết luận nhanh",
+          "Nguồn mạnh nhất",
+          "Nhóm mạnh/nổi bật",
+          "Nhóm yếu/ít tín hiệu",
+          "Lý do đánh giá",
+          "Mức độ chắc chắn",
+          "Phân tích theo mốc thời gian",
+          "Phần riêng cho thực thể bắt buộc",
+          "Hàm ý marketing/bán hàng/truyền thông"
+        ],
+        "complexity_score": 5
+      },
+      "research_plan": [
+        "Bối cảnh thị trường tại Tây Thăng Long trong tháng 1-2-3/2026.",
+        "Tín hiệu nổi bật của tháng 1/2026 (nguồn cung, giá, truyền thông).",
+        "Tín hiệu nổi bật của tháng 2/2026 (nguồn cung, giá, truyền thông).",
+        "Tín hiệu nổi bật của tháng 3/2026 (nguồn cung, giá, truyền thông).",
+        "Chủ thể/dự án nào có tín hiệu hiện diện mạnh hơn theo nguồn công khai."
+      ],
+      "qa_missing": []
+    }
+  },
+  "markdown": "## Research context (live)\n\n### Tin 1 — Kết luận nhanh\n- **Nổi bật hơn**: Noble — tín hiệu công khai dày hơn trong phạm vi khảo sát.\n- Chưa đủ dữ liệu để xếp nhóm yếu rõ ràng; phần còn lại chỉ ít hiện diện công khai hơn.\n- Khu vực khảo sát: **Tây Thăng Long** | Giai đoạn: **tháng 1-2-3/2026**.\n\n### Tin 2 — Bức tranh thị trường\n- Địa bàn: **Tây Thăng Long** | Thời điểm: **tháng 1-2-3/2026**.\n- **Giai đoạn có tín hiệu rõ**: tháng 3/2026 (tổng 1 nguồn phù hợp).\n- **Giai đoạn tín hiệu mỏng**: tháng 1, 2/2026 — chưa đủ kết luận sâu theo từng tháng.\n- Tín hiệu chính xoay quanh nguồn cung mới và mặt bằng giá.\n- Nguồn đáng tin nhất trong lượt này: avenuegarden.com.vn, hanoionline.vn, slideshare.net.\n\n### Chủ thể / dự án nổi bật\n- **Noble**: 2 lần trên 2 nguồn.\n\n### Thực thể bắt buộc trong câu hỏi\n- Noble Palace Tay Thang Long: hiện diện 2 lần trên 2 nguồn; nguồn tin cậy cao 0.\n- Sunshine Group: chưa đủ tín hiệu công khai để tách riêng vai trò trong phạm vi dữ liệu hiện có.\n- Noble: hiện diện 2 lần trên 2 nguồn; nguồn tin cậy cao 0.\n\n### Tin 3 — Hàm ý marketing / bán hàng\n- Trục thông điệp nên nhấn vào lợi thế địa bàn và bằng chứng tiến độ/pháp lý của Noble; tránh claim chung chung kiểu 'đẳng cấp' nếu không có nguồn xác minh kèm theo.\n- Bằng chứng tin cậy cao còn mỏng; đội sales nên chuẩn bị bộ tài liệu đối chứng (tiến độ, pháp lý, chính sách) để tránh tranh luận cảm tính khi tư vấn khách.\n- Nếu có yêu cầu thời gian, xây dựng nội dung theo nhịp giai đoạn: đầu kỳ/giữa kỳ/cuối kỳ để giúp lead cảm nhận được trend và độ bền.\n\n### Mức độ chắc chắn\n**TRUNG BÌNH** — Đã có tín hiệu phân hóa nhưng độ phủ nguồn chưa thật dày.\n_(Nguồn tin cậy cao: 0/4 | Nguồn mới: 1/4)_\n\n### Fact / Assessment / Data gap\n- **Fact:** tín hiệu công khai nổi bật nhất hiện ghi nhận ở: Noble.\n- **Assessment:** tín hiệu chủ thể đang phân hóa nhưng chưa đủ dày để kết luận tuyệt đối.\n- **Data gap:** nguồn tin cậy cao còn mỏng; thiếu tín hiệu rõ cho tháng 1, 2, 3.\n\n#### Nguồn tham chiếu mạnh nhất\n1. Thị trường BĐS trục Tây Thăng Long sôi động, nhiều nhà đầu tư hưởng trái ngọt — `avenuegarden.com.vn` (có thể tham khảo)\n   https://avenuegarden.com.vn/thi-truong-bds-truc-tay-thang-long-soi-dong-nhieu-nha-dau-tu-huong-trai-ngot\n2. Đường Tây Thăng Long tạo cú hích bất động sản phía Tây — `hanoionline.vn` (có thể tham khảo)\n   https://hanoionline.vn/duong-tay-thang-long-tao-cu-hich-bat-dong-san-phia-tay-390567.htm\n3. Đề tài- Hoạt động marketing bất động sản của công ty BĐS, 9 ĐIỂM — `slideshare.net` (có thể tham khảo)\n   https://www.slideshare.net/slideshow/de-tai-hoat-dong-marketing-cong-ty-bat-dong-san/147072528\n4. Các quy trình nghiên cứu và phân tích thị trường trong xây dựng concept sản phẩm — `senvangdata.com.vn` (có thể tham khảo)\n   https://senvangdata.com.vn/cac-quy-trinh-nghien-cuu-va-phan-tich-thi-truong-trong-xay-dung-concept-san-pham-bat-dong-san.html"
+}

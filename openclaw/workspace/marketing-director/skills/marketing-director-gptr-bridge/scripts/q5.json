@@ -1,0 +1,173 @@
+{
+  "mode": "research",
+  "query": "Đánh giá xu hướng BĐS cao cấp khu Tây Hồ Tây đầu năm 2026",
+  "research": {
+    "source": "live",
+    "task": "Đánh giá xu hướng BĐS cao cấp khu Tây Hồ Tây đầu năm 2026",
+    "backend_task": "Câu hỏi chính: Đánh giá xu hướng BĐS cao cấp khu Tây Hồ Tây đầu năm 2026\nRàng buộc chủ đề: chỉ tập trung bất động sản tại Việt Nam (đặc biệt Hà Nội nếu có).\nLoại bỏ kết quả không liên quan (thể thao, công nghệ phần cứng, mỹ phẩm, giải trí).\nƯu tiên nguồn chính thống, báo chí BĐS/kinh tế, thông cáo chính phủ; hạn chế listing quảng cáo và nội dung marketing quá broad.\nPhạm vi địa lý bắt buộc: Tây Hồ Tây, Tây Hồ.\nPhạm vi thời gian bắt buộc: 2026.\nThực thể bắt buộc phải có trong kết quả: Ciputra Tay Ho, Starlake.\nTên gọi khác của khu vực: Ciputra Hà Nội, KĐT Nam Thăng Long, Ciputra Tây Hồ — tìm kiếm theo cả các tên này.\nResearch plan (subquestions):\n- Bối cảnh thị trường tại Tây Hồ Tây, Tây Hồ trong 2026.\n- Chủ thể/dự án nào có tín hiệu hiện diện mạnh hơn theo nguồn công khai.\n- Chủ thể nào hiện có ít tín hiệu công khai hơn và mức độ chắc chắn của kết luận.\n- Đánh giá bằng: độ phủ nguồn, mặt bằng giá, tiến độ/pháp lý, và mức truyền thông.\n- Vị thế riêng của Ciputra Tay Ho trong bối cảnh thị trường đang xét.",
+    "requirements": {
+      "main_topic": "Đánh giá xu hướng BĐS cao cấp khu Tây Hồ Tây đầu năm 2026",
+      "query_intent": "competitor_ranking",
+      "geography": [
+        "Tây Hồ Tây",
+        "Tây Hồ"
+      ],
+      "time_range": "2026",
+      "time_months": [],
+      "time_year": 2026,
+      "time_quarter": null,
+      "included_entities": [
+        "Ciputra Tay Ho",
+        "Starlake"
+      ],
+      "requested_lens": [],
+      "requested_deliverable": "assessment",
+      "required_subanswers": [
+        "Kết luận nhanh",
+        "Nguồn mạnh nhất",
+        "Nhóm mạnh/nổi bật",
+        "Nhóm yếu/ít tín hiệu",
+        "Lý do đánh giá",
+        "Mức độ chắc chắn",
+        "Phân tích theo mốc thời gian",
+        "Phần riêng cho thực thể bắt buộc"
+      ],
+      "complexity_score": 4
+    },
+    "research_plan": [
+      "Bối cảnh thị trường tại Tây Hồ Tây, Tây Hồ trong 2026.",
+      "Chủ thể/dự án nào có tín hiệu hiện diện mạnh hơn theo nguồn công khai.",
+      "Chủ thể nào hiện có ít tín hiệu công khai hơn và mức độ chắc chắn của kết luận.",
+      "Đánh giá bằng: độ phủ nguồn, mặt bằng giá, tiến độ/pháp lý, và mức truyền thông.",
+      "Vị thế riêng của Ciputra Tay Ho trong bối cảnh thị trường đang xét."
+    ],
+    "research_id": "task_1775464210_7a611413b7",
+    "cache_hit": true,
+    "cache_ttl_sec": 300,
+    "research_mode": "standard_verified",
+    "ranking_mode": "none",
+    "allow_model_fill": false,
+    "channel_output": {
+      "telegram": "raw_url_text",
+      "zalo": "raw_url_text",
+      "allow_markdown_links": false
+    },
+    "report_summary": "",
+    "top_sources": [
+      "https://chungcustarlaketayhotay.com/",
+      "https://vieclamdanang43.vn/viec-lam/chuyen-vien-phat-trien-du-an-29575",
+      "https://nhandan.vn/bat-dong-san-dau-nam-2026-nhip-dieu-chinh-va-co-hoi-cho-nhu-cau-o-thuc-post953495.html",
+      "https://batdongsan.com.vn/ban-can-ho-chung-cu-chung-cu-h9-ct1-starlake",
+      "https://de.pinterest.com/hoangkhangt72/bđs/",
+      "https://magicvowel.com/tay-ho-golden-land-n03/",
+      "https://thanglong.chinhphu.vn/buc-tranh-thi-truong-bat-dong-san-ha-noi-nam-2026-ha-tang-dan-dat-thi-truong-buoc-vao-chu-ky-tang-truong-moi-103260101181315972.htm",
+      "https://vnexpress.net/bat-dong-san-2026-nam-sang-loc-dau-co-huong-ve-nhu-cau-o-thuc-5041618.html",
+      "https://baomoi.com/nghich-ly-thi-truong-tram-lang-nhung-gia-bat-dong-san-van-neo-cao-c54704956.epi",
+      "https://cafef.vn/thi-truong-bat-dong-san-2026-buoc-vao-chu-ky-moi-kiem-soat-dau-co-uu-tien-nhu-cau-o-thuc-188260222144603261.chn"
+    ],
+    "normalized_evidence": [],
+    "dropped_evidence": [
+      {
+        "query": "Đánh giá xu hướng BĐS cao cấp khu Tây Hồ Tây đầu năm 2026",
+        "source_url": "https://de.pinterest.com/hoangkhangt72/bđs/",
+        "source_domain": "de.pinterest.com",
+        "source_title": "",
+        "published_at": null,
+        "snippet": "",
+        "claim_type": "article",
+        "verification_status": "unverified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Could not verify source metadata: 'ascii' codec can't encode character '\\u0111' in position 20: ordinal not in range(128)",
+        "drop_reason": "missing_required_source_fields"
+      },
+      {
+        "query": "Đánh giá xu hướng BĐS cao cấp khu Tây Hồ Tây đầu năm 2026",
+        "source_url": "https://nhandan.vn/bat-dong-san-dau-nam-2026-nhip-dieu-chinh-va-co-hoi-cho-nhu-cau-o-thuc-post953495.html",
+        "source_domain": "nhandan.vn",
+        "source_title": "",
+        "published_at": null,
+        "snippet": "",
+        "claim_type": "article",
+        "verification_status": "unverified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Missing source_title from verified page.",
+        "drop_reason": "missing_required_source_fields"
+      },
+      {
+        "query": "Đánh giá xu hướng BĐS cao cấp khu Tây Hồ Tây đầu năm 2026",
+        "source_url": "https://batdongsan.com.vn/ban-can-ho-chung-cu-chung-cu-h9-ct1-starlake",
+        "source_domain": "batdongsan.com.vn",
+        "source_title": "",
+        "published_at": null,
+        "snippet": "",
+        "claim_type": "article",
+        "verification_status": "unverified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Could not verify source metadata: HTTP Error 403: Forbidden",
+        "drop_reason": "missing_required_source_fields"
+      },
+      {
+        "query": "Đánh giá xu hướng BĐS cao cấp khu Tây Hồ Tây đầu năm 2026",
+        "source_url": "https://vieclamdanang43.vn/viec-lam/chuyen-vien-phat-trien-du-an-29575",
+        "source_domain": "vieclamdanang43.vn",
+        "source_title": "Công Ty Cổ Phần Haviland House tuyển dụng Chuyên Viên Phát Triển Dự Án hạn nộp 30/04/2026",
+        "published_at": null,
+        "snippet": "<span>- Tư vấn khách hàng đầu tư vào các mô hình chung cư mini, căn hộ cho thuê, văn phòng cho thuê do Haviland quản lý. </span>",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "drop_reason": "noise_or_wrong_domain"
+      },
+      {
+        "query": "Đánh giá xu hướng BĐS cao cấp khu Tây Hồ Tây đầu năm 2026",
+        "source_url": "https://chungcustarlaketayhotay.com/",
+        "source_domain": "chungcustarlaketayhotay.com",
+        "source_title": "Chu cư K8 starlake",
+        "published_at": null,
+        "snippet": "<span> Nơi giá trị nâng tầm đẳng cấp </span>",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "drop_reason": "noise_or_wrong_domain"
+      },
+      {
+        "query": "Đánh giá xu hướng BĐS cao cấp khu Tây Hồ Tây đầu năm 2026",
+        "source_url": "https://magicvowel.com/tay-ho-golden-land-n03/",
+        "source_domain": "magicvowel.com",
+        "source_title": "Tây hồ Golden Land N03 - Thiết kế logo thương hiệu chuyên nghiệp",
+        "published_at": "2023-05-14T09:34:59+00:00",
+        "snippet": "Tây hồ nước Golden Land khi là dự án ở trong đô thị đạt chuẩn quốc tế Ngoại bàn giao Đoàn được thực hành quy hoạch cũng như đi lên bởi Tổng công ty xây dựng",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "drop_reason": "off_topic_for_query"
+      }
+    ],
+    "answer": "Kết luận nhanh (dữ liệu giới hạn):\n- GPT Researcher thu về 10 nguồn nhưng phần lớn không vượt qua bộ lọc xác minh/relevance cho truy vấn này.\n- Chưa đủ evidence để kết luận sâu — đây là tín hiệu định hướng, không phải kết luận chắc chắn.\n\nPhần đã xác minh được: chưa có nguồn đủ tiêu chuẩn.\n\nPhần còn thiếu dữ liệu:\n- Thông tin chi tiết về khu vực / chủ đầu tư / dự án hỏi chưa được nguồn công khai phủ đủ trong lần này.\n- Nguyên nhân có thể: query quá specific, nguồn chưa index, hoặc thời điểm hỏi chưa có bài rõ ràng.\n\nPhần cần kiểm tra thêm:\n- Thử thu hẹp phạm vi câu hỏi hoặc cung cấp domain cụ thể để mình kiểm chứng sâu hơn.\n- Hoặc hỏi lại sau khi có thêm nguồn cập nhật từ báo chí chính thống.\n\nMức độ chắc chắn: THẤP — chưa có evidence usable.",
+    "answer_items": [],
+    "answer_meta": {
+      "strict_mode": false,
+      "ranking_mode": "none",
+      "requested_count": 10,
+      "verified_count": 0,
+      "_raw_source_count": 10,
+      "answer_type": "partial_truthful"
+    }
+  },
+  "markdown": "## Research context (live)\n\nKết luận nhanh (dữ liệu giới hạn):\n- GPT Researcher thu về 10 nguồn nhưng phần lớn không vượt qua bộ lọc xác minh/relevance cho truy vấn này.\n- Chưa đủ evidence để kết luận sâu — đây là tín hiệu định hướng, không phải kết luận chắc chắn.\n\nPhần đã xác minh được: chưa có nguồn đủ tiêu chuẩn.\n\nPhần còn thiếu dữ liệu:\n- Thông tin chi tiết về khu vực / chủ đầu tư / dự án hỏi chưa được nguồn công khai phủ đủ trong lần này.\n- Nguyên nhân có thể: query quá specific, nguồn chưa index, hoặc thời điểm hỏi chưa có bài rõ ràng.\n\nPhần cần kiểm tra thêm:\n- Thử thu hẹp phạm vi câu hỏi hoặc cung cấp domain cụ thể để mình kiểm chứng sâu hơn.\n- Hoặc hỏi lại sau khi có thêm nguồn cập nhật từ báo chí chính thống.\n\nMức độ chắc chắn: THẤP — chưa có evidence usable."
+}

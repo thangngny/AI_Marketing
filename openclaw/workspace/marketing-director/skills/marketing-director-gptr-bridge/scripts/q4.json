@@ -1,0 +1,243 @@
+{
+  "mode": "research",
+  "query": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Tây Thăng Long tháng 1-2-3/2026, trong đó bao gồm dự án Noble Palace Tay Thang Long của Sunshine Group",
+  "research": {
+    "source": "live",
+    "task": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Tây Thăng Long tháng 1-2-3/2026, trong đó bao gồm dự án Noble Palace Tay Thang Long của Sunshine Group",
+    "backend_task": "Câu hỏi chính: nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Tây Thăng Long tháng 1-2-3/2026, trong đó bao gồm dự án Noble Palace Tay Thang Long của Sunshine Group\nRàng buộc chủ đề: chỉ tập trung bất động sản tại Việt Nam (đặc biệt Hà Nội nếu có).\nLoại bỏ kết quả không liên quan (thể thao, công nghệ phần cứng, mỹ phẩm, giải trí).\nƯu tiên nguồn chính thống, báo chí BĐS/kinh tế, thông cáo chính phủ; hạn chế listing quảng cáo và nội dung marketing quá broad.\nPhạm vi địa lý bắt buộc: Tây Thăng Long.\nPhạm vi thời gian bắt buộc: tháng 1-2-3/2026.\nThực thể bắt buộc phải có trong kết quả: Noble Palace Tay Thang Long, Sunshine Group, Noble.\nGóc nhìn đầu ra: phân tích như chuyên gia Marketing BĐS, có hàm ý triển khai.\nResearch plan (subquestions):\n- Bối cảnh thị trường tại Tây Thăng Long trong tháng 1-2-3/2026.\n- Tín hiệu nổi bật của tháng 1/2026 (nguồn cung, giá, truyền thông).\n- Tín hiệu nổi bật của tháng 2/2026 (nguồn cung, giá, truyền thông).\n- Tín hiệu nổi bật của tháng 3/2026 (nguồn cung, giá, truyền thông).\n- Chủ thể/dự án nào có tín hiệu hiện diện mạnh hơn theo nguồn công khai.",
+    "requirements": {
+      "main_topic": "nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Tây Thăng Long tháng 1-2-3/2026, trong đó bao gồm dự án Noble Palace Tay Thang Long của Sunshine Group",
+      "query_intent": "market_position_assessment",
+      "geography": [
+        "Tây Thăng Long"
+      ],
+      "time_range": "tháng 1-2-3/2026",
+      "time_months": [
+        1,
+        2,
+        3
+      ],
+      "time_year": 2026,
+      "time_quarter": null,
+      "included_entities": [
+        "Noble Palace Tay Thang Long",
+        "Sunshine Group",
+        "Noble"
+      ],
+      "requested_lens": [
+        "expert_marketing_bds"
+      ],
+      "requested_deliverable": "market_summary",
+      "required_subanswers": [
+        "Kết luận nhanh",
+        "Nguồn mạnh nhất",
+        "Nhóm mạnh/nổi bật",
+        "Nhóm yếu/ít tín hiệu",
+        "Lý do đánh giá",
+        "Mức độ chắc chắn",
+        "Phân tích theo mốc thời gian",
+        "Phần riêng cho thực thể bắt buộc",
+        "Hàm ý marketing/bán hàng/truyền thông"
+      ],
+      "complexity_score": 5
+    },
+    "research_plan": [
+      "Bối cảnh thị trường tại Tây Thăng Long trong tháng 1-2-3/2026.",
+      "Tín hiệu nổi bật của tháng 1/2026 (nguồn cung, giá, truyền thông).",
+      "Tín hiệu nổi bật của tháng 2/2026 (nguồn cung, giá, truyền thông).",
+      "Tín hiệu nổi bật của tháng 3/2026 (nguồn cung, giá, truyền thông).",
+      "Chủ thể/dự án nào có tín hiệu hiện diện mạnh hơn theo nguồn công khai."
+    ],
+    "research_id": "task_1775464176_70dabe4a53",
+    "cache_hit": true,
+    "cache_ttl_sec": 300,
+    "research_mode": "standard_verified",
+    "ranking_mode": "none",
+    "allow_model_fill": false,
+    "channel_output": {
+      "telegram": "raw_url_text",
+      "zalo": "raw_url_text",
+      "allow_markdown_links": false
+    },
+    "report_summary": "",
+    "top_sources": [
+      "https://bookmarkja.com/story24081510/electrician-in-turramurra-delivering-reliable-electrical-solutions-for-houses",
+      "https://www.spgchinaratings.cn/upload/20260122Commentary_Property+Outlook+2026_CN+clean.pdf",
+      "https://www.cih-index.com/report/list/p1-c461000-uweek-r4-i0-oaddtime-ddesc/",
+      "https://pdf.dfcfw.com/pdf/H3_AP202603191820640224_1.pdf?1773917650000.pdf",
+      "https://pdf.dfcfw.com/pdf/H301_AP202511031774379805_1.pdf",
+      "https://noblepalacetaythanglong.com/",
+      "https://cafef.vn/tphcm-go-diem-nghen-phap-ly-cho-2-du-an-to-hop-cao-tang-cua-sunshine-group-188250615074728479.chn",
+      "https://en.wikipedia.org/wiki/Vietnamese_Football_League_Second_Division",
+      "https://binksites.com/story11164455/venturing-through-india-your-guide-to-taxi-and-cab-services",
+      "https://noble-palacetaythanglong.com/"
+    ],
+    "normalized_evidence": [
+      {
+        "query": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Tây Thăng Long tháng 1-2-3/2026, trong đó bao gồm dự án Noble Palace Tay Thang Long của Sunshine Group",
+        "source_url": "https://noblepalacetaythanglong.com/",
+        "source_domain": "noblepalacetaythanglong.com",
+        "source_title": "Noble Palace Tây Thăng Long - Trực Tiếp Chủ Đầu Tư",
+        "published_at": null,
+        "snippet": "Noble Palace Tây Thăng Long là quần thể đô thị thương mại, dịch vụ và giải trí mang phong cách châu Âu trong lòng Hà Nội CĐT Sunshine Group.",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 0.9833
+      }
+    ],
+    "dropped_evidence": [
+      {
+        "query": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Tây Thăng Long tháng 1-2-3/2026, trong đó bao gồm dự án Noble Palace Tay Thang Long của Sunshine Group",
+        "source_url": "https://pdf.dfcfw.com/pdf/H3_AP202603191820640224_1.pdf?1773917650000.pdf",
+        "source_domain": "pdf.dfcfw.com",
+        "source_title": "",
+        "published_at": null,
+        "snippet": "",
+        "claim_type": "article",
+        "verification_status": "unverified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Missing source_title from verified page.",
+        "drop_reason": "missing_required_source_fields"
+      },
+      {
+        "query": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Tây Thăng Long tháng 1-2-3/2026, trong đó bao gồm dự án Noble Palace Tay Thang Long của Sunshine Group",
+        "source_url": "https://pdf.dfcfw.com/pdf/H301_AP202511031774379805_1.pdf",
+        "source_domain": "pdf.dfcfw.com",
+        "source_title": "",
+        "published_at": null,
+        "snippet": "",
+        "claim_type": "article",
+        "verification_status": "unverified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Missing source_title from verified page.",
+        "drop_reason": "missing_required_source_fields"
+      },
+      {
+        "query": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Tây Thăng Long tháng 1-2-3/2026, trong đó bao gồm dự án Noble Palace Tay Thang Long của Sunshine Group",
+        "source_url": "https://bookmarkja.com/story24081510/electrician-in-turramurra-delivering-reliable-electrical-solutions-for-houses",
+        "source_domain": "bookmarkja.com",
+        "source_title": "Electrician in Turramurra Delivering Reliable Electrical Solutions for Houses",
+        "published_at": null,
+        "snippet": "<strong>No HTML </strong>",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "drop_reason": "off_topic_for_query"
+      },
+      {
+        "query": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Tây Thăng Long tháng 1-2-3/2026, trong đó bao gồm dự án Noble Palace Tay Thang Long của Sunshine Group",
+        "source_url": "https://www.cih-index.com/report/list/p1-c461000-uweek-r4-i0-oaddtime-ddesc/",
+        "source_domain": "cih-index.com",
+        "source_title": "最新房地产报告免费下载 | 中指云",
+        "published_at": null,
+        "snippet": "中指云基于中指研究院多年研究积累，提供最全房地产行业报告，可免费阅读房地产政策解读、市场趋势、房企研究及物业行业分析报告，可下载PDF格式报告，深度洞察房地产行业动向。",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "drop_reason": "off_topic_for_query"
+      },
+      {
+        "query": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Tây Thăng Long tháng 1-2-3/2026, trong đó bao gồm dự án Noble Palace Tay Thang Long của Sunshine Group",
+        "source_url": "https://www.spgchinaratings.cn/upload/20260122Commentary_Property+Outlook+2026_CN+clean.pdf",
+        "source_domain": "spgchinaratings.cn",
+        "source_title": "",
+        "published_at": null,
+        "snippet": "",
+        "claim_type": "article",
+        "verification_status": "unverified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Could not verify source metadata: HTTP Error 404: Not Found",
+        "drop_reason": "missing_required_source_fields"
+      }
+    ],
+    "answer": "### Tin 1 — Kết luận nhanh\n- **Nổi bật hơn**: Sunshine Group, Noble — tín hiệu công khai dày hơn trong phạm vi khảo sát.\n- Chưa đủ dữ liệu để xếp nhóm yếu rõ ràng; phần còn lại chỉ ít hiện diện công khai hơn.\n- Khu vực khảo sát: **Tây Thăng Long** | Giai đoạn: **tháng 1-2-3/2026**.\n\n### Tin 2 — Bức tranh thị trường\n- Địa bàn: **Tây Thăng Long** | Thời điểm: **tháng 1-2-3/2026**.\n- **Giai đoạn tín hiệu mỏng**: tháng 1, 2, 3/2026 — chưa đủ kết luận sâu theo từng tháng.\n- Chủ thể được nhắc lặp lại nhiều: Sunshine.\n- Số nguồn phù hợp còn mỏng, độ chắc chắn ở mức trung bình.\n- Nguồn đáng tin nhất trong lượt này: noblepalacetaythanglong.com.\n\n### Chủ thể / dự án nổi bật\n- **Sunshine Group**: 1 lần trên 1 nguồn.\n- **Noble**: 1 lần trên 1 nguồn.\n\n### Thực thể bắt buộc trong câu hỏi\n- Noble Palace Tay Thang Long: hiện diện 1 lần trên 1 nguồn; nguồn tin cậy cao 0.\n- Sunshine Group: hiện diện 1 lần trên 1 nguồn; nguồn tin cậy cao 0.\n- Noble: hiện diện 1 lần trên 1 nguồn; nguồn tin cậy cao 0.\n\n### Tin 3 — Hàm ý marketing / bán hàng\n- Trục thông điệp nên nhấn vào lợi thế địa bàn và bằng chứng tiến độ/pháp lý của Sunshine Group; tránh claim chung chung kiểu 'đẳng cấp' nếu không có nguồn xác minh kèm theo.\n- Bằng chứng tin cậy cao còn mỏng; đội sales nên chuẩn bị bộ tài liệu đối chứng (tiến độ, pháp lý, chính sách) để tránh tranh luận cảm tính khi tư vấn khách.\n- Nếu có yêu cầu thời gian, xây dựng nội dung theo nhịp giai đoạn: đầu kỳ/giữa kỳ/cuối kỳ để giúp lead cảm nhận được trend và độ bền.\n\n### Mức độ chắc chắn\n**THẤP** — Nguồn còn mỏng nên kết luận chỉ mang tính định hướng.\n_(Nguồn tin cậy cao: 0/1 | Nguồn mới: 0/1)_\n\n### Fact / Assessment / Data gap\n- **Fact:** tín hiệu công khai nổi bật nhất hiện ghi nhận ở: Sunshine Group, Noble.\n- **Assessment:** tín hiệu chủ thể đang phân hóa nhưng chưa đủ dày để kết luận tuyệt đối.\n- **Data gap:** nguồn tin cậy cao còn mỏng; thiếu tín hiệu rõ cho tháng 1, 2, 3.\n\n#### Nguồn tham chiếu mạnh nhất\n1. Noble Palace Tây Thăng Long - Trực Tiếp Chủ Đầu Tư — `noblepalacetaythanglong.com` (có thể tham khảo)\n   https://noblepalacetaythanglong.com/",
+    "answer_items": [
+      {
+        "query": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Tây Thăng Long tháng 1-2-3/2026, trong đó bao gồm dự án Noble Palace Tay Thang Long của Sunshine Group",
+        "source_url": "https://noblepalacetaythanglong.com/",
+        "source_domain": "noblepalacetaythanglong.com",
+        "source_title": "Noble Palace Tây Thăng Long - Trực Tiếp Chủ Đầu Tư",
+        "published_at": null,
+        "snippet": "Noble Palace Tây Thăng Long là quần thể đô thị thương mại, dịch vụ và giải trí mang phong cách châu Âu trong lòng Hà Nội CĐT Sunshine Group.",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 0.9833
+      }
+    ],
+    "answer_meta": {
+      "strict_mode": false,
+      "ranking_mode": "none",
+      "requested_count": 10,
+      "verified_count": 1,
+      "_raw_source_count": 10,
+      "intent": "market_position_assessment",
+      "confidence": "thấp",
+      "answer_type": "full",
+      "requirements": {
+        "main_topic": "nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Tây Thăng Long tháng 1-2-3/2026, trong đó bao gồm dự án Noble Palace Tay Thang Long của Sunshine Group",
+        "query_intent": "market_position_assessment",
+        "geography": [
+          "Tây Thăng Long"
+        ],
+        "time_range": "tháng 1-2-3/2026",
+        "time_months": [
+          1,
+          2,
+          3
+        ],
+        "time_year": 2026,
+        "time_quarter": null,
+        "included_entities": [
+          "Noble Palace Tay Thang Long",
+          "Sunshine Group",
+          "Noble"
+        ],
+        "requested_lens": [
+          "expert_marketing_bds"
+        ],
+        "requested_deliverable": "market_summary",
+        "required_subanswers": [
+          "Kết luận nhanh",
+          "Nguồn mạnh nhất",
+          "Nhóm mạnh/nổi bật",
+          "Nhóm yếu/ít tín hiệu",
+          "Lý do đánh giá",
+          "Mức độ chắc chắn",
+          "Phân tích theo mốc thời gian",
+          "Phần riêng cho thực thể bắt buộc",
+          "Hàm ý marketing/bán hàng/truyền thông"
+        ],
+        "complexity_score": 5
+      },
+      "research_plan": [
+        "Bối cảnh thị trường tại Tây Thăng Long trong tháng 1-2-3/2026.",
+        "Tín hiệu nổi bật của tháng 1/2026 (nguồn cung, giá, truyền thông).",
+        "Tín hiệu nổi bật của tháng 2/2026 (nguồn cung, giá, truyền thông).",
+        "Tín hiệu nổi bật của tháng 3/2026 (nguồn cung, giá, truyền thông).",
+        "Chủ thể/dự án nào có tín hiệu hiện diện mạnh hơn theo nguồn công khai."
+      ],
+      "qa_missing": []
+    }
+  },
+  "markdown": "## Research context (live)\n\n### Tin 1 — Kết luận nhanh\n- **Nổi bật hơn**: Sunshine Group, Noble — tín hiệu công khai dày hơn trong phạm vi khảo sát.\n- Chưa đủ dữ liệu để xếp nhóm yếu rõ ràng; phần còn lại chỉ ít hiện diện công khai hơn.\n- Khu vực khảo sát: **Tây Thăng Long** | Giai đoạn: **tháng 1-2-3/2026**.\n\n### Tin 2 — Bức tranh thị trường\n- Địa bàn: **Tây Thăng Long** | Thời điểm: **tháng 1-2-3/2026**.\n- **Giai đoạn tín hiệu mỏng**: tháng 1, 2, 3/2026 — chưa đủ kết luận sâu theo từng tháng.\n- Chủ thể được nhắc lặp lại nhiều: Sunshine.\n- Số nguồn phù hợp còn mỏng, độ chắc chắn ở mức trung bình.\n- Nguồn đáng tin nhất trong lượt này: noblepalacetaythanglong.com.\n\n### Chủ thể / dự án nổi bật\n- **Sunshine Group**: 1 lần trên 1 nguồn.\n- **Noble**: 1 lần trên 1 nguồn.\n\n### Thực thể bắt buộc trong câu hỏi\n- Noble Palace Tay Thang Long: hiện diện 1 lần trên 1 nguồn; nguồn tin cậy cao 0.\n- Sunshine Group: hiện diện 1 lần trên 1 nguồn; nguồn tin cậy cao 0.\n- Noble: hiện diện 1 lần trên 1 nguồn; nguồn tin cậy cao 0.\n\n### Tin 3 — Hàm ý marketing / bán hàng\n- Trục thông điệp nên nhấn vào lợi thế địa bàn và bằng chứng tiến độ/pháp lý của Sunshine Group; tránh claim chung chung kiểu 'đẳng cấp' nếu không có nguồn xác minh kèm theo.\n- Bằng chứng tin cậy cao còn mỏng; đội sales nên chuẩn bị bộ tài liệu đối chứng (tiến độ, pháp lý, chính sách) để tránh tranh luận cảm tính khi tư vấn khách.\n- Nếu có yêu cầu thời gian, xây dựng nội dung theo nhịp giai đoạn: đầu kỳ/giữa kỳ/cuối kỳ để giúp lead cảm nhận được trend và độ bền.\n\n### Mức độ chắc chắn\n**THẤP** — Nguồn còn mỏng nên kết luận chỉ mang tính định hướng.\n_(Nguồn tin cậy cao: 0/1 | Nguồn mới: 0/1)_\n\n### Fact / Assessment / Data gap\n- **Fact:** tín hiệu công khai nổi bật nhất hiện ghi nhận ở: Sunshine Group, Noble.\n- **Assessment:** tín hiệu chủ thể đang phân hóa nhưng chưa đủ dày để kết luận tuyệt đối.\n- **Data gap:** nguồn tin cậy cao còn mỏng; thiếu tín hiệu rõ cho tháng 1, 2, 3.\n\n#### Nguồn tham chiếu mạnh nhất\n1. Noble Palace Tây Thăng Long - Trực Tiếp Chủ Đầu Tư — `noblepalacetaythanglong.com` (có thể tham khảo)\n   https://noblepalacetaythanglong.com/"
+}

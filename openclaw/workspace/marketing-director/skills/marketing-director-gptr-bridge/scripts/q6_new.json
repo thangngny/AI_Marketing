@@ -1,0 +1,283 @@
+{
+  "mode": "research",
+  "query": "Phân tích đối thủ trực tiếp của Noble West Lake trong Q1/2026 và hàm ý truyền thông",
+  "research": {
+    "source": "live",
+    "task": "Phân tích đối thủ trực tiếp của Noble West Lake trong Q1/2026 và hàm ý truyền thông",
+    "backend_task": "Câu hỏi chính: Phân tích đối thủ trực tiếp của Noble West Lake trong Q1/2026 và hàm ý truyền thông\nRàng buộc chủ đề: chỉ tập trung bất động sản tại Việt Nam (đặc biệt Hà Nội nếu có).\nLoại bỏ kết quả không liên quan (thể thao, công nghệ phần cứng, mỹ phẩm, giải trí).\nƯu tiên nguồn chính thống, báo chí BĐS/kinh tế, thông cáo chính phủ; hạn chế listing quảng cáo và nội dung marketing quá broad.\nPhạm vi địa lý bắt buộc: West Lake.\nPhạm vi thời gian bắt buộc: Q1/2026.\nThực thể bắt buộc phải có trong kết quả: Noble West Lake, Ciputra Tay Ho, Noble.\nTên gọi khác của khu vực: Ciputra Hà Nội, KĐT Nam Thăng Long, Ciputra Tây Hồ — tìm kiếm theo cả các tên này.\nResearch plan (subquestions):\n- Bối cảnh thị trường tại West Lake trong Q1/2026.\n- So sánh tín hiệu đầu kỳ và cuối kỳ của Q1/2026.\n- Chủ thể/dự án nào có tín hiệu hiện diện mạnh hơn theo nguồn công khai.\n- Chủ thể nào hiện có ít tín hiệu công khai hơn và mức độ chắc chắn của kết luận.\n- Đánh giá bằng: độ phủ nguồn, mặt bằng giá, tiến độ/pháp lý, và mức truyền thông.\nYêu cầu tổng hợp: phải kết luận bên nổi bật hơn và bên ít tín hiệu hơn, kèm mức độ chắc chắn.",
+    "requirements": {
+      "main_topic": "Phân tích đối thủ trực tiếp của Noble West Lake trong Q1/2026 và hàm ý truyền thông",
+      "query_intent": "competitor_ranking",
+      "geography": [
+        "West Lake"
+      ],
+      "time_range": "Q1/2026",
+      "time_months": [],
+      "time_year": 2026,
+      "time_quarter": 1,
+      "included_entities": [
+        "Noble West Lake",
+        "Ciputra Tay Ho",
+        "Noble"
+      ],
+      "requested_lens": [
+        "strategy_implication"
+      ],
+      "requested_deliverable": "analysis",
+      "required_subanswers": [
+        "Kết luận nhanh",
+        "Nguồn mạnh nhất",
+        "Nhóm mạnh/nổi bật",
+        "Nhóm yếu/ít tín hiệu",
+        "Lý do đánh giá",
+        "Mức độ chắc chắn",
+        "Phân tích theo mốc thời gian",
+        "Phần riêng cho thực thể bắt buộc"
+      ],
+      "complexity_score": 5
+    },
+    "research_plan": [
+      "Bối cảnh thị trường tại West Lake trong Q1/2026.",
+      "So sánh tín hiệu đầu kỳ và cuối kỳ của Q1/2026.",
+      "Chủ thể/dự án nào có tín hiệu hiện diện mạnh hơn theo nguồn công khai.",
+      "Chủ thể nào hiện có ít tín hiệu công khai hơn và mức độ chắc chắn của kết luận.",
+      "Đánh giá bằng: độ phủ nguồn, mặt bằng giá, tiến độ/pháp lý, và mức truyền thông."
+    ],
+    "research_id": "task_1775465693_e8d7feb295",
+    "cache_hit": false,
+    "cache_ttl_sec": 300,
+    "research_mode": "standard_verified",
+    "ranking_mode": "none",
+    "allow_model_fill": false,
+    "channel_output": {
+      "telegram": "raw_url_text",
+      "zalo": "raw_url_text",
+      "allow_markdown_links": false
+    },
+    "report_summary": "",
+    "top_sources": [
+      "https://blog.tomorrowmarketers.org/decathlon-va-hanh-trinh-tham-nhap-thi-truong-sportswear-viet-nam/",
+      "https://english.hanoi.gov.vn/direction-of-hanoi-peoples-committee/hanoi-approves-plan-to-preserve-and-promote-west-lake-area-cultural-values-2655260129124020528.htm",
+      "https://sunshine-group.vn/noble-west-lake/",
+      "https://market.vinhomes.vn/blog/phan-biet-dien-tich-thong-thuy-va-dien-tich-tim-tuong-khi-mua-can-ho-chung-cu",
+      "https://www.vietnam.vn/en/ciputra-tay-ho-toa-do-khong-the-nhan-ban-va-ly-do-gia-bat-dong-san-noi-day-chi-co-mot-chieu",
+      "https://sunshinegroup.vn/khoi-cong-noble-west-lake-ha-noi-lo-dien-khu-dat-vang-cuoi-cung-tai-tay-ho-tay-du-tam-cho-mot-du-an-hang-hieu-sieu-sang/",
+      "https://www.pwc.com/gx/en/industries/financial-services/assets/uli-emerging-trends-global-report-2026.pdf",
+      "https://noble-westlake.com.vn/",
+      "https://media-meter.com/philippine-commercials-q1-2026/",
+      "https://noblewestlake.vn/"
+    ],
+    "normalized_evidence": [
+      {
+        "query": "Phân tích đối thủ trực tiếp của Noble West Lake trong Q1/2026 và hàm ý truyền thông",
+        "source_url": "https://english.hanoi.gov.vn/direction-of-hanoi-peoples-committee/hanoi-approves-plan-to-preserve-and-promote-west-lake-area-cultural-values-2655260129124020528.htm",
+        "source_domain": "english.hanoi.gov.vn",
+        "source_title": "Hanoi approves plan to preserve and promote West Lake area cultural values",
+        "published_at": null,
+        "snippet": "Standing Vice Chairman of the Hanoi People's Committee Duong Duc Tuan signed Decision No. 315/QD-UBND on January 22, 2026, approving the plan titled \"Preservation and promotion of the West Lake area and surrounding zones.\"",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 1.3518
+      },
+      {
+        "query": "Phân tích đối thủ trực tiếp của Noble West Lake trong Q1/2026 và hàm ý truyền thông",
+        "source_url": "https://sunshinegroup.vn/khoi-cong-noble-west-lake-ha-noi-lo-dien-khu-dat-vang-cuoi-cung-tai-tay-ho-tay-du-tam-cho-mot-du-an-hang-hieu-sieu-sang/",
+        "source_domain": "sunshinegroup.vn",
+        "source_title": "Khởi công Noble West Lake Ha Noi: Lộ diện khu đất vàng cuối cùng tại Tây Hồ Tây đủ tầm cho một dự án hàng hiệu siêu sang - SUNSHINE GROUP",
+        "published_at": "2026-02-24T09:07:37+00:00",
+        "snippet": "<i class=\"fa-regular fa-clock mr-[5px]\"></i>24.02.2026",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 1.3227
+      },
+      {
+        "query": "Phân tích đối thủ trực tiếp của Noble West Lake trong Q1/2026 và hàm ý truyền thông",
+        "source_url": "https://sunshine-group.vn/noble-west-lake/",
+        "source_domain": "sunshine-group.vn",
+        "source_title": "Noble West Lake Hà Nội - Website Chính Thức",
+        "published_at": null,
+        "snippet": "Noble West Lake Ha Noi - Tổ hợp căn hộ hàng hiệu số 1 Việt Nam thuộc Khu đô thị Ciputra. Dự án đầu tiên sẽ được Sunshine Group khởi công ngay sau tết vào ngày 2/3/2026 là Noble West Lake Ha Noi - Tổ hợp căn hộ hàng hiệu số 1 Việt Nam thuộc Khu đô thị Ciputra.",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 1.1727
+      },
+      {
+        "query": "Phân tích đối thủ trực tiếp của Noble West Lake trong Q1/2026 và hàm ý truyền thông",
+        "source_url": "https://market.vinhomes.vn/blog/phan-biet-dien-tich-thong-thuy-va-dien-tich-tim-tuong-khi-mua-can-ho-chung-cu",
+        "source_domain": "market.vinhomes.vn",
+        "source_title": "Phân biệt diện tích thông thủy và tim tường khi mua chung cư",
+        "published_at": null,
+        "snippet": "Bạn có thể nghe đến các thuật ngữ như \"diện tích thông thủy\" và \"diện tích tim tường\" – chúng có nghĩa là gì và tại sao bạn nên quan tâm nếu như đang có ý định mua căn hộ chung cư?",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 0.9227
+      }
+    ],
+    "dropped_evidence": [
+      {
+        "query": "Phân tích đối thủ trực tiếp của Noble West Lake trong Q1/2026 và hàm ý truyền thông",
+        "source_url": "https://blog.tomorrowmarketers.org/decathlon-va-hanh-trinh-tham-nhap-thi-truong-sportswear-viet-nam/",
+        "source_domain": "blog.tomorrowmarketers.org",
+        "source_title": "Decathlon và hành trình thâm nhập thị trường Sportswear Việt Nam | Tomorrow Marketers",
+        "published_at": "2025-05-26T07:46:06+00:00",
+        "snippet": "Vì sao ngày càng nhiều người chơi thể thao chọn Decathlon? Khám phá ngay chiến lược giúp Decathlon chiếm lĩnh phân khúc tầm trung tại thị trường sportswear Việt Nam!",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 0.1409,
+        "drop_reason": "low_relevance_score"
+      },
+      {
+        "query": "Phân tích đối thủ trực tiếp của Noble West Lake trong Q1/2026 và hàm ý truyền thông",
+        "source_url": "https://www.vietnam.vn/en/ciputra-tay-ho-toa-do-khong-the-nhan-ban-va-ly-do-gia-bat-dong-san-noi-day-chi-co-mot-chieu",
+        "source_domain": "vietnam.vn",
+        "source_title": "",
+        "published_at": null,
+        "snippet": "",
+        "claim_type": "article",
+        "verification_status": "unverified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Could not verify source metadata: The read operation timed out",
+        "drop_reason": "missing_required_source_fields"
+      }
+    ],
+    "answer": "### Tin 1 — Kết luận nhanh\n- **Nổi bật hơn**: Sunshine Group — tín hiệu công khai dày hơn trong phạm vi khảo sát.\n- Chưa đủ dữ liệu để xếp nhóm yếu rõ ràng; phần còn lại chỉ ít hiện diện công khai hơn.\n- Khu vực khảo sát: **West Lake** | Giai đoạn: **Q1/2026**.\n\n### Tin 2 — Bức tranh thị trường\n- Địa bàn: **West Lake** | Thời điểm: **Q1/2026**.\n- Q1/2026: phân tích theo tín hiệu tổng hợp cả quý.\n- Trọng tâm địa bàn nổi bật: khu Tây Hồ Tây/Ciputra.\n- Chủ thể được nhắc lặp lại nhiều: Sunshine, Ciputra.\n- Nguồn đáng tin nhất trong lượt này: sunshinegroup.vn, english.hanoi.gov.vn, sunshine-group.vn.\n\n### Chủ thể / dự án nổi bật\n- **Sunshine Group**: 2 lần trên 2 nguồn (đúng địa bàn).\n- **Starlake**: 1 lần trên 1 nguồn (đúng địa bàn).\n- **Ciputra**: 1 lần trên 1 nguồn (đúng địa bàn).\n- **Vinhomes**: 1 lần trên 1 nguồn.\n\n### Thực thể bắt buộc trong câu hỏi\n- Noble West Lake: chưa đủ tín hiệu công khai để tách riêng vai trò trong phạm vi dữ liệu hiện có.\n- Ciputra Tay Ho: hiện diện 1 lần trên 1 nguồn; nguồn tin cậy cao 0.\n- Noble: chưa đủ tín hiệu công khai để tách riêng vai trò trong phạm vi dữ liệu hiện có.\n\n### Tin 3 — Hàm ý marketing / bán hàng\n- Trục thông điệp nên nhấn vào lợi thế địa bàn và bằng chứng tiến độ/pháp lý của Sunshine Group; tránh claim chung chung kiểu 'đẳng cấp' nếu không có nguồn xác minh kèm theo.\n- Bằng chứng tin cậy cao còn mỏng; đội sales nên chuẩn bị bộ tài liệu đối chứng (tiến độ, pháp lý, chính sách) để tránh tranh luận cảm tính khi tư vấn khách.\n- Nếu có yêu cầu thời gian, xây dựng nội dung theo nhịp giai đoạn: đầu kỳ/giữa kỳ/cuối kỳ để giúp lead cảm nhận được trend và độ bền.\n- Khi so đối thủ, chỉ so sánh các yếu tố công khai đã xác minh như mức độ phủ tin, giá, tiến độ và truyền thông; tránh đánh giá cảm tính.\n\n### Mức độ chắc chắn\n**TRUNG BÌNH** — Đã có tín hiệu phân hóa nhưng độ phủ nguồn chưa thật dày.\n_(Nguồn tin cậy cao: 1/4 | Nguồn mới: 1/4)_\n\n### Fact / Assessment / Data gap\n- **Fact:** tín hiệu công khai nổi bật nhất hiện ghi nhận ở: Sunshine Group, Starlake.\n- **Assessment:** tín hiệu chủ thể đang phân hóa nhưng chưa đủ dày để kết luận tuyệt đối.\n- **Data gap:** chưa thấy gap lớn trong phạm vi nguồn đã chọn.\n\n#### Nguồn tham chiếu mạnh nhất\n1. Khởi công Noble West Lake Ha Noi: Lộ diện khu đất vàng cuối cùng tại Tây Hồ Tây  — `sunshinegroup.vn` (có thể tham khảo)\n   https://sunshinegroup.vn/khoi-cong-noble-west-lake-ha-noi-lo-dien-khu-dat-vang-cuoi-cung-tai-tay-ho-tay-du-tam-cho-mot-du-an-hang-hieu-sieu-sang/\n2. Hanoi approves plan to preserve and promote West Lake area cultural values — `english.hanoi.gov.vn` (tin cậy tốt)\n   https://english.hanoi.gov.vn/direction-of-hanoi-peoples-committee/hanoi-approves-plan-to-preserve-and-promote-west-lake-area-cultural-values-2655260129124020528.htm\n3. Noble West Lake Hà Nội - Website Chính Thức — `sunshine-group.vn` (có thể tham khảo)\n   https://sunshine-group.vn/noble-west-lake/\n4. Phân biệt diện tích thông thủy và tim tường khi mua chung cư — `market.vinhomes.vn` (có thể tham khảo)\n   https://market.vinhomes.vn/blog/phan-biet-dien-tich-thong-thuy-va-dien-tich-tim-tuong-khi-mua-can-ho-chung-cu",
+    "answer_items": [
+      {
+        "query": "Phân tích đối thủ trực tiếp của Noble West Lake trong Q1/2026 và hàm ý truyền thông",
+        "source_url": "https://sunshinegroup.vn/khoi-cong-noble-west-lake-ha-noi-lo-dien-khu-dat-vang-cuoi-cung-tai-tay-ho-tay-du-tam-cho-mot-du-an-hang-hieu-sieu-sang/",
+        "source_domain": "sunshinegroup.vn",
+        "source_title": "Khởi công Noble West Lake Ha Noi: Lộ diện khu đất vàng cuối cùng tại Tây Hồ Tây đủ tầm cho một dự án hàng hiệu siêu sang - SUNSHINE GROUP",
+        "published_at": "2026-02-24T09:07:37+00:00",
+        "snippet": "<i class=\"fa-regular fa-clock mr-[5px]\"></i>24.02.2026",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 1.3227,
+        "_conclusion_score": 3.3527000000000005
+      },
+      {
+        "query": "Phân tích đối thủ trực tiếp của Noble West Lake trong Q1/2026 và hàm ý truyền thông",
+        "source_url": "https://english.hanoi.gov.vn/direction-of-hanoi-peoples-committee/hanoi-approves-plan-to-preserve-and-promote-west-lake-area-cultural-values-2655260129124020528.htm",
+        "source_domain": "english.hanoi.gov.vn",
+        "source_title": "Hanoi approves plan to preserve and promote West Lake area cultural values",
+        "published_at": null,
+        "snippet": "Standing Vice Chairman of the Hanoi People's Committee Duong Duc Tuan signed Decision No. 315/QD-UBND on January 22, 2026, approving the plan titled \"Preservation and promotion of the West Lake area and surrounding zones.\"",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 1.3518,
+        "_conclusion_score": 3.1318
+      },
+      {
+        "query": "Phân tích đối thủ trực tiếp của Noble West Lake trong Q1/2026 và hàm ý truyền thông",
+        "source_url": "https://sunshine-group.vn/noble-west-lake/",
+        "source_domain": "sunshine-group.vn",
+        "source_title": "Noble West Lake Hà Nội - Website Chính Thức",
+        "published_at": null,
+        "snippet": "Noble West Lake Ha Noi - Tổ hợp căn hộ hàng hiệu số 1 Việt Nam thuộc Khu đô thị Ciputra. Dự án đầu tiên sẽ được Sunshine Group khởi công ngay sau tết vào ngày 2/3/2026 là Noble West Lake Ha Noi - Tổ hợp căn hộ hàng hiệu số 1 Việt Nam thuộc Khu đô thị Ciputra.",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 1.1727,
+        "_conclusion_score": 2.8177000000000003
+      },
+      {
+        "query": "Phân tích đối thủ trực tiếp của Noble West Lake trong Q1/2026 và hàm ý truyền thông",
+        "source_url": "https://market.vinhomes.vn/blog/phan-biet-dien-tich-thong-thuy-va-dien-tich-tim-tuong-khi-mua-can-ho-chung-cu",
+        "source_domain": "market.vinhomes.vn",
+        "source_title": "Phân biệt diện tích thông thủy và tim tường khi mua chung cư",
+        "published_at": null,
+        "snippet": "Bạn có thể nghe đến các thuật ngữ như \"diện tích thông thủy\" và \"diện tích tim tường\" – chúng có nghĩa là gì và tại sao bạn nên quan tâm nếu như đang có ý định mua căn hộ chung cư?",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 0.9227,
+        "_conclusion_score": 1.8677
+      }
+    ],
+    "answer_meta": {
+      "strict_mode": false,
+      "ranking_mode": "none",
+      "requested_count": 10,
+      "verified_count": 4,
+      "_raw_source_count": 10,
+      "intent": "competitor_ranking",
+      "confidence": "trung bình",
+      "answer_type": "full",
+      "requirements": {
+        "main_topic": "Phân tích đối thủ trực tiếp của Noble West Lake trong Q1/2026 và hàm ý truyền thông",
+        "query_intent": "competitor_ranking",
+        "geography": [
+          "West Lake"
+        ],
+        "time_range": "Q1/2026",
+        "time_months": [],
+        "time_year": 2026,
+        "time_quarter": 1,
+        "included_entities": [
+          "Noble West Lake",
+          "Ciputra Tay Ho",
+          "Noble"
+        ],
+        "requested_lens": [
+          "strategy_implication"
+        ],
+        "requested_deliverable": "analysis",
+        "required_subanswers": [
+          "Kết luận nhanh",
+          "Nguồn mạnh nhất",
+          "Nhóm mạnh/nổi bật",
+          "Nhóm yếu/ít tín hiệu",
+          "Lý do đánh giá",
+          "Mức độ chắc chắn",
+          "Phân tích theo mốc thời gian",
+          "Phần riêng cho thực thể bắt buộc"
+        ],
+        "complexity_score": 5
+      },
+      "research_plan": [
+        "Bối cảnh thị trường tại West Lake trong Q1/2026.",
+        "So sánh tín hiệu đầu kỳ và cuối kỳ của Q1/2026.",
+        "Chủ thể/dự án nào có tín hiệu hiện diện mạnh hơn theo nguồn công khai.",
+        "Chủ thể nào hiện có ít tín hiệu công khai hơn và mức độ chắc chắn của kết luận.",
+        "Đánh giá bằng: độ phủ nguồn, mặt bằng giá, tiến độ/pháp lý, và mức truyền thông."
+      ],
+      "qa_missing": []
+    }
+  },
+  "markdown": "## Research context (live)\n\n### Tin 1 — Kết luận nhanh\n- **Nổi bật hơn**: Sunshine Group — tín hiệu công khai dày hơn trong phạm vi khảo sát.\n- Chưa đủ dữ liệu để xếp nhóm yếu rõ ràng; phần còn lại chỉ ít hiện diện công khai hơn.\n- Khu vực khảo sát: **West Lake** | Giai đoạn: **Q1/2026**.\n\n### Tin 2 — Bức tranh thị trường\n- Địa bàn: **West Lake** | Thời điểm: **Q1/2026**.\n- Q1/2026: phân tích theo tín hiệu tổng hợp cả quý.\n- Trọng tâm địa bàn nổi bật: khu Tây Hồ Tây/Ciputra.\n- Chủ thể được nhắc lặp lại nhiều: Sunshine, Ciputra.\n- Nguồn đáng tin nhất trong lượt này: sunshinegroup.vn, english.hanoi.gov.vn, sunshine-group.vn.\n\n### Chủ thể / dự án nổi bật\n- **Sunshine Group**: 2 lần trên 2 nguồn (đúng địa bàn).\n- **Starlake**: 1 lần trên 1 nguồn (đúng địa bàn).\n- **Ciputra**: 1 lần trên 1 nguồn (đúng địa bàn).\n- **Vinhomes**: 1 lần trên 1 nguồn.\n\n### Thực thể bắt buộc trong câu hỏi\n- Noble West Lake: chưa đủ tín hiệu công khai để tách riêng vai trò trong phạm vi dữ liệu hiện có.\n- Ciputra Tay Ho: hiện diện 1 lần trên 1 nguồn; nguồn tin cậy cao 0.\n- Noble: chưa đủ tín hiệu công khai để tách riêng vai trò trong phạm vi dữ liệu hiện có.\n\n### Tin 3 — Hàm ý marketing / bán hàng\n- Trục thông điệp nên nhấn vào lợi thế địa bàn và bằng chứng tiến độ/pháp lý của Sunshine Group; tránh claim chung chung kiểu 'đẳng cấp' nếu không có nguồn xác minh kèm theo.\n- Bằng chứng tin cậy cao còn mỏng; đội sales nên chuẩn bị bộ tài liệu đối chứng (tiến độ, pháp lý, chính sách) để tránh tranh luận cảm tính khi tư vấn khách.\n- Nếu có yêu cầu thời gian, xây dựng nội dung theo nhịp giai đoạn: đầu kỳ/giữa kỳ/cuối kỳ để giúp lead cảm nhận được trend và độ bền.\n- Khi so đối thủ, chỉ so sánh các yếu tố công khai đã xác minh như mức độ phủ tin, giá, tiến độ và truyền thông; tránh đánh giá cảm tính.\n\n### Mức độ chắc chắn\n**TRUNG BÌNH** — Đã có tín hiệu phân hóa nhưng độ phủ nguồn chưa thật dày.\n_(Nguồn tin cậy cao: 1/4 | Nguồn mới: 1/4)_\n\n### Fact / Assessment / Data gap\n- **Fact:** tín hiệu công khai nổi bật nhất hiện ghi nhận ở: Sunshine Group, Starlake.\n- **Assessment:** tín hiệu chủ thể đang phân hóa nhưng chưa đủ dày để kết luận tuyệt đối.\n- **Data gap:** chưa thấy gap lớn trong phạm vi nguồn đã chọn.\n\n#### Nguồn tham chiếu mạnh nhất\n1. Khởi công Noble West Lake Ha Noi: Lộ diện khu đất vàng cuối cùng tại Tây Hồ Tây  — `sunshinegroup.vn` (có thể tham khảo)\n   https://sunshinegroup.vn/khoi-cong-noble-west-lake-ha-noi-lo-dien-khu-dat-vang-cuoi-cung-tai-tay-ho-tay-du-tam-cho-mot-du-an-hang-hieu-sieu-sang/\n2. Hanoi approves plan to preserve and promote West Lake area cultural values — `english.hanoi.gov.vn` (tin cậy tốt)\n   https://english.hanoi.gov.vn/direction-of-hanoi-peoples-committee/hanoi-approves-plan-to-preserve-and-promote-west-lake-area-cultural-values-2655260129124020528.htm\n3. Noble West Lake Hà Nội - Website Chính Thức — `sunshine-group.vn` (có thể tham khảo)\n   https://sunshine-group.vn/noble-west-lake/\n4. Phân biệt diện tích thông thủy và tim tường khi mua chung cư — `market.vinhomes.vn` (có thể tham khảo)\n   https://market.vinhomes.vn/blog/phan-biet-dien-tich-thong-thuy-va-dien-tich-tim-tuong-khi-mua-can-ho-chung-cu"
+}

@@ -1,0 +1,91 @@
+{
+  agents: {
+    defaults: {
+      workspace: "/home/ncthang/CongThang/AI-Marketing/openclaw/workspace/marketing-director",
+      model: {
+        primary: "openai/qwen-flash",
+      },
+    },
+    list: [
+      {
+        id: "marketing-director",
+        default: true,
+        name: "Giám đốc Marketing Chiến lược",
+        workspace: "/home/ncthang/CongThang/AI-Marketing/openclaw/workspace/marketing-director",
+        identity: {
+          name: "Giám đốc Marketing Chiến lược",
+          emoji: "📈",
+        },
+      },
+    ],
+  },
+
+  tools: {
+    exec: {
+      host: "gateway",
+      security: "full",
+      ask: "off",
+      timeoutSec: 1200,
+    },
+    links: {
+      enabled: true,
+      maxLinks: 1,
+      timeoutSeconds: 25,
+      models: [
+        {
+          type: "cli",
+          command: "python3",
+          args: [
+            "/home/ncthang/CongThang/AI-Marketing/openclaw/workspace/marketing-director/skills/marketing-director-memory-link/scripts/memory_link_bridge.py",
+            "link-ingest",
+            "--url",
+            "{{LinkUrl}}",
+            "--user-text",
+            "{{BodyForCommands}}",
+            "--provider",
+            "{{Surface}}",
+            "--external-user-id",
+            "{{SenderId}}",
+            "--workspace-id",
+            "marketing-director",
+            "--auto-resolve-canonical",
+            "--output",
+            "text",
+          ],
+        },
+      ],
+    },
+  },
+
+  session: {
+    // Keep DM context isolated per canonical user id.
+    // When identityLinks is empty/unmapped, behavior falls back to per-peer local sessions.
+    dmScope: "per-peer",
+    // Export from:
+    // python3 .../memory_link_bridge.py identity-export-links --workspace-id marketing-director
+    identityLinks: {},
+  },
+
+  channels: {
+    telegram: {
+      enabled: true,
+      dmPolicy: "pairing",
+      groups: {
+        "*": {
+          requireMention: true,
+        },
+      },
+    },
+
+    // Optional scaffold for later phase (Zalo)
+    // Requires plugin: openclaw plugins install @openclaw/zalo
+    zalo: {
+      enabled: false,
+      accounts: {
+        default: {
+          dmPolicy: "pairing",
+        },
+      },
+    },
+  },
+}

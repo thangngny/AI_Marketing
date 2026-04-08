@@ -1,0 +1,232 @@
+{
+  "mode": "research",
+  "query": "Nghiên cứu cho tôi về tình hình thị trường bất động sản TP.HCM tháng 1-2-3/2026 nhé",
+  "research": {
+    "source": "live",
+    "task": "Nghiên cứu cho tôi về tình hình thị trường bất động sản TP.HCM tháng 1-2-3/2026 nhé",
+    "backend_task": "Câu hỏi chính: Nghiên cứu cho tôi về tình hình thị trường bất động sản TP.HCM tháng 1-2-3/2026 nhé\nRàng buộc chủ đề: chỉ tập trung bất động sản tại Việt Nam (đặc biệt Hà Nội nếu có).\nLoại bỏ kết quả không liên quan (thể thao, công nghệ phần cứng, mỹ phẩm, giải trí).\nƯu tiên nguồn chính thống, báo chí BĐS/kinh tế, thông cáo chính phủ; hạn chế listing quảng cáo và nội dung marketing quá broad.\nPhạm vi địa lý bắt buộc: TP.HCM.\nPhạm vi thời gian bắt buộc: tháng 1-2-3/2026.\nResearch plan (subquestions):\n- Bối cảnh thị trường tại TP.HCM trong tháng 1-2-3/2026.\n- Tín hiệu nổi bật của tháng 1/2026 (nguồn cung, giá, truyền thông).\n- Tín hiệu nổi bật của tháng 2/2026 (nguồn cung, giá, truyền thông).\n- Tín hiệu nổi bật của tháng 3/2026 (nguồn cung, giá, truyền thông).\n- Chủ thể/dự án nào có tín hiệu hiện diện mạnh hơn theo nguồn công khai.\n- Chủ thể nào hiện có ít tín hiệu công khai hơn và mức độ chắc chắn của kết luận.\n- Đánh giá bằng: độ phủ nguồn, mặt bằng giá, tiến độ/pháp lý, và mức truyền thông.",
+    "requirements": {
+      "main_topic": "Nghiên cứu cho tôi về tình hình thị trường bất động sản TP.HCM tháng 1-2-3/2026 nhé",
+      "query_intent": "market_position_assessment",
+      "geography": [
+        "TP.HCM"
+      ],
+      "time_range": "tháng 1-2-3/2026",
+      "time_months": [
+        1,
+        2,
+        3
+      ],
+      "time_year": 2026,
+      "time_quarter": null,
+      "included_entities": [],
+      "requested_lens": [],
+      "requested_deliverable": "analysis",
+      "required_subanswers": [
+        "Kết luận nhanh",
+        "Nguồn mạnh nhất",
+        "Nhóm mạnh/nổi bật",
+        "Nhóm yếu/ít tín hiệu",
+        "Lý do đánh giá",
+        "Mức độ chắc chắn",
+        "Phân tích theo mốc thời gian"
+      ],
+      "complexity_score": 2
+    },
+    "research_plan": [
+      "Bối cảnh thị trường tại TP.HCM trong tháng 1-2-3/2026.",
+      "Tín hiệu nổi bật của tháng 1/2026 (nguồn cung, giá, truyền thông).",
+      "Tín hiệu nổi bật của tháng 2/2026 (nguồn cung, giá, truyền thông).",
+      "Tín hiệu nổi bật của tháng 3/2026 (nguồn cung, giá, truyền thông).",
+      "Chủ thể/dự án nào có tín hiệu hiện diện mạnh hơn theo nguồn công khai.",
+      "Chủ thể nào hiện có ít tín hiệu công khai hơn và mức độ chắc chắn của kết luận.",
+      "Đánh giá bằng: độ phủ nguồn, mặt bằng giá, tiến độ/pháp lý, và mức truyền thông."
+    ],
+    "research_id": "task_1775464069_2633b0e707",
+    "cache_hit": true,
+    "cache_ttl_sec": 300,
+    "research_mode": "standard_verified",
+    "ranking_mode": "none",
+    "allow_model_fill": false,
+    "channel_output": {
+      "telegram": "raw_url_text",
+      "zalo": "raw_url_text",
+      "allow_markdown_links": false
+    },
+    "report_summary": "",
+    "top_sources": [
+      "https://tienphong.vn/thi-truong-tphcm-don-nguon-cung-moi-len-den-4000-usdm2-post1814061.tpo",
+      "https://dantri.com.vn/bat-dong-san/chi-tiet-bang-gia-dat-moi-tai-tphcm-du-kien-ap-dung-tu-nam-sau-20251203061017867.htm",
+      "https://tienphong.vn/bat-dong-san-tphcm-tag15531.tpo",
+      "https://dantri.com.vn/bat-dong-san/thi-truong-bat-dong-san-tphcm-va-khu-vuc-lan-can-ra-sao-trong-nam-nay-20260112165815586.htm",
+      "https://vietstock.vn/2026/03/can-ho-vung-giap-ranh-tp-hcm-dua-tang-gia-4220-1412574.htm",
+      "https://www.facebook.com/www.tienphong.vn/videos/dòng-tiền-bđs-2026-cơ-hội-nằm-ở-đâutừ-chính-sách-tín-dụng-đến-nhu-cầu-thị-trường/1968090217466781/",
+      "https://tienphong.vn/thi-truong-bat-dong-san-2026-qua-thoi-sot-ao-dong-tien-tim-ve-gia-tri-thuc-post1815569.tpo",
+      "https://dantri.com.vn/bat-dong-san/bang-gia-dat-cua-tphcm-dang-qua-cao-20251128064134587.htm",
+      "https://tienphong.vn/chinh-sach-bat-dong-san-moi-co-hieu-luc-tu-thang-32026-post1823607.tpo",
+      "https://vietstock.vn/2025/08/tp-hcm-xay-dung-bang-gia-dat-moi-4266-1346141.htm"
+    ],
+    "normalized_evidence": [
+      {
+        "query": "Nghiên cứu cho tôi về tình hình thị trường bất động sản TP.HCM tháng 1-2-3/2026 nhé",
+        "source_url": "https://dantri.com.vn/bat-dong-san/thi-truong-bat-dong-san-tphcm-va-khu-vuc-lan-can-ra-sao-trong-nam-nay-20260112165815586.htm",
+        "source_domain": "dantri.com.vn",
+        "source_title": "Thị trường bất động sản TPHCM và khu vực lân cận ra sao trong năm nay?",
+        "published_at": null,
+        "snippet": "(Dân trí) - Thị trường bất động sản đang dịch chuyển từ các dự án nhỏ lẻ sang các đại dự án, siêu đô thị quy mô lớn, gắn với hệ thống hạ tầng đồng bộ, giao",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 1.56
+      },
+      {
+        "query": "Nghiên cứu cho tôi về tình hình thị trường bất động sản TP.HCM tháng 1-2-3/2026 nhé",
+        "source_url": "https://vietstock.vn/2026/03/can-ho-vung-giap-ranh-tp-hcm-dua-tang-gia-4220-1412574.htm",
+        "source_domain": "vietstock.vn",
+        "source_title": "Căn hộ vùng giáp ranh TP HCM đua tăng giá | Vietstock",
+        "published_at": "2026-03-16T13:10:54+07:00",
+        "snippet": "Loạt dự án căn hộ tại các đô thị giáp ranh TP HCM đang điều chỉnh giá bán theo hướng tăng nhanh, thiết lập mặt bằng mới và tạo nên cuộc đua với khu vực nội thành.",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 0.7
+      }
+    ],
+    "dropped_evidence": [
+      {
+        "query": "Nghiên cứu cho tôi về tình hình thị trường bất động sản TP.HCM tháng 1-2-3/2026 nhé",
+        "source_url": "https://www.facebook.com/www.tienphong.vn/videos/dòng-tiền-bđs-2026-cơ-hội-nằm-ở-đâutừ-chính-sách-tín-dụng-đến-nhu-cầu-thị-trường/1968090217466781/",
+        "source_domain": "facebook.com",
+        "source_title": "",
+        "published_at": null,
+        "snippet": "",
+        "claim_type": "article",
+        "verification_status": "unverified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Could not verify source metadata: 'ascii' codec can't encode character '\\xf2' in position 30: ordinal not in range(128)",
+        "drop_reason": "missing_required_source_fields"
+      },
+      {
+        "query": "Nghiên cứu cho tôi về tình hình thị trường bất động sản TP.HCM tháng 1-2-3/2026 nhé",
+        "source_url": "https://tienphong.vn/thi-truong-tphcm-don-nguon-cung-moi-len-den-4000-usdm2-post1814061.tpo",
+        "source_domain": "tienphong.vn",
+        "source_title": "",
+        "published_at": null,
+        "snippet": "",
+        "claim_type": "article",
+        "verification_status": "unverified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Missing source_title from verified page.",
+        "drop_reason": "missing_required_source_fields"
+      },
+      {
+        "query": "Nghiên cứu cho tôi về tình hình thị trường bất động sản TP.HCM tháng 1-2-3/2026 nhé",
+        "source_url": "https://tienphong.vn/bat-dong-san-tphcm-tag15531.tpo",
+        "source_domain": "tienphong.vn",
+        "source_title": "",
+        "published_at": null,
+        "snippet": "",
+        "claim_type": "article",
+        "verification_status": "unverified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Missing source_title from verified page.",
+        "drop_reason": "missing_required_source_fields"
+      },
+      {
+        "query": "Nghiên cứu cho tôi về tình hình thị trường bất động sản TP.HCM tháng 1-2-3/2026 nhé",
+        "source_url": "https://dantri.com.vn/bat-dong-san/chi-tiet-bang-gia-dat-moi-tai-tphcm-du-kien-ap-dung-tu-nam-sau-20251203061017867.htm",
+        "source_domain": "dantri.com.vn",
+        "source_title": "Chi tiết bảng giá đất mới tại TPHCM dự kiến áp dụng từ năm sau",
+        "published_at": null,
+        "snippet": "(Dân trí) - Giá đất dự kiến tại TPHCM chia theo 3 khu vực trước sáp nhập, một số nơi tăng đáng kể so với hiện hành. Mức cao nhất được ghi nhận 687 triệu",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "drop_reason": "noise_or_wrong_domain"
+      }
+    ],
+    "answer": "### Tin 1 — Kết luận nhanh\n- Chưa đủ tín hiệu chủ thể để chốt bên mạnh/yếu rõ ràng.\n- Chưa đủ dữ liệu để xếp nhóm yếu rõ ràng; phần còn lại chỉ ít hiện diện công khai hơn.\n- Khu vực khảo sát: **TP.HCM** | Giai đoạn: **tháng 1-2-3/2026**.\n\n### Tin 2 — Bức tranh thị trường\n- Địa bàn: **TP.HCM** | Thời điểm: **tháng 1-2-3/2026**.\n- **Giai đoạn tín hiệu mỏng**: tháng 1, 2, 3/2026 — chưa đủ kết luận sâu theo từng tháng.\n- Tín hiệu chính xoay quanh nguồn cung mới và mặt bằng giá.\n- Số nguồn phù hợp còn mỏng, độ chắc chắn ở mức trung bình.\n- Nguồn đáng tin nhất trong lượt này: dantri.com.vn.\n\n### Mức độ chắc chắn\n**THẤP** — Nguồn mỏng và tín hiệu chủ thể chưa rõ.\n_(Nguồn tin cậy cao: 1/1 | Nguồn mới: 0/1)_\n\n### Fact / Assessment / Data gap\n- **Fact:** tín hiệu công khai nổi bật nhất hiện ghi nhận ở: chưa có chủ thể nổi trội.\n- **Assessment:** tín hiệu chủ thể đang phân hóa nhưng chưa đủ dày để kết luận tuyệt đối.\n- **Data gap:** thiếu tín hiệu rõ cho tháng 1, 2, 3.\n\n#### Nguồn tham chiếu mạnh nhất\n1. Thị trường bất động sản TPHCM và khu vực lân cận ra sao trong năm nay? — `dantri.com.vn` (tin cậy cao)\n   https://dantri.com.vn/bat-dong-san/thi-truong-bat-dong-san-tphcm-va-khu-vuc-lan-can-ra-sao-trong-nam-nay-20260112165815586.htm",
+    "answer_items": [
+      {
+        "query": "Nghiên cứu cho tôi về tình hình thị trường bất động sản TP.HCM tháng 1-2-3/2026 nhé",
+        "source_url": "https://dantri.com.vn/bat-dong-san/thi-truong-bat-dong-san-tphcm-va-khu-vuc-lan-can-ra-sao-trong-nam-nay-20260112165815586.htm",
+        "source_domain": "dantri.com.vn",
+        "source_title": "Thị trường bất động sản TPHCM và khu vực lân cận ra sao trong năm nay?",
+        "published_at": null,
+        "snippet": "(Dân trí) - Thị trường bất động sản đang dịch chuyển từ các dự án nhỏ lẻ sang các đại dự án, siêu đô thị quy mô lớn, gắn với hệ thống hạ tầng đồng bộ, giao",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 1.56,
+        "_conclusion_score": 2.73
+      }
+    ],
+    "answer_meta": {
+      "strict_mode": false,
+      "ranking_mode": "none",
+      "requested_count": 10,
+      "verified_count": 1,
+      "_raw_source_count": 10,
+      "intent": "market_position_assessment",
+      "confidence": "thấp",
+      "answer_type": "full",
+      "requirements": {
+        "main_topic": "Nghiên cứu cho tôi về tình hình thị trường bất động sản TP.HCM tháng 1-2-3/2026 nhé",
+        "query_intent": "market_position_assessment",
+        "geography": [
+          "TP.HCM"
+        ],
+        "time_range": "tháng 1-2-3/2026",
+        "time_months": [
+          1,
+          2,
+          3
+        ],
+        "time_year": 2026,
+        "time_quarter": null,
+        "included_entities": [],
+        "requested_lens": [],
+        "requested_deliverable": "analysis",
+        "required_subanswers": [
+          "Kết luận nhanh",
+          "Nguồn mạnh nhất",
+          "Nhóm mạnh/nổi bật",
+          "Nhóm yếu/ít tín hiệu",
+          "Lý do đánh giá",
+          "Mức độ chắc chắn",
+          "Phân tích theo mốc thời gian"
+        ],
+        "complexity_score": 2
+      },
+      "research_plan": [
+        "Bối cảnh thị trường tại TP.HCM trong tháng 1-2-3/2026.",
+        "Tín hiệu nổi bật của tháng 1/2026 (nguồn cung, giá, truyền thông).",
+        "Tín hiệu nổi bật của tháng 2/2026 (nguồn cung, giá, truyền thông).",
+        "Tín hiệu nổi bật của tháng 3/2026 (nguồn cung, giá, truyền thông).",
+        "Chủ thể/dự án nào có tín hiệu hiện diện mạnh hơn theo nguồn công khai.",
+        "Chủ thể nào hiện có ít tín hiệu công khai hơn và mức độ chắc chắn của kết luận.",
+        "Đánh giá bằng: độ phủ nguồn, mặt bằng giá, tiến độ/pháp lý, và mức truyền thông."
+      ],
+      "qa_missing": []
+    }
+  },
+  "markdown": "## Research context (live)\n\n### Tin 1 — Kết luận nhanh\n- Chưa đủ tín hiệu chủ thể để chốt bên mạnh/yếu rõ ràng.\n- Chưa đủ dữ liệu để xếp nhóm yếu rõ ràng; phần còn lại chỉ ít hiện diện công khai hơn.\n- Khu vực khảo sát: **TP.HCM** | Giai đoạn: **tháng 1-2-3/2026**.\n\n### Tin 2 — Bức tranh thị trường\n- Địa bàn: **TP.HCM** | Thời điểm: **tháng 1-2-3/2026**.\n- **Giai đoạn tín hiệu mỏng**: tháng 1, 2, 3/2026 — chưa đủ kết luận sâu theo từng tháng.\n- Tín hiệu chính xoay quanh nguồn cung mới và mặt bằng giá.\n- Số nguồn phù hợp còn mỏng, độ chắc chắn ở mức trung bình.\n- Nguồn đáng tin nhất trong lượt này: dantri.com.vn.\n\n### Mức độ chắc chắn\n**THẤP** — Nguồn mỏng và tín hiệu chủ thể chưa rõ.\n_(Nguồn tin cậy cao: 1/1 | Nguồn mới: 0/1)_\n\n### Fact / Assessment / Data gap\n- **Fact:** tín hiệu công khai nổi bật nhất hiện ghi nhận ở: chưa có chủ thể nổi trội.\n- **Assessment:** tín hiệu chủ thể đang phân hóa nhưng chưa đủ dày để kết luận tuyệt đối.\n- **Data gap:** thiếu tín hiệu rõ cho tháng 1, 2, 3.\n\n#### Nguồn tham chiếu mạnh nhất\n1. Thị trường bất động sản TPHCM và khu vực lân cận ra sao trong năm nay? — `dantri.com.vn` (tin cậy cao)\n   https://dantri.com.vn/bat-dong-san/thi-truong-bat-dong-san-tphcm-va-khu-vuc-lan-can-ra-sao-trong-nam-nay-20260112165815586.htm"
+}

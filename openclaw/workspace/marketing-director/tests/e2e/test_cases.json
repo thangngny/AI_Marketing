@@ -1,0 +1,40 @@
+{
+  "e2e_intents": [
+    {
+      "id": "e2e_1",
+      "name": "Internal Grounded QA",
+      "input": "Dự án Tay Thăng Long có bao nhiêu căn?",
+      "expected_intent": "internal_grounded_qa"
+    },
+    {
+      "id": "e2e_2",
+      "name": "URL Summary",
+      "input": "Tóm tắt link này giúp tôi: https://example.com",
+      "expected_intent": "url_summary"
+    },
+    {
+      "id": "e2e_3",
+      "name": "URL Save",
+      "input": "Lưu link này lại giúp tôi: https://example.com",
+      "expected_intent": "url_save"
+    },
+    {
+      "id": "e2e_4",
+      "name": "Memory Recall",
+      "input": "Link tôi vừa gửi nói gì?",
+      "expected_intent": "memory_recall"
+    },
+    {
+      "id": "e2e_5",
+      "name": "Ranking Recommendation",
+      "input": "Hãy tự nghiên cứu và kể tên 5 chủ đầu tư BĐS mạnh nhất ở Việt Nam tính tới hết năm 2025",
+      "expected_intent": "ranking_recommendation"
+    },
+    {
+      "id": "e2e_6",
+      "name": "Market Research",
+      "input": "Nghiên cứu tình hình thị trường BĐS TP.HCM tháng 1-2-3/2026",
+      "expected_intent": "market_research"
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "mode": "research",
+  "query": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Ciputra tháng 1-2-3/2026",
+  "research": {
+    "source": "live",
+    "task": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Ciputra tháng 1-2-3/2026",
+    "backend_task": "Câu hỏi chính: nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Ciputra tháng 1-2-3/2026\nRàng buộc chủ đề: chỉ tập trung bất động sản tại Việt Nam (đặc biệt Hà Nội nếu có).\nLoại bỏ kết quả không liên quan (thể thao, công nghệ phần cứng, mỹ phẩm, giải trí).\nƯu tiên nguồn chính thống, báo chí BĐS/kinh tế, thông cáo chính phủ; hạn chế listing quảng cáo và nội dung marketing quá broad.\nPhạm vi địa lý bắt buộc: Ciputra.\nPhạm vi thời gian bắt buộc: tháng 1-2-3/2026.\nThực thể bắt buộc phải có trong kết quả: Ciputra Tay Ho, Ciputra.\nGóc nhìn đầu ra: phân tích như chuyên gia Marketing BĐS, có hàm ý triển khai.\nTên gọi khác của khu vực: Ciputra Hà Nội, KĐT Nam Thăng Long, Ciputra Tây Hồ — tìm kiếm theo cả các tên này.\nResearch plan (subquestions):\n- Bối cảnh thị trường tại Ciputra trong tháng 1-2-3/2026.\n- Tín hiệu nổi bật của tháng 1/2026 (nguồn cung, giá, truyền thông).\n- Tín hiệu nổi bật của tháng 2/2026 (nguồn cung, giá, truyền thông).\n- Tín hiệu nổi bật của tháng 3/2026 (nguồn cung, giá, truyền thông).\n- Chủ thể/dự án nào có tín hiệu hiện diện mạnh hơn theo nguồn công khai.",
+    "requirements": {
+      "main_topic": "nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Ciputra tháng 1-2-3/2026",
+      "query_intent": "market_position_assessment",
+      "geography": [
+        "Ciputra"
+      ],
+      "time_range": "tháng 1-2-3/2026",
+      "time_months": [
+        1,
+        2,
+        3
+      ],
+      "time_year": 2026,
+      "time_quarter": null,
+      "included_entities": [
+        "Ciputra Tay Ho",
+        "Ciputra"
+      ],
+      "requested_lens": [
+        "expert_marketing_bds"
+      ],
+      "requested_deliverable": "market_summary",
+      "required_subanswers": [
+        "Kết luận nhanh",
+        "Nguồn mạnh nhất",
+        "Nhóm mạnh/nổi bật",
+        "Nhóm yếu/ít tín hiệu",
+        "Lý do đánh giá",
+        "Mức độ chắc chắn",
+        "Phân tích theo mốc thời gian",
+        "Phần riêng cho thực thể bắt buộc",
+        "Hàm ý marketing/bán hàng/truyền thông"
+      ],
+      "complexity_score": 4
+    },
+    "research_plan": [
+      "Bối cảnh thị trường tại Ciputra trong tháng 1-2-3/2026.",
+      "Tín hiệu nổi bật của tháng 1/2026 (nguồn cung, giá, truyền thông).",
+      "Tín hiệu nổi bật của tháng 2/2026 (nguồn cung, giá, truyền thông).",
+      "Tín hiệu nổi bật của tháng 3/2026 (nguồn cung, giá, truyền thông).",
+      "Chủ thể/dự án nào có tín hiệu hiện diện mạnh hơn theo nguồn công khai."
+    ],
+    "research_id": "task_1775463978_a21dcc3adf",
+    "cache_hit": true,
+    "cache_ttl_sec": 300,
+    "research_mode": "standard_verified",
+    "ranking_mode": "none",
+    "allow_model_fill": false,
+    "channel_output": {
+      "telegram": "raw_url_text",
+      "zalo": "raw_url_text",
+      "allow_markdown_links": false
+    },
+    "report_summary": "--- # Real Estate Market Analysis of Ciputra Area in Hanoi: Q1 2026 ## Executive Summary This comprehensive report analyzes the real estate market conditions in the Ciputra area of Hanoi during the first quarter of 2026. It provides insights into market differentiation, leading segments, and prominent entities within the region. The report is structured to offer an objective overview, followed by detailed monthly analyses for January, February, and March 2026, and concludes with an identification of influential projects and entities in the public domain. ## Market Context of Ciputra in Q1 2026 ### Overview Entering 2026, Hanoi’s real estate market is anticipated to continue its movement into a new cycle, with core momentum stemming from infrastructure development, urban space expansion, and the reshaping of housing supply structures (Nhandan, 2026). The Ciputra area, being a part of this dynamic market, is expected to reflect these broader trends. ### January 2026 - Supply and Price Trends In January 2026, the Hanoi apartment market recorded improvements in both supply and absorption rates, maintaining high transaction activity (Nhandan, 2026). Apartment prices in Hanoi have seen an average annual increase of around 26% over the past five years, more than doubling since 2019 (Nhandan, 2026). The new Land Law and the 2026 land price framework, set to be applied from January 1,...",
+    "top_sources": [
+      "https://hanoitimes.vn/hanoi-to-see-sharp-jump-in-land-prices-under-new-2026-pricing-framework.911066.html",
+      "https://news.laodong.vn/ldt/thi-truong/du-bao-khu-vuc-dau-tu-bat-dong-san-2026-khi-gia-chung-cu-ha-noi-cham-nguong-ky-luc-1676181.ldo",
+      "https://ciputraresidence.com/projects/",
+      "https://www.indonesia-investments.com/business/indonesian-companies/ciputra-development/item223",
+      "https://moc.gov.vn/en/news/91313/ha-noi-housing-market-price-prospects-infrastructure-as-a-driving-force-and-the-supply-balance-challenge.aspx",
+      "https://www.youtube.com/watch?v=_nfWS_S_IlQ",
+      "https://news.laodong.vn/video-xa-hoi/bat-dong-san-ha-noi-2026-phan-hoa-ro-net-du-bao-phan-khuc-dan-dat-thi-truong-1677121.ldo",
+      "https://tracxn.com/d/companies/ciputradevelopment/__Hmlndpkio6ydxch2NpQGAWDFhKHsBFIQVzVwmCW-Bss",
+      "https://vietnamnews.vn/economy/1766744/real-estate-market-in-2026-tipped-to-rebound-with-cautious-momentum-official.html",
+      "https://en.wikipedia.org/wiki/Ciputra"
+    ],
+    "normalized_evidence": [
+      {
+        "query": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Ciputra tháng 1-2-3/2026",
+        "source_url": "https://ciputraresidence.com/projects/",
+        "source_domain": "ciputraresidence.com",
+        "source_title": "Our Projects - Ciputra Residence",
+        "published_at": "2024-09-23T03:34:44+00:00",
+        "snippet": "Terletak di dekat bandara udara Soekarno-Hatta, CitraGarden City adalah proyek perumahan skala kota pertama dari Ciputra Group yang dimulai pada tahun 1984.",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 0.8088
+      },
+      {
+        "query": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Ciputra tháng 1-2-3/2026",
+        "source_url": "https://www.indonesia-investments.com/business/indonesian-companies/ciputra-development/item223",
+        "source_domain": "indonesia-investments.com",
+        "source_title": "Ciputra Development | Indonesia Investments",
+        "published_at": null,
+        "snippet": "Ciputra Development is one of Indonesia's leading property companies.﻿ It focuses on property development, management & investment, and develops and operates 50 residential and commercial properties in 28 big cities across Indonesia",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 0.5088
+      }
+    ],
+    "dropped_evidence": [
+      {
+        "query": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Ciputra tháng 1-2-3/2026",
+        "source_url": "https://news.laodong.vn/ldt/thi-truong/du-bao-khu-vuc-dau-tu-bat-dong-san-2026-khi-gia-chung-cu-ha-noi-cham-nguong-ky-luc-1676181.ldo",
+        "source_domain": "news.laodong.vn",
+        "source_title": "Forecast for the real estate investment sector in 2026 when Hanoi apartment prices reach a record level",
+        "published_at": null,
+        "snippet": "Hanoi apartment prices in 2026 are expensive. Experts reveal \"low-price\" investment areas and strategies to hunt for small-area apartments.",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "drop_reason": "noise_or_wrong_domain"
+      },
+      {
+        "query": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Ciputra tháng 1-2-3/2026",
+        "source_url": "https://www.youtube.com/watch?v=_nfWS_S_IlQ",
+        "source_domain": "youtube.com",
+        "source_title": "",
+        "published_at": null,
+        "snippet": "",
+        "claim_type": "article",
+        "verification_status": "unverified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Missing source_title from verified page.",
+        "drop_reason": "missing_required_source_fields"
+      },
+      {
+        "query": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Ciputra tháng 1-2-3/2026",
+        "source_url": "https://hanoitimes.vn/hanoi-to-see-sharp-jump-in-land-prices-under-new-2026-pricing-framework.911066.html",
+        "source_domain": "hanoitimes.vn",
+        "source_title": "Hanoi to see sharp jump in land prices under new 2026 pricing framework",
+        "published_at": null,
+        "snippet": "Hanoi plans to adopt a new land pricing framework in early January 2026, which sees property values across the capital to soar 14%-26% from the existing levels.",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "drop_reason": "off_topic_for_query"
+      },
+      {
+        "query": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Ciputra tháng 1-2-3/2026",
+        "source_url": "https://moc.gov.vn/en/news/91313/ha-noi-housing-market-price-prospects-infrastructure-as-a-driving-force-and-the-supply-balance-challenge.aspx",
+        "source_domain": "moc.gov.vn",
+        "source_title": "Ha Noi housing market: Price prospects, infrastructure as a driving force and the supply balance challenge",
+        "published_at": null,
+        "snippet": "Ha Noi housing market: Price prospects, infrastructure as a driving force and the supply balance challenge",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "drop_reason": "off_topic_for_query"
+      }
+    ],
+    "answer": "### Tin 1 — Kết luận nhanh\n- **Nổi bật hơn**: Ciputra — tín hiệu công khai dày hơn trong phạm vi khảo sát.\n- Chưa đủ dữ liệu để xếp nhóm yếu rõ ràng; phần còn lại chỉ ít hiện diện công khai hơn.\n- Khu vực khảo sát: **Ciputra** | Giai đoạn: **tháng 1-2-3/2026**.\n\n### Tin 2 — Bức tranh thị trường\n- Địa bàn: **Ciputra** | Thời điểm: **tháng 1-2-3/2026**.\n- **Giai đoạn tín hiệu mỏng**: tháng 1, 2, 3/2026 — chưa đủ kết luận sâu theo từng tháng.\n- Trọng tâm địa bàn nổi bật: khu Tây Hồ Tây/Ciputra.\n- Chủ thể được nhắc lặp lại nhiều: Ciputra.\n- Số nguồn phù hợp còn mỏng, độ chắc chắn ở mức trung bình.\n\n### Chủ thể / dự án nổi bật\n- **Ciputra**: 2 lần trên 2 nguồn (đúng địa bàn).\n\n### Thực thể bắt buộc trong câu hỏi\n- Ciputra Tay Ho: hiện diện 2 lần trên 2 nguồn; nguồn tin cậy cao 0.\n- Ciputra: hiện diện 2 lần trên 2 nguồn; nguồn tin cậy cao 0.\n\n### Tin 3 — Hàm ý marketing / bán hàng\n- Trục thông điệp nên nhấn vào lợi thế địa bàn và bằng chứng tiến độ/pháp lý của Ciputra; tránh claim chung chung kiểu 'đẳng cấp' nếu không có nguồn xác minh kèm theo.\n- Bằng chứng tin cậy cao còn mỏng; đội sales nên chuẩn bị bộ tài liệu đối chứng (tiến độ, pháp lý, chính sách) để tránh tranh luận cảm tính khi tư vấn khách.\n- Nếu có yêu cầu thời gian, xây dựng nội dung theo nhịp giai đoạn: đầu kỳ/giữa kỳ/cuối kỳ để giúp lead cảm nhận được trend và độ bền.\n\n### Mức độ chắc chắn\n**THẤP** — Nguồn còn mỏng nên kết luận chỉ mang tính định hướng.\n_(Nguồn tin cậy cao: 0/2 | Nguồn mới: 1/2)_\n\n### Fact / Assessment / Data gap\n- **Fact:** tín hiệu công khai nổi bật nhất hiện ghi nhận ở: Ciputra.\n- **Assessment:** tín hiệu chủ thể đang phân hóa nhưng chưa đủ dày để kết luận tuyệt đối.\n- **Data gap:** nguồn tin cậy cao còn mỏng; thiếu tín hiệu rõ cho tháng 1, 2, 3.\n\n#### Nguồn tham chiếu mạnh nhất\n1. Our Projects - Ciputra Residence — `ciputraresidence.com` (có thể tham khảo)\n   https://ciputraresidence.com/projects/\n2. Ciputra Development | Indonesia Investments — `indonesia-investments.com` (có thể tham khảo)\n   https://www.indonesia-investments.com/business/indonesian-companies/ciputra-development/item223",
+    "answer_items": [
+      {
+        "query": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Ciputra tháng 1-2-3/2026",
+        "source_url": "https://ciputraresidence.com/projects/",
+        "source_domain": "ciputraresidence.com",
+        "source_title": "Our Projects - Ciputra Residence",
+        "published_at": "2024-09-23T03:34:44+00:00",
+        "snippet": "Terletak di dekat bandara udara Soekarno-Hatta, CitraGarden City adalah proyek perumahan skala kota pertama dari Ciputra Group yang dimulai pada tahun 1984.",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 0.8088
+      },
+      {
+        "query": "Hãy nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Ciputra tháng 1-2-3/2026",
+        "source_url": "https://www.indonesia-investments.com/business/indonesian-companies/ciputra-development/item223",
+        "source_domain": "indonesia-investments.com",
+        "source_title": "Ciputra Development | Indonesia Investments",
+        "published_at": null,
+        "snippet": "Ciputra Development is one of Indonesia's leading property companies.﻿ It focuses on property development, management & investment, and develops and operates 50 residential and commercial properties in 28 big cities across Indonesia",
+        "claim_type": "article",
+        "verification_status": "verified",
+        "metric_type": null,
+        "metric_value": null,
+        "metric_verified": false,
+        "verification_note": "Verified URL + title + snippet from source page.",
+        "relevance_score": 0.5088
+      }
+    ],
+    "answer_meta": {
+      "strict_mode": false,
+      "ranking_mode": "none",
+      "requested_count": 10,
+      "verified_count": 2,
+      "_raw_source_count": 10,
+      "intent": "market_position_assessment",
+      "confidence": "thấp",
+      "answer_type": "full",
+      "requirements": {
+        "main_topic": "nghiên cứu thị trường như 1 chuyên gia Marketing BĐS 10 năm trong ngành, giúp tôi tổng hợp tình hình thị trường BĐS khu vực Ciputra tháng 1-2-3/2026",
+        "query_intent": "market_position_assessment",
+        "geography": [
+          "Ciputra"
+        ],
+        "time_range": "tháng 1-2-3/2026",
+        "time_months": [
+          1,
+          2,
+          3
+        ],
+        "time_year": 2026,
+        "time_quarter": null,
+        "included_entities": [
+          "Ciputra Tay Ho",
+          "Ciputra"
+        ],
+        "requested_lens": [
+          "expert_marketing_bds"
+        ],
+        "requested_deliverable": "market_summary",
+        "required_subanswers": [
+          "Kết luận nhanh",
+          "Nguồn mạnh nhất",
+          "Nhóm mạnh/nổi bật",
+          "Nhóm yếu/ít tín hiệu",
+          "Lý do đánh giá",
+          "Mức độ chắc chắn",
+          "Phân tích theo mốc thời gian",
+          "Phần riêng cho thực thể bắt buộc",
+          "Hàm ý marketing/bán hàng/truyền thông"
+        ],
+        "complexity_score": 4
+      },
+      "research_plan": [
+        "Bối cảnh thị trường tại Ciputra trong tháng 1-2-3/2026.",
+        "Tín hiệu nổi bật của tháng 1/2026 (nguồn cung, giá, truyền thông).",
+        "Tín hiệu nổi bật của tháng 2/2026 (nguồn cung, giá, truyền thông).",
+        "Tín hiệu nổi bật của tháng 3/2026 (nguồn cung, giá, truyền thông).",
+        "Chủ thể/dự án nào có tín hiệu hiện diện mạnh hơn theo nguồn công khai."
+      ],
+      "qa_missing": []
+    }
+  },
+  "markdown": "## Research context (live)\n\n### Tin 1 — Kết luận nhanh\n- **Nổi bật hơn**: Ciputra — tín hiệu công khai dày hơn trong phạm vi khảo sát.\n- Chưa đủ dữ liệu để xếp nhóm yếu rõ ràng; phần còn lại chỉ ít hiện diện công khai hơn.\n- Khu vực khảo sát: **Ciputra** | Giai đoạn: **tháng 1-2-3/2026**.\n\n### Tin 2 — Bức tranh thị trường\n- Địa bàn: **Ciputra** | Thời điểm: **tháng 1-2-3/2026**.\n- **Giai đoạn tín hiệu mỏng**: tháng 1, 2, 3/2026 — chưa đủ kết luận sâu theo từng tháng.\n- Trọng tâm địa bàn nổi bật: khu Tây Hồ Tây/Ciputra.\n- Chủ thể được nhắc lặp lại nhiều: Ciputra.\n- Số nguồn phù hợp còn mỏng, độ chắc chắn ở mức trung bình.\n\n### Chủ thể / dự án nổi bật\n- **Ciputra**: 2 lần trên 2 nguồn (đúng địa bàn).\n\n### Thực thể bắt buộc trong câu hỏi\n- Ciputra Tay Ho: hiện diện 2 lần trên 2 nguồn; nguồn tin cậy cao 0.\n- Ciputra: hiện diện 2 lần trên 2 nguồn; nguồn tin cậy cao 0.\n\n### Tin 3 — Hàm ý marketing / bán hàng\n- Trục thông điệp nên nhấn vào lợi thế địa bàn và bằng chứng tiến độ/pháp lý của Ciputra; tránh claim chung chung kiểu 'đẳng cấp' nếu không có nguồn xác minh kèm theo.\n- Bằng chứng tin cậy cao còn mỏng; đội sales nên chuẩn bị bộ tài liệu đối chứng (tiến độ, pháp lý, chính sách) để tránh tranh luận cảm tính khi tư vấn khách.\n- Nếu có yêu cầu thời gian, xây dựng nội dung theo nhịp giai đoạn: đầu kỳ/giữa kỳ/cuối kỳ để giúp lead cảm nhận được trend và độ bền.\n\n### Mức độ chắc chắn\n**THẤP** — Nguồn còn mỏng nên kết luận chỉ mang tính định hướng.\n_(Nguồn tin cậy cao: 0/2 | Nguồn mới: 1/2)_\n\n### Fact / Assessment / Data gap\n- **Fact:** tín hiệu công khai nổi bật nhất hiện ghi nhận ở: Ciputra.\n- **Assessment:** tín hiệu chủ thể đang phân hóa nhưng chưa đủ dày để kết luận tuyệt đối.\n- **Data gap:** nguồn tin cậy cao còn mỏng; thiếu tín hiệu rõ cho tháng 1, 2, 3.\n\n#### Nguồn tham chiếu mạnh nhất\n1. Our Projects - Ciputra Residence — `ciputraresidence.com` (có thể tham khảo)\n   https://ciputraresidence.com/projects/\n2. Ciputra Development | Indonesia Investments — `indonesia-investments.com` (có thể tham khảo)\n   https://www.indonesia-investments.com/business/indonesian-companies/ciputra-development/item223"
+}
